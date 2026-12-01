@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:05:54.323910+00:00",
+  "generated_at": "2026-12-01T23:38:16.761876+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -20,38 +20,38 @@
       },
       "latest": {
         "trading_date": "2026-12-01",
-        "close": 3634.800048828125,
+        "close": 3626.10009765625,
         "volume": null,
-        "quote_time": "2026-12-02 00:56",
+        "quote_time": "2026-12-02 07:29",
         "is_realtime": true,
         "prev_close": 3665.800048828125
       },
       "indicators": {
-        "ma20": 3823.3449829101564,
-        "rsi14": 37.384811984525165,
+        "ma20": 3822.95498046875,
+        "rsi14": 37.051581233431,
         "bollinger": {
-          "upper": 4220.426598790116,
-          "middle": 3823.3449829101564,
-          "lower": 3426.263367030197
+          "upper": 4220.795090702688,
+          "middle": 3822.95498046875,
+          "lower": 3425.1148702348114
         },
         "macd": {
-          "macd": -131.2207506238201,
-          "signal": -121.91867300788697,
-          "histogram": -9.302077615933129
+          "macd": -131.84297674116306,
+          "signal": -122.04311823135556,
+          "histogram": -9.799858509807493
         },
         "volatility_squeeze": {
-          "short_vol": 0.018116929876799606,
-          "long_vol": 0.021216792293805728,
-          "ratio": 0.8538958022456989,
+          "short_vol": 0.018321959324686506,
+          "long_vol": 0.021244632480443247,
+          "ratio": 0.8624276904555911,
           "is_compressed": false
         },
         "relative_position": {
-          "position": 0.18657442209930128,
+          "position": 0.17428313998804304,
           "label": "相對低點區"
         },
         "pullback_stage": {
           "recent_high": 4150.0,
-          "pullback_pct": 12.438553040286145,
+          "pullback_pct": 12.626506024096384,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
@@ -62,12 +62,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 62.615188015474835,
-            "bollinger": 73.86725127805116,
-            "ma20": 74.7878408735377,
-            "macd": 86.11116430749618
+            "rsi14": 62.948418766569,
+            "bollinger": 74.7530321104295,
+            "ma20": 75.75952129635075,
+            "macd": 86.36044587456234
           },
-          "composite": 74.34536111863997,
+          "composite": 74.9553545119779,
           "label": "技術面偏冷"
         },
         "stage_signals": {
@@ -587,12 +587,12 @@
         },
         {
           "trading_date": "2026-12-01",
-          "close": 3633.800048828125
+          "close": 3626.0
         }
       ],
       "ai_summary": {
-        "text": "國際盤黃金單日上漲 1.76%，主要受惠於美國 10 年期公債殖利率近 5 日下滑 0.12 個百分點，且近 7 日國際新聞指出市場關注通膨數據，殖利率回落為金價帶來支撐，帶動金價近 5 日累計上漲 5.35%。然而，VIX 恐慌指數近 5 日大幅下降 33.66% 顯示避險需求減弱，加上技術面狀態偏冷，對金價帶來部分偏空壓制。在美元指數近 5 日微幅上漲 0.35% 呈中性的情況下，金價單日主要在經歷先前修正拋售後，由美債殖利率下滑與通膨關注驅動強勁反彈。",
-        "generated_date": "2026-11-30",
+        "text": "單日國際金價下跌 1.09% 且技術面呈偏冷狀態，主因受到近 5 日美國 10 年期公債殖利率上升 0.14 個百分點至 5.054%，以及近 5 日 VIX 恐慌指數大幅下降 26.93% 所帶來的偏空壓力影響。此外，綜合近 7 日國際新聞，市場持續關注金價修正且瑞銀下調年底目標價，使近 5 日國際金價累積下跌 0.70%，顯示避險情緒消退與高殖利率環境對金價形成雙重壓抑。儘管近 5 日 WTI 原油上漲 7.47% 提供部分偏多支撐，且單日美元兌台幣下跌 0.26%，仍難抵銷利率升高與市場風險偏好回升帶來的下行力道。",
+        "generated_date": "2026-12-01",
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
       }
     },
@@ -2330,7 +2330,7 @@
       },
       {
         "date": "2026-12-01",
-        "close": 32.9119987487793
+        "close": 32.900001525878906
       }
     ],
     "stale": false,
@@ -2346,10 +2346,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 104.642,
+        "value": 104.729,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.309,
+        "change_5d": 0.392,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-01",
@@ -2358,10 +2358,10 @@
       {
         "key": "us10y",
         "name": "美國 10 年期公債殖利率",
-        "value": 5.056,
+        "value": 5.054,
         "unit": "%",
         "change_mode": "abs",
-        "change_5d": 0.138,
+        "change_5d": 0.136,
         "impact": "偏空",
         "reason": "殖利率上升，持有不生息黃金的機會成本變高，通常壓抑金價",
         "as_of": "2026-12-01",
@@ -2370,10 +2370,10 @@
       {
         "key": "vix",
         "name": "VIX 恐慌指數",
-        "value": 19.79,
+        "value": 19.26,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -24.924,
+        "change_5d": -26.935,
         "impact": "偏空",
         "reason": "市場恐慌降溫，避險需求減弱",
         "as_of": "2026-12-01",
@@ -2382,10 +2382,10 @@
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 86.5,
+        "value": 86.16,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 7.896,
+        "change_5d": 7.472,
         "impact": "偏多",
         "reason": "油價上漲推升通膨預期，黃金常被當作抗通膨工具",
         "as_of": "2026-12-01",
@@ -2394,10 +2394,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 32.912,
+        "value": 32.9,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.193,
+        "change_5d": 0.157,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-01",
@@ -2405,34 +2405,47 @@
       }
     ],
     "news": {
-      "overall": "近五日國際金價上漲 5.35%。近期新聞顯示金價經歷回檔修正與拋售，市場主要關注美國通膨數據與聯準會考驗；同時美國10年期公債殖利率下滑，為金價帶來支撐。",
+      "overall": "近5日國際金價下跌0.70%，瑞銀因今年表現不佳下調年底目標價至4,250美元，多篇報導關注金價修正。加上美國10年期公債殖利率升至5.054%且VIX指數走低，整體市場環境對金價形成壓抑。",
       "factors": [
         {
-          "name": "利率與聯準會",
-          "view": "偏多",
-          "summary": "美國10年期公債殖利率下滑至4.936%，且市場聚焦聯準會動向。對金價通常偏多。"
-        },
-        {
-          "name": "通膨",
+          "name": "央行購金與資金流向",
           "view": "偏空",
-          "summary": "市場等待美國通膨數據公布並面臨通膨考驗，觀望情緒使金價承壓走低。對金價通常偏空。"
+          "summary": "瑞銀因今年表現不如預期下調年底金價目標至4,250美元，且金價經歷大幅修正導致資金觀望，對金價通常偏空。"
         }
       ],
       "sources": [
         {
-          "title": "Gold, silver extend losses as tech stocks slide, Fed inflation test looms - Kitco PM Report",
-          "url": "http://www.kitco.com/news/article/2026-11-24/gold-silver-extend-losses-tech-stocks-slide-fed-inflation-test-looms-kitco",
+          "title": "Gold disappointing year prompts UBS to cut year - end price forecast to $4,250 / oz",
+          "url": "http://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz",
           "domain": "kitco.com",
-          "date": "2026-11-24"
+          "date": "2026-12-01"
         },
         {
-          "title": "Gold Edges Lower as Markets Await US Inflation Data",
-          "url": "https://english.aawsat.com/business/5344936-gold-edges-lower-markets-await-us-inflation-data",
-          "domain": "english.aawsat.com",
-          "date": "2026-11-24"
+          "title": "Gold price prediction 2027: Should investors buy yellow metal after the recent correction? Expert views",
+          "url": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-should-investors-buy-yellow-metal-after-the-recent-correction-experts-views-11795848428672.html",
+          "domain": "livemint.com",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Lessons from a 35% drop in gold, 65% crash in silver",
+          "url": "https://www.thehindu.com/business/markets/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756764.ece",
+          "domain": "thehindu.com",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Lessons from a 35% drop in gold, 65% crash in silver - The HinduBusinessLine",
+          "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
+          "domain": "thehindubusinessline.com",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Rs 51,700 fall in 10g gold price from January peaks: Should you invest now?",
+          "url": "https://economictimes.indiatimes.com/wealth/invest/rs-51700-fall-in-mcx-10g-gold-rate-price-today-from-january-peaks-should-you-invest-now/articleshow/136166158.cms",
+          "domain": "economictimes.indiatimes.com",
+          "date": "2026-11-26"
         }
       ],
-      "generated_date": "2026-11-30",
+      "generated_date": "2026-12-01",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
