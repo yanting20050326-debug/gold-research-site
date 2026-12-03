@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:46:45.167518+00:00",
+  "generated_at": "2026-12-03T09:07:50.876134+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -15,64 +15,64 @@
       "pullback_scale": 1.0,
       "data_source": {
         "name": "TWSE STOCK_DAY",
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       "latest": {
-        "trading_date": "2026-12-02",
-        "close": 37.495000000000005,
-        "volume": 2358093,
-        "quote_time": "12:46:04",
+        "trading_date": "2026-12-03",
+        "close": 37.37,
+        "volume": 2904901,
+        "quote_time": "13:30:00",
         "is_realtime": true,
         "prev_close": 36.97
       },
       "indicators": {
-        "ma20": 39.029,
-        "rsi14": 34.698015399228765,
+        "ma20": 38.778499999999994,
+        "rsi14": 38.17217950790686,
         "bollinger": {
-          "upper": 43.32771096958147,
-          "middle": 39.029,
-          "lower": 34.73028903041854
+          "upper": 42.844521519864344,
+          "middle": 38.778499999999994,
+          "lower": 34.712478480135644
         },
         "macd": {
-          "macd": -1.3186385754087127,
-          "signal": -1.2528491856267268,
-          "histogram": -0.0657893897819859
+          "macd": -1.2523580014693394,
+          "signal": -1.2527509487952493,
+          "histogram": 0.000392947325909887
         },
         "volatility_squeeze": {
-          "short_vol": 0.00978376337154979,
-          "long_vol": 0.021612394208196883,
-          "ratio": 0.45269225044206923,
+          "short_vol": 0.009022886358120012,
+          "long_vol": 0.019120444418609675,
+          "ratio": 0.4718973137119217,
           "is_compressed": true
         },
         "relative_position": {
-          "position": 0.13888888888888873,
-          "label": "相對低點區"
+          "position": 0.20440251572327,
+          "label": "區間中段"
         },
         "pullback_stage": {
-          "recent_high": 42.55,
-          "pullback_pct": 13.113983548766154,
+          "recent_high": 42.43,
+          "pullback_pct": 11.925524393118083,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
           "price": 36.32,
-          "days_ago": 5
+          "days_ago": 6
         },
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 65.30198460077123,
-            "bollinger": 73.94903977692266,
-            "ma20": 76.37782161982122,
-            "macd": 85.66780025449589
+            "rsi14": 61.82782049209314,
+            "bollinger": 67.32037070043577,
+            "ma20": 68.16083654602417,
+            "macd": 83.5123896566588
           },
-          "composite": 75.32416156300275,
+          "composite": 70.20535434880297,
           "label": "技術面偏冷"
         },
         "stage_signals": {
           "trend_intact": false,
-          "momentum_stabilizing": false,
-          "macd_golden_cross": false
+          "momentum_stabilizing": true,
+          "macd_golden_cross": true
         }
       },
       "chart": [
@@ -243,6 +243,10 @@
         {
           "trading_date": "2026-12-02",
           "close": 36.97
+        },
+        {
+          "trading_date": "2026-12-03",
+          "close": 37.37
         }
       ],
       "ai_summary": {
@@ -260,64 +264,64 @@
       "pullback_scale": 2.0,
       "data_source": {
         "name": "TWSE STOCK_DAY",
-        "as_of": "2026-12-02"
+        "as_of": "2026-12-03"
       },
       "latest": {
-        "trading_date": "2026-12-02",
-        "close": 54.225,
-        "volume": 4986912,
-        "quote_time": "12:45:31",
+        "trading_date": "2026-12-03",
+        "close": 53.8,
+        "volume": 5624789,
+        "quote_time": "13:30:00",
         "is_realtime": true,
         "prev_close": 52.75
       },
       "indicators": {
-        "ma20": 59.225,
-        "rsi14": 33.8834140132974,
+        "ma20": 58.425,
+        "rsi14": 36.9578780128721,
         "bollinger": {
-          "upper": 72.6943169834257,
-          "middle": 59.225,
-          "lower": 45.7556830165743
+          "upper": 71.16793922138845,
+          "middle": 58.425,
+          "lower": 45.68206077861155
         },
         "macd": {
-          "macd": -4.220267398517784,
-          "signal": -4.027781497451006,
-          "histogram": -0.1924859010667781
+          "macd": -4.0231057457328845,
+          "signal": -4.026846347107382,
+          "histogram": 0.0037406013744973876
         },
         "volatility_squeeze": {
-          "short_vol": 0.020203291136004005,
-          "long_vol": 0.04311268527906728,
-          "ratio": 0.46861593067628776,
+          "short_vol": 0.018126958142292707,
+          "long_vol": 0.03820040456677549,
+          "ratio": 0.4745226745074447,
           "is_compressed": true
         },
         "relative_position": {
-          "position": 0.11764705882352935,
+          "position": 0.17249999999999985,
           "label": "相對低點區"
         },
         "pullback_stage": {
-          "recent_high": 70.75,
-          "pullback_pct": 25.4416961130742,
+          "recent_high": 70.35,
+          "pullback_pct": 23.525230987917553,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
           "price": 50.9,
-          "days_ago": 5
+          "days_ago": 6
         },
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 66.1165859867026,
-            "bollinger": 74.03611114048186,
-            "ma20": 100.0,
+            "rsi14": 63.0421219871279,
+            "bollinger": 68.14730463532757,
+            "ma20": 89.58065896448439,
             "macd": 100.0
           },
-          "composite": 85.03817428179612,
+          "composite": 80.19252139673496,
           "label": "技術面偏冷"
         },
         "stage_signals": {
           "trend_intact": false,
-          "momentum_stabilizing": false,
-          "macd_golden_cross": false
+          "momentum_stabilizing": true,
+          "macd_golden_cross": true
         }
       },
       "chart": [
@@ -488,6 +492,10 @@
         {
           "trading_date": "2026-12-02",
           "close": 52.75
+        },
+        {
+          "trading_date": "2026-12-03",
+          "close": 53.8
         }
       ],
       "ai_summary": {
@@ -510,38 +518,38 @@
       },
       "latest": {
         "trading_date": "2026-12-03",
-        "close": 3689.5,
+        "close": 3679.5,
         "volume": null,
-        "quote_time": "2026-12-03 12:36",
+        "quote_time": "2026-12-03 16:58",
         "is_realtime": true,
         "prev_close": 3679.5
       },
       "indicators": {
-        "ma20": 3790.82998046875,
-        "rsi14": 41.641267734379625,
+        "ma20": 3790.3649780273436,
+        "rsi14": 40.96502804917427,
         "bollinger": {
-          "upper": 4173.477894085598,
-          "middle": 3790.82998046875,
-          "lower": 3408.1820668519026
+          "upper": 4173.525603290516,
+          "middle": 3790.3649780273436,
+          "lower": 3407.204352764171
         },
         "macd": {
-          "macd": -114.59146732953559,
-          "signal": -120.74219835910239,
-          "histogram": 6.150731029566799
+          "macd": -115.33027008190766,
+          "signal": -120.88604368294293,
+          "histogram": 5.55577360103527
         },
         "volatility_squeeze": {
-          "short_vol": 0.013113104956968926,
-          "long_vol": 0.019953288718008444,
-          "ratio": 0.6571901575871026,
+          "short_vol": 0.013375756157347507,
+          "long_vol": 0.019913338759891812,
+          "ratio": 0.6716983183296269,
           "is_compressed": false
         },
         "relative_position": {
-          "position": 0.2909364386853003,
+          "position": 0.27541307478583194,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 10.324463454323125,
+          "pullback_pct": 10.55049453533236,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
@@ -552,12 +560,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 58.358732265620375,
-            "bollinger": 63.21450159507972,
-            "ma20": 63.33877143236714,
-            "macd": 81.05712357264728
+            "rsi14": 59.03497195082573,
+            "bollinger": 64.3497359114163,
+            "ma20": 64.50586900220144,
+            "macd": 81.33634201230771
           },
-          "composite": 66.49228221642863,
+          "composite": 67.3067297191878,
           "label": "技術面偏冷"
         },
         "stage_signals": {
@@ -567,10 +575,6 @@
         }
       },
       "chart": [
-        {
-          "trading_date": "2026-06-02",
-          "close": 4519.89990234375
-        },
         {
           "trading_date": "2026-06-03",
           "close": 4466.89990234375
@@ -1081,7 +1085,7 @@
         },
         {
           "trading_date": "2026-12-03",
-          "close": 3689.699951171875
+          "close": 3680.39990234375
         }
       ],
       "ai_summary": {
@@ -1105,38 +1109,38 @@
       },
       "latest": {
         "trading_date": "2026-12-03",
-        "close": 3905.0,
+        "close": 3908.0,
         "volume": null,
         "quote_time": null,
         "is_realtime": false,
         "prev_close": 3854.0
       },
       "indicators": {
-        "ma20": 4027.45,
-        "rsi14": 40.61798824911188,
+        "ma20": 4027.6,
+        "rsi14": 40.84500712865268,
         "bollinger": {
-          "upper": 4420.886894558708,
-          "middle": 4027.45,
-          "lower": 3634.013105441292
+          "upper": 4420.8522854351895,
+          "middle": 4027.6,
+          "lower": 3634.3477145648103
         },
         "macd": {
-          "macd": -110.51592177266457,
-          "signal": -110.11815238548346,
-          "histogram": -0.3977693871811141
+          "macd": -110.27660553334817,
+          "signal": -110.07028913762016,
+          "histogram": -0.20631639572800964
         },
         "volatility_squeeze": {
-          "short_vol": 0.011705756736123849,
-          "long_vol": 0.017708221859195204,
-          "ratio": 0.6610351298510243,
+          "short_vol": 0.011821547814757093,
+          "long_vol": 0.0177504494915518,
+          "ratio": 0.6659858287185051,
           "is_compressed": false
         },
         "relative_position": {
-          "position": 0.21147540983606558,
+          "position": 0.21639344262295082,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 4386.0,
-          "pullback_pct": 10.96671226630187,
+          "pullback_pct": 10.898312813497492,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
@@ -1147,12 +1151,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 59.38201175088812,
-            "bollinger": 65.56158073804238,
-            "ma20": 65.20192677748946,
-            "macd": 78.30113233614969
+            "rsi14": 59.15499287134732,
+            "bollinger": 65.20652319510941,
+            "ma20": 64.84755189194557,
+            "macd": 78.21816927670116
           },
-          "composite": 67.11166290064241,
+          "composite": 66.85680930877587,
           "label": "技術面偏冷"
         },
         "stage_signals": {
@@ -1656,7 +1660,7 @@
         },
         {
           "trading_date": "2026-12-03",
-          "close": 3905.0
+          "close": 3908.0
         }
       ],
       "ai_summary": {
@@ -1665,10 +1669,10 @@
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
       },
       "passbook_quote": {
-        "sell": 3905.0,
-        "buy": 3861.0,
+        "sell": 3908.0,
+        "buy": 3864.0,
         "spread": 44.0,
-        "listed_at": "2026-12-03 12:25:08"
+        "listed_at": "2026-12-03 15:30:22"
       }
     }
   },
@@ -2204,7 +2208,7 @@
       },
       {
         "date": "2026-12-03",
-        "close": 32.970001220703125
+        "close": 32.959999084472656
       }
     ],
     "stale": false,
@@ -2220,10 +2224,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 105.071,
+        "value": 105.015,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 1.351,
+        "change_5d": 1.297,
         "impact": "偏空",
         "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價",
         "as_of": "2026-12-03",
@@ -2244,22 +2248,22 @@
       {
         "key": "vix",
         "name": "VIX 恐慌指數",
-        "value": 18.38,
+        "value": 18.98,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -35.03,
+        "change_5d": -29.179,
         "impact": "偏空",
         "reason": "市場恐慌降溫，避險需求減弱",
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-03",
         "stale": false
       },
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 87.02,
+        "value": 86.5,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 3.991,
+        "change_5d": 3.37,
         "impact": "偏多",
         "reason": "油價上漲推升通膨預期，黃金常被當作抗通膨工具",
         "as_of": "2026-12-03",
@@ -2268,10 +2272,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 32.97,
+        "value": 32.96,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.66,
+        "change_5d": -0.69,
         "impact": "偏空",
         "reason": "台幣走強，以台幣計價的金價（例如黃金存摺）跟著壓低",
         "as_of": "2026-12-03",
@@ -2327,7 +2331,7 @@
   "backtest": {
     "name": "國際金價（COMEX 期貨）",
     "period": {
-      "from": "2021-12-02",
+      "from": "2021-12-03",
       "to": "2026-12-03"
     },
     "horizons": [
@@ -2338,29 +2342,29 @@
           {
             "key": "lump",
             "name": "一次買進",
-            "avg_return_pct": 10.5,
+            "avg_return_pct": 10.4,
             "beat_lump_pct": null,
             "avg_worst_pct": -5.2,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 10.5
+            "avg_return_on_invested_pct": 10.4
           },
           {
             "key": "dca",
             "name": "定期定額（每月）",
-            "avg_return_pct": 6.0,
-            "beat_lump_pct": 25,
+            "avg_return_pct": 5.9,
+            "beat_lump_pct": 24,
             "avg_worst_pct": -3.2,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 6.0
+            "avg_return_on_invested_pct": 5.9
           },
           {
             "key": "discipline",
             "name": "照紀律分批",
             "avg_return_pct": 5.8,
-            "beat_lump_pct": 33,
+            "beat_lump_pct": 32,
             "avg_worst_pct": -3.4,
             "avg_invested_pct": 73,
-            "avg_return_on_invested_pct": 9.4
+            "avg_return_on_invested_pct": 9.3
           }
         ]
       },
@@ -2371,29 +2375,29 @@
           {
             "key": "lump",
             "name": "一次買進",
-            "avg_return_pct": 27.2,
+            "avg_return_pct": 27.5,
             "beat_lump_pct": null,
-            "avg_worst_pct": -4.3,
+            "avg_worst_pct": -4.4,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 27.2
+            "avg_return_on_invested_pct": 27.5
           },
           {
             "key": "dca",
             "name": "定期定額（每月）",
-            "avg_return_pct": 14.1,
+            "avg_return_pct": 14.3,
             "beat_lump_pct": 15,
             "avg_worst_pct": -2.5,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 14.1
+            "avg_return_on_invested_pct": 14.3
           },
           {
             "key": "discipline",
             "name": "照紀律分批",
-            "avg_return_pct": 16.9,
+            "avg_return_pct": 17.2,
             "beat_lump_pct": 20,
             "avg_worst_pct": -2.5,
             "avg_invested_pct": 78,
-            "avg_return_on_invested_pct": 22.8
+            "avg_return_on_invested_pct": 23.1
           }
         ]
       }
