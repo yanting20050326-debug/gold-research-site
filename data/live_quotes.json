@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-02T22:28:33.770102+00:00",
+  "generated_at": "2026-12-03T04:46:43.196371+00:00",
   "quotes": {
+    "00635U": {
+      "close": 37.495000000000005,
+      "quote_time": "12:46:04",
+      "is_realtime": true
+    },
+    "00708L": {
+      "close": 54.225,
+      "quote_time": "12:45:31",
+      "is_realtime": true
+    },
     "GCF": {
-      "close": 3686.10009765625,
-      "quote_time": "2026-12-03 05:59",
+      "close": 3689.5,
+      "quote_time": "2026-12-03 12:36",
       "is_realtime": true
     }
   }
