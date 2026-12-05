@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:14:13.721424+00:00",
+  "generated_at": "2026-12-05T23:16:33.539049+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -2277,17 +2277,27 @@
       }
     ],
     "news": {
-      "overall": "近期國際金價 5 日上漲 0.99%，但市場整體仍面臨偏空壓力。隨著美元指數與美國 10 年期公債殖利率雙雙走高，加上市場聚焦美國就業數據，使金價承壓，機構亦調降預測，反彈步調預期較為緩慢。",
+      "overall": "近 5 日國際金價上漲 3.95%。雖然美元走強與 ETF 資金流出對貴金屬構成偏空壓力，但在市場關注就業數據與經歷避險行情波折後，金價整體呈現反彈走勢。",
       "factors": [
         {
           "name": "美元",
           "view": "偏空",
-          "summary": "美元指數 5 日上漲 1.07% 至 105.127，在美元走強影響下金價下跌，對金價通常偏空。"
+          "summary": "美元指數升至 104.9，強勢美元對黃金與貴金屬價格形成壓抑，對金價偏空。"
         },
         {
           "name": "利率與聯準會",
+          "view": "中性",
+          "summary": "市場密切關注美國就業數據，10 年期公債殖利率微升至 5.022%，對金價影響中性。"
+        },
+        {
+          "name": "地緣政治與避險",
+          "view": "中性",
+          "summary": "金價在加密貨幣引發的避險上揚後隨股市回落，VIX 恐慌指數下降，避險情緒呈中性。"
+        },
+        {
+          "name": "央行購金與資金流向",
           "view": "偏空",
-          "summary": "美國 10 年期公債殖利率上升至 5.076%，且市場密切關注美國就業數據，對金價通常偏空。"
+          "summary": "黃金 ETF 較 1 月高點下跌 30%，且白銀 ETF 大跌，貴金屬市場資金流向偏空。"
         }
       ],
       "sources": [
@@ -2296,9 +2306,27 @@
           "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drops-greenback-firms-us-jobs-data-focus",
           "domain": "businesstimes.com.sg",
           "date": "2026-12-02"
+        },
+        {
+          "title": "Silver ETFs tumble over 4% as strong dollar, AI concerns weigh on precious metals",
+          "url": "https://www.businesstoday.in/markets/stocks/story/silver-etfs-tumble-over-as-strong-dollar-ai-concerns-weigh-on-precious-metals-571337-2026-12-04",
+          "domain": "businesstoday.in",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gold falls along with stocks after crypto - driven haven rally",
+          "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-falls-along-stocks-after-crypto-driven-haven-rally",
+          "domain": "businesstimes.com.sg",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gold ETFs down 30% fromJanuary peak. A buying opportunity or a warning sign?",
+          "url": "https://economictimes.indiatimes.com/mf/analysis/gold-etfs-down-30-fromjanuary-peak-a-buying-opportunity-or-a-warning-sign/articleshow/136280572.cms",
+          "domain": "economictimes.indiatimes.com",
+          "date": "2026-11-30"
         }
       ],
-      "generated_date": "2026-12-04",
+      "generated_date": "2026-12-05",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
