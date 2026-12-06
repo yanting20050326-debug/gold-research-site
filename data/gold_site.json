@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:00:11.843597+00:00",
+  "generated_at": "2026-12-06T13:30:02.355182+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -22,22 +22,22 @@
         "trading_date": "2026-12-04",
         "close": 3783.300048828125,
         "volume": null,
-        "quote_time": "2026-12-05 05:59",
-        "is_realtime": true,
+        "quote_time": null,
+        "is_realtime": false,
         "prev_close": 3770.89990234375
       },
       "indicators": {
         "ma20": 3778.37998046875,
-        "rsi14": 47.73322263017208,
+        "rsi14": 47.732996278256984,
         "bollinger": {
           "upper": 4129.124264108934,
           "middle": 3778.37998046875,
           "lower": 3427.6356968285663
         },
         "macd": {
-          "macd": -93.9453599773401,
-          "signal": -114.3368273642538,
-          "histogram": 20.391467386913703
+          "macd": -93.94378367351192,
+          "signal": -114.33450915702295,
+          "histogram": 20.390725483511034
         },
         "volatility_squeeze": {
           "short_vol": 0.01169663847382275,
@@ -62,12 +62,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 52.26677736982792,
+            "rsi14": 52.267003721743016,
             "bollinger": 49.29862458365505,
             "ma20": 49.3489182685691,
-            "macd": 74.83159114129465
+            "macd": 74.83117449344547
           },
-          "composite": 56.43647784083668,
+          "composite": 56.43643026685316,
           "label": "技術面中性"
         },
         "stage_signals": {
@@ -77,10 +77,6 @@
         }
       },
       "chart": [
-        {
-          "trading_date": "2026-06-05",
-          "close": 4365.2998046875
-        },
         {
           "trading_date": "2026-06-08",
           "close": 4363.39990234375
