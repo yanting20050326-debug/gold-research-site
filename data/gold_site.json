@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:30:02.355182+00:00",
+  "generated_at": "2026-12-06T21:52:51.736277+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -1158,8 +1158,8 @@
         }
       ],
       "ai_summary": {
-        "text": "儘管單日國際金價上漲 1.30%，但受美元兌台幣單日下跌 0.14% 的匯差及技術面偏冷影響，台企銀黃金存摺單日逆勢下跌 0.51%。從市場因素來看，美元指數近 5 日上漲 0.90% 帶來偏空壓力，加上近 7 日國際新聞綜合指出市場聚焦美國就業數據且機構調降預測，均使金價反彈步調受到壓制。因此，雖然國際金價近 5 日上漲 0.99%，但在台幣升值與整體偏空氛圍交織下，限制了台幣計價黃金存摺的單日走勢。",
-        "generated_date": "2026-12-05",
+        "text": "台企銀黃金存摺單日下跌 0.51%，主要受到技術面狀態偏冷，以及美元指數近 5 日上漲 0.86% 至 104.9 帶來偏空影響所致。儘管國際金價單日上漲 0.33%（近 5 日上漲 3.95%）且美元兌台幣單日上漲 0.37%，但結合近 7 日國際新聞分析，受美國就業數據衝擊、黃金 ETF 資金流出與避險需求降溫等因素拖累，市場資金面與避險情緒承壓，致使整體行情呈現反彈走慢與觀望格局。",
+        "generated_date": "2026-12-06",
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
       }
     },
@@ -1673,7 +1673,7 @@
   "macro_context": {
     "data_source": {
       "name": "Yahoo Finance",
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-06"
     },
     "usdtwd": [
       {
@@ -2199,6 +2199,10 @@
       {
         "date": "2026-12-04",
         "close": 32.917999267578125
+      },
+      {
+        "date": "2026-12-06",
+        "close": 33.03900146484375
       }
     ],
     "stale": false,
@@ -2262,38 +2266,38 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 32.918,
+        "value": 33.039,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.0,
+        "change_5d": 0.157,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-06",
         "stale": false
       }
     ],
     "news": {
-      "overall": "近 5 日國際金價上漲 3.95%。雖然美元走強與 ETF 資金流出對貴金屬構成偏空壓力，但在市場關注就業數據與經歷避險行情波折後，金價整體呈現反彈走勢。",
+      "overall": "國際金價近 5 日上漲 3.95%，但受美元指數上漲 0.86% 至 104.9 及美國就業數據影響，短線承壓。同時黃金 ETF 資金流出與避險需求降溫，對市場資金與避險面形成壓力，整體呈現反彈走慢與觀望格局。",
       "factors": [
+        {
+          "name": "利率與聯準會",
+          "view": "偏空",
+          "summary": "市場焦點轉向美國就業數據，金價隨美元走強而承壓，對金價通常為偏空影響。"
+        },
         {
           "name": "美元",
           "view": "偏空",
-          "summary": "美元指數升至 104.9，強勢美元對黃金與貴金屬價格形成壓抑，對金價偏空。"
-        },
-        {
-          "name": "利率與聯準會",
-          "view": "中性",
-          "summary": "市場密切關注美國就業數據，10 年期公債殖利率微升至 5.022%，對金價影響中性。"
+          "summary": "美元走強且美元指數 5 日上漲 0.86% 至 104.9，壓抑貴金屬表現，對金價通常為偏空影響。"
         },
         {
           "name": "地緣政治與避險",
-          "view": "中性",
-          "summary": "金價在加密貨幣引發的避險上揚後隨股市回落，VIX 恐慌指數下降，避險情緒呈中性。"
+          "view": "偏空",
+          "summary": "在加密貨幣驅動的避險漲勢結束後，黃金隨股市一同回檔，對金價通常為偏空影響。"
         },
         {
           "name": "央行購金與資金流向",
           "view": "偏空",
-          "summary": "黃金 ETF 較 1 月高點下跌 30%，且白銀 ETF 大跌，貴金屬市場資金流向偏空。"
+          "summary": "黃金 ETF 較高點大幅流出 30%，雖長期看多展望仍存但預期反彈緩慢，資金流向對金價通常為偏空影響。"
         }
       ],
       "sources": [
@@ -2316,13 +2320,19 @@
           "date": "2026-12-04"
         },
         {
+          "title": "Gold bullish outlook remains bright, but rebound likely to be slow",
+          "url": "https://www.thehindubusinessline.com/markets/gold/golds-bullish-outlook-remains-bright-but-rebound-likely-to-be-slow/article71759661.ece",
+          "domain": "thehindubusinessline.com",
+          "date": "2026-11-30"
+        },
+        {
           "title": "Gold ETFs down 30% fromJanuary peak. A buying opportunity or a warning sign?",
           "url": "https://economictimes.indiatimes.com/mf/analysis/gold-etfs-down-30-fromjanuary-peak-a-buying-opportunity-or-a-warning-sign/articleshow/136280572.cms",
           "domain": "economictimes.indiatimes.com",
           "date": "2026-11-30"
         }
       ],
-      "generated_date": "2026-12-05",
+      "generated_date": "2026-12-06",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
