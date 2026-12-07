@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:07:02.605155+00:00",
+  "generated_at": "2026-12-07T08:16:18.060381+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -259,14 +259,14 @@
         }
       ],
       "ai_summary": {
-        "text": "單日標的展現顯著漲勢，主要反映單日國際金價微幅上揚以及單日美元兌台幣升值所帶來的匯率正向效應。然而，近五日美元指數走強對金價構成偏空壓力，且近七日國際新聞指出美國就業數據公布後，黃金 ETF 資金流出與避險需求降溫亦使市場動能承壓並呈現觀望格局。在近五日美國公債殖利率、恐慌指數與原油價格等因素均維持中性的情況下，整體表現由單日金價與匯率動能主導，但上方空間仍受到美元偏強與避險退潮的牽制。",
+        "text": "單日標的ETF與國際金價連袂走揚，主因加密貨幣市場賣壓激發了短線避險需求。同時，單日美元兌台幣走升，亦對以台幣計價的黃金ETF帶來額外支撐。不過受機構下修預測及美國就業數據公布前的觀望情緒影響，加上美元指數與美債殖利率等市場因素整體呈現中性，使金價漲幅受到壓制而呈現震盪局勢。",
         "generated_date": "2026-12-07",
         "basis": {
           "date": "2026-12-07",
           "close": 38.55,
           "ref": 37.55,
           "intl_date": "2026-12-07",
-          "intl_close": 3791.60009765625,
+          "intl_close": 3803.5,
           "intl_ref": 3783.300048828125
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
@@ -525,14 +525,14 @@
         }
       ],
       "ai_summary": {
-        "text": "單日國際金價上揚與美元兌台幣升值，為槓桿型黃金 ETF 帶來單日推升力道。然而受美元指數走強的偏空因素影響，加上美國就業數據、黃金 ETF 資金流出及避險需求降溫，金價整體呈現觀望與反彈放緩格局。此外，美國公債殖利率與恐慌指數等因素表現中性，對市場並未構成主要的單向驅動力。",
+        "text": "單日槓桿 ETF 的上漲，主要受惠於單日國際金價上揚以及美元對台幣單日升值的雙重推升。從近期新聞與市場因素來看，加密貨幣賣壓一度激發避險需求，但受美元走強與美國就業數據公布前的觀望氣氛壓制，且主要總體經濟指標多呈現中性，致使金價維持震盪格局。",
         "generated_date": "2026-12-07",
         "basis": {
           "date": "2026-12-07",
           "close": 57.15,
           "ref": 54.25,
           "intl_date": "2026-12-07",
-          "intl_close": 3795.10009765625,
+          "intl_close": 3803.5,
           "intl_ref": 3783.300048828125
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
@@ -552,39 +552,39 @@
       },
       "latest": {
         "trading_date": "2026-12-07",
-        "close": 3791.199951171875,
+        "close": 3805.800048828125,
         "volume": null,
-        "quote_time": "2026-12-07 15:58",
+        "quote_time": "2026-12-07 16:07",
         "is_realtime": true,
         "prev_close": null,
         "session_closed": false
       },
       "indicators": {
-        "ma20": 3764.214990234375,
-        "rsi14": 48.282516745360574,
+        "ma20": 3764.8099853515623,
+        "rsi14": 49.0505125327931,
         "bollinger": {
-          "upper": 4087.74104204295,
-          "middle": 3764.214990234375,
-          "lower": 3440.6889384257997
+          "upper": 4088.5789827846743,
+          "middle": 3764.8099853515623,
+          "lower": 3441.0409879184504
         },
         "macd": {
-          "macd": -81.11681316718341,
-          "signal": -107.69096995905504,
-          "histogram": 26.57415679187163
+          "macd": -80.16753320813814,
+          "signal": -107.50111396724598,
+          "histogram": 27.333580759107846
         },
         "volatility_squeeze": {
-          "short_vol": 0.011920910868186335,
-          "long_vol": 0.02076008518491588,
-          "ratio": 0.5742226374315641,
+          "short_vol": 0.011740675469641363,
+          "long_vol": 0.020813561337173936,
+          "ratio": 0.5640877733245968,
           "is_compressed": false
         },
         "relative_position": {
-          "position": 0.4610251214997755,
+          "position": 0.48088808328246224,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 7.847852772967554,
+          "pullback_pct": 7.55863409891846,
           "stage": "加碼 20%（前提：出現止跌）",
           "hint": "回檔已到紀律的加碼門檻；紀律另要求先出現止跌"
         },
@@ -595,12 +595,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 51.717483254639426,
-            "bollinger": 45.76771217205123,
-            "ma20": 46.36244110751894,
-            "macd": 71.39382083498867
+            "rsi14": 50.9494874672069,
+            "bollinger": 44.02505876795219,
+            "ma20": 44.86162451770793,
+            "macd": 71.07730595718105
           },
-          "composite": 53.810364342299565,
+          "composite": 52.72836917751202,
           "label": "技術面中性"
         },
         "stage_signals": {
@@ -1116,18 +1116,18 @@
         },
         {
           "trading_date": "2026-12-07",
-          "close": 3791.60009765625
+          "close": 3803.5
         }
       ],
       "ai_summary": {
-        "text": "國際金價在技術面維持中性的格局下展現韌性，呈現小幅上揚。然而，美元指數走強與美國就業數據對金價形成短線壓制，加上黃金 ETF 資金流出與避險需求降溫，持續對資金面與避險面形成壓力。整體而言，在美元偏強與避險情緒放緩的影響下，金價呈現反彈走慢與觀望整理的格局。",
+        "text": "單日金價呈現走揚，主因受惠於加密貨幣市場賣壓所引發的避險需求支撐。然而，在美國重要就業數據公布前的觀望情緒，以及機構調整預期的影響下，漲幅受到壓制而呈現震盪局勢。由於美元指數、公債殖利率與恐慌指數等各項指標規則判斷皆維持中性，整體市場短線缺乏單一強烈的主導方向。",
         "generated_date": "2026-12-07",
         "basis": {
           "date": "2026-12-07",
-          "close": 3795.10009765625,
+          "close": 3803.5,
           "ref": 3783.300048828125,
           "intl_date": "2026-12-07",
-          "intl_close": 3795.10009765625,
+          "intl_close": 3803.5,
           "intl_ref": 3783.300048828125
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
@@ -2251,7 +2251,7 @@
       },
       {
         "date": "2026-12-07",
-        "close": 32.983001708984375
+        "close": 32.94599914550781
       }
     ],
     "stale": false,
@@ -2267,12 +2267,12 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 104.931,
+        "value": 104.849,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.518,
-        "impact": "偏空",
-        "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價",
+        "change_5d": 0.44,
+        "impact": "中性",
+        "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
         "stale": false
       },
@@ -2303,10 +2303,10 @@
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 84.46,
+        "value": 84.5,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 2.5,
+        "change_5d": 2.549,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2315,10 +2315,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 32.983,
+        "value": 32.946,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.012,
+        "change_5d": -0.125,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2326,27 +2326,27 @@
       }
     ],
     "news": {
-      "overall": "國際金價近 5 日上漲 3.95%，但受美元指數上漲 0.86% 至 104.9 及美國就業數據影響，短線承壓。同時黃金 ETF 資金流出與避險需求降溫，對市場資金與避險面形成壓力，整體呈現反彈走慢與觀望格局。",
+      "overall": "近 5 日國際金價上漲 3.76%。雖然加密貨幣市場賣壓一度引發避險需求，但受美元走強、機構下修預測及美國就業數據公布前的觀望情緒影響，金價漲幅受到壓制，整體呈現震盪局勢。",
       "factors": [
         {
           "name": "利率與聯準會",
           "view": "偏空",
-          "summary": "市場焦點轉向美國就業數據，金價隨美元走強而承壓，對金價通常為偏空影響。"
+          "summary": "市場高度關注美國就業數據，在數據揭曉前觀望氣氛濃厚，壓抑金價表現，對金價偏空。"
         },
         {
           "name": "美元",
           "view": "偏空",
-          "summary": "美元走強且美元指數 5 日上漲 0.86% 至 104.9，壓抑貴金屬表現，對金價通常為偏空影響。"
+          "summary": "美元表現強勢，對貴金屬市場形成明顯打壓，導致國際金價與白銀價格連番回檔，對金價偏空。"
         },
         {
           "name": "地緣政治與避險",
-          "view": "偏空",
-          "summary": "在加密貨幣驅動的避險漲勢結束後，黃金隨股市一同回檔，對金價通常為偏空影響。"
+          "view": "中性",
+          "summary": "加密貨幣崩盤一度重燃避險需求支撐金價，但隨後科技股拋售潮抹平獲利，對金價影響中性。"
         },
         {
           "name": "央行購金與資金流向",
           "view": "偏空",
-          "summary": "黃金 ETF 較高點大幅流出 30%，雖長期看多展望仍存但預期反彈緩慢，資金流向對金價通常為偏空影響。"
+          "summary": "瑞銀將年底金價預測下修至 4,250 美元，加上白銀 ETF 重挫逾 4%，資金流向對金價偏空。"
         }
       ],
       "sources": [
@@ -2357,10 +2357,22 @@
           "date": "2026-12-02"
         },
         {
+          "title": "Gold, silver prices fall! US jobs data to decide bullion next big move",
+          "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-fall-us-jobs-data-to-decide-bullions-next-big-move-571185-2026-12-04",
+          "domain": "businesstoday.in",
+          "date": "2026-12-04"
+        },
+        {
           "title": "Silver ETFs tumble over 4% as strong dollar, AI concerns weigh on precious metals",
           "url": "https://www.businesstoday.in/markets/stocks/story/silver-etfs-tumble-over-as-strong-dollar-ai-concerns-weigh-on-precious-metals-571337-2026-12-04",
           "domain": "businesstoday.in",
           "date": "2026-12-04"
+        },
+        {
+          "title": "Gold falls Rs1,900 / tola amid stronger dollar",
+          "url": "https://tribune.com.pk/story/2643399/gold-falls-rs1900tola-amid-stronger-dollar",
+          "domain": "tribune.com.pk",
+          "date": "2026-12-02"
         },
         {
           "title": "Gold falls along with stocks after crypto - driven haven rally",
@@ -2369,19 +2381,13 @@
           "date": "2026-12-04"
         },
         {
-          "title": "Gold bullish outlook remains bright, but rebound likely to be slow",
-          "url": "https://www.thehindubusinessline.com/markets/gold/golds-bullish-outlook-remains-bright-but-rebound-likely-to-be-slow/article71759661.ece",
+          "title": "Gold holds gains as AI - driven crypto rout revives haven demand",
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
           "domain": "thehindubusinessline.com",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Gold ETFs down 30% fromJanuary peak. A buying opportunity or a warning sign?",
-          "url": "https://economictimes.indiatimes.com/mf/analysis/gold-etfs-down-30-fromjanuary-peak-a-buying-opportunity-or-a-warning-sign/articleshow/136280572.cms",
-          "domain": "economictimes.indiatimes.com",
-          "date": "2026-11-30"
+          "date": "2026-12-04"
         }
       ],
-      "generated_date": "2026-12-06",
+      "generated_date": "2026-12-07",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
