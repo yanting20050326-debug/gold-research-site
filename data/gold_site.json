@@ -1,11 +1,541 @@
 {
-  "generated_at": "2026-12-07T16:46:41.905769+00:00",
+  "generated_at": "2026-12-07T20:50:14.093975+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
   "live_quotes_url": "https://gold-quote-worker.abilabnpust.workers.dev/",
   "assistant_url": "https://gold-quote-worker.abilabnpust.workers.dev/chat",
   "targets": {
+    "00635U": {
+      "code": "00635U",
+      "display_name": "元大S&P黃金",
+      "asset_class": "commodity_futures_etf",
+      "asset_class_note": "商品期貨型ETF，追蹤COMEX黃金期貨，受美元、實質利率、避險情緒、通膨預期影響，不是公司基本面驅動；沒有槓桿，長期持有不會有槓桿耗損，但期貨轉倉遇到正價差時會有小幅轉倉成本，長期報酬可能略遜於現貨金價；MA/RSI/布林/MACD 是通用技術工具，解讀方式跟股票型ETF不同。",
+      "badge": "商品／避險資產，非股票型ETF",
+      "pullback_scale": 1.0,
+      "data_source": {
+        "name": "TWSE STOCK_DAY",
+        "as_of": "2026-12-07"
+      },
+      "latest": {
+        "trading_date": "2026-12-07",
+        "close": 38.55,
+        "volume": 3877984,
+        "quote_time": null,
+        "is_realtime": false,
+        "prev_close": 37.55
+      },
+      "indicators": {
+        "ma20": 38.3935,
+        "rsi14": 47.60510336822684,
+        "bollinger": {
+          "upper": 41.89784744282014,
+          "middle": 38.3935,
+          "lower": 34.88915255717987
+        },
+        "macd": {
+          "macd": -1.0155551385538715,
+          "signal": -1.192359301572911,
+          "histogram": 0.17680416301903956
+        },
+        "volatility_squeeze": {
+          "short_vol": 0.012588512301689322,
+          "long_vol": 0.019355918788824287,
+          "ratio": 0.6503701756052869,
+          "is_compressed": false
+        },
+        "relative_position": {
+          "position": 0.3930269413629154,
+          "label": "區間中段"
+        },
+        "pullback_stage": {
+          "recent_high": 42.38,
+          "pullback_pct": 9.037281736668252,
+          "stage": "最後 40%（等重新轉強）",
+          "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
+        },
+        "prior_low": {
+          "price": 36.97,
+          "days_ago": 3
+        },
+        "prior_low_broken": false,
+        "technical_score": {
+          "scores": {
+            "rsi14": 52.39489663177316,
+            "bollinger": 47.7670593091356,
+            "ma20": 47.9618945915325,
+            "macd": 76.34384276404336
+          },
+          "composite": 56.11692332412115,
+          "label": "技術面中性"
+        },
+        "stage_signals": {
+          "trend_intact": true,
+          "momentum_stabilizing": true,
+          "macd_golden_cross": true
+        }
+      },
+      "chart": [
+        {
+          "trading_date": "2026-10-01",
+          "close": 43.1
+        },
+        {
+          "trading_date": "2026-10-02",
+          "close": 43.08
+        },
+        {
+          "trading_date": "2026-10-05",
+          "close": 42.62
+        },
+        {
+          "trading_date": "2026-10-06",
+          "close": 42.45
+        },
+        {
+          "trading_date": "2026-10-07",
+          "close": 42.57
+        },
+        {
+          "trading_date": "2026-10-08",
+          "close": 42.51
+        },
+        {
+          "trading_date": "2026-10-12",
+          "close": 43.08
+        },
+        {
+          "trading_date": "2026-10-13",
+          "close": 43.18
+        },
+        {
+          "trading_date": "2026-10-14",
+          "close": 42.84
+        },
+        {
+          "trading_date": "2026-10-15",
+          "close": 42.6
+        },
+        {
+          "trading_date": "2026-10-16",
+          "close": 42.97
+        },
+        {
+          "trading_date": "2026-10-19",
+          "close": 42.98
+        },
+        {
+          "trading_date": "2026-10-20",
+          "close": 42.55
+        },
+        {
+          "trading_date": "2026-10-21",
+          "close": 42.43
+        },
+        {
+          "trading_date": "2026-10-22",
+          "close": 42.08
+        },
+        {
+          "trading_date": "2026-10-27",
+          "close": 41.21
+        },
+        {
+          "trading_date": "2026-10-28",
+          "close": 41.48
+        },
+        {
+          "trading_date": "2026-10-29",
+          "close": 41.56
+        },
+        {
+          "trading_date": "2026-10-30",
+          "close": 41.09
+        },
+        {
+          "trading_date": "2026-11-02",
+          "close": 40.1
+        },
+        {
+          "trading_date": "2026-11-03",
+          "close": 40.26
+        },
+        {
+          "trading_date": "2026-11-04",
+          "close": 40.65
+        },
+        {
+          "trading_date": "2026-11-05",
+          "close": 42.38
+        },
+        {
+          "trading_date": "2026-11-06",
+          "close": 41.47
+        },
+        {
+          "trading_date": "2026-11-09",
+          "close": 42.33
+        },
+        {
+          "trading_date": "2026-11-10",
+          "close": 42.31
+        },
+        {
+          "trading_date": "2026-11-11",
+          "close": 41.66
+        },
+        {
+          "trading_date": "2026-11-12",
+          "close": 40.82
+        },
+        {
+          "trading_date": "2026-11-13",
+          "close": 40.25
+        },
+        {
+          "trading_date": "2026-11-16",
+          "close": 39.74
+        },
+        {
+          "trading_date": "2026-11-17",
+          "close": 39.8
+        },
+        {
+          "trading_date": "2026-11-18",
+          "close": 38.88
+        },
+        {
+          "trading_date": "2026-11-19",
+          "close": 38.25
+        },
+        {
+          "trading_date": "2026-11-20",
+          "close": 36.07
+        },
+        {
+          "trading_date": "2026-11-23",
+          "close": 37.1
+        },
+        {
+          "trading_date": "2026-11-24",
+          "close": 37.25
+        },
+        {
+          "trading_date": "2026-11-25",
+          "close": 36.32
+        },
+        {
+          "trading_date": "2026-11-26",
+          "close": 36.85
+        },
+        {
+          "trading_date": "2026-11-27",
+          "close": 37.4
+        },
+        {
+          "trading_date": "2026-11-30",
+          "close": 37.5
+        },
+        {
+          "trading_date": "2026-12-01",
+          "close": 37.23
+        },
+        {
+          "trading_date": "2026-12-02",
+          "close": 36.97
+        },
+        {
+          "trading_date": "2026-12-03",
+          "close": 37.37
+        },
+        {
+          "trading_date": "2026-12-04",
+          "close": 37.55
+        },
+        {
+          "trading_date": "2026-12-07",
+          "close": 38.55
+        }
+      ],
+      "ai_summary": {
+        "text": "元大S&P黃金單日上揚，主要受到國際金價單日走高以及美元兌台幣單日升值的雙重推升。綜合近七日國際新聞，加密貨幣市場賣壓一度激起避險需求支撐金價，但同時亦受美元走強、機構下修預測與美國就業數據公布前的觀望情緒壓制。由於目前技術面、美債殖利率及恐慌指數等市場因素均呈中性，整體呈現震盪升勢。",
+        "generated_date": "2026-12-07",
+        "basis": {
+          "date": "2026-12-07",
+          "close": 38.55,
+          "ref": 37.55,
+          "intl_date": "2026-12-07",
+          "intl_close": 3810.5,
+          "intl_ref": 3783.300048828125
+        },
+        "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
+      }
+    },
+    "00708L": {
+      "code": "00708L",
+      "display_name": "期元大S&P黃金正2",
+      "asset_class": "leveraged_futures_etf",
+      "asset_class_note": "槓桿期貨型ETF（2倍），追蹤COMEX黃金期貨單日報酬的2倍，僅適合短線操作；長期持有會因複利效應偏離原型指數，不建議當作定期定額標的。",
+      "badge": "2倍槓桿，僅適合短線",
+      "pullback_scale": 2.0,
+      "data_source": {
+        "name": "TWSE STOCK_DAY",
+        "as_of": "2026-12-07"
+      },
+      "latest": {
+        "trading_date": "2026-12-07",
+        "close": 57.15,
+        "volume": 7239821,
+        "quote_time": null,
+        "is_realtime": false,
+        "prev_close": 54.25
+      },
+      "indicators": {
+        "ma20": 57.1625,
+        "rsi14": 46.13674970251668,
+        "bollinger": {
+          "upper": 68.11046213913804,
+          "middle": 57.1625,
+          "lower": 46.21453786086196
+        },
+        "macd": {
+          "macd": -3.3273254495400835,
+          "signal": -3.8485490833403713,
+          "histogram": 0.5212236338002878
+        },
+        "volatility_squeeze": {
+          "short_vol": 0.02502295073245608,
+          "long_vol": 0.03877473889980301,
+          "ratio": 0.6453415662479988,
+          "is_compressed": false
+        },
+        "relative_position": {
+          "position": 0.3496143958868894,
+          "label": "區間中段"
+        },
+        "pullback_stage": {
+          "recent_high": 69.8,
+          "pullback_pct": 18.12320916905444,
+          "stage": "最後 40%（等重新轉強）",
+          "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
+        },
+        "prior_low": {
+          "price": 52.75,
+          "days_ago": 3
+        },
+        "prior_low_broken": false,
+        "technical_score": {
+          "scores": {
+            "rsi14": 53.86325029748332,
+            "bollinger": 50.05708825003748,
+            "ma20": 50.109337415263525,
+            "macd": 100.0
+          },
+          "composite": 63.50741899069608,
+          "label": "技術面中性"
+        },
+        "stage_signals": {
+          "trend_intact": false,
+          "momentum_stabilizing": true,
+          "macd_golden_cross": true
+        }
+      },
+      "chart": [
+        {
+          "trading_date": "2026-10-01",
+          "close": 72.65
+        },
+        {
+          "trading_date": "2026-10-02",
+          "close": 72.7
+        },
+        {
+          "trading_date": "2026-10-05",
+          "close": 70.8
+        },
+        {
+          "trading_date": "2026-10-06",
+          "close": 70.25
+        },
+        {
+          "trading_date": "2026-10-07",
+          "close": 70.7
+        },
+        {
+          "trading_date": "2026-10-08",
+          "close": 70.55
+        },
+        {
+          "trading_date": "2026-10-12",
+          "close": 72.35
+        },
+        {
+          "trading_date": "2026-10-13",
+          "close": 72.85
+        },
+        {
+          "trading_date": "2026-10-14",
+          "close": 71.6
+        },
+        {
+          "trading_date": "2026-10-15",
+          "close": 70.9
+        },
+        {
+          "trading_date": "2026-10-16",
+          "close": 72.05
+        },
+        {
+          "trading_date": "2026-10-19",
+          "close": 72.1
+        },
+        {
+          "trading_date": "2026-10-20",
+          "close": 70.75
+        },
+        {
+          "trading_date": "2026-10-21",
+          "close": 70.35
+        },
+        {
+          "trading_date": "2026-10-22",
+          "close": 68.9
+        },
+        {
+          "trading_date": "2026-10-27",
+          "close": 66.15
+        },
+        {
+          "trading_date": "2026-10-28",
+          "close": 66.9
+        },
+        {
+          "trading_date": "2026-10-29",
+          "close": 67.35
+        },
+        {
+          "trading_date": "2026-10-30",
+          "close": 65.95
+        },
+        {
+          "trading_date": "2026-11-02",
+          "close": 62.75
+        },
+        {
+          "trading_date": "2026-11-03",
+          "close": 63.25
+        },
+        {
+          "trading_date": "2026-11-04",
+          "close": 64.4
+        },
+        {
+          "trading_date": "2026-11-05",
+          "close": 69.8
+        },
+        {
+          "trading_date": "2026-11-06",
+          "close": 66.95
+        },
+        {
+          "trading_date": "2026-11-09",
+          "close": 69.7
+        },
+        {
+          "trading_date": "2026-11-10",
+          "close": 69.7
+        },
+        {
+          "trading_date": "2026-11-11",
+          "close": 67.6
+        },
+        {
+          "trading_date": "2026-11-12",
+          "close": 64.6
+        },
+        {
+          "trading_date": "2026-11-13",
+          "close": 62.9
+        },
+        {
+          "trading_date": "2026-11-16",
+          "close": 61.25
+        },
+        {
+          "trading_date": "2026-11-17",
+          "close": 61.55
+        },
+        {
+          "trading_date": "2026-11-18",
+          "close": 58.6
+        },
+        {
+          "trading_date": "2026-11-19",
+          "close": 56.75
+        },
+        {
+          "trading_date": "2026-11-20",
+          "close": 50.35
+        },
+        {
+          "trading_date": "2026-11-23",
+          "close": 53.25
+        },
+        {
+          "trading_date": "2026-11-24",
+          "close": 53.55
+        },
+        {
+          "trading_date": "2026-11-25",
+          "close": 50.9
+        },
+        {
+          "trading_date": "2026-11-26",
+          "close": 52.45
+        },
+        {
+          "trading_date": "2026-11-27",
+          "close": 54.1
+        },
+        {
+          "trading_date": "2026-11-30",
+          "close": 54.25
+        },
+        {
+          "trading_date": "2026-12-01",
+          "close": 53.5
+        },
+        {
+          "trading_date": "2026-12-02",
+          "close": 52.75
+        },
+        {
+          "trading_date": "2026-12-03",
+          "close": 53.8
+        },
+        {
+          "trading_date": "2026-12-04",
+          "close": 54.25
+        },
+        {
+          "trading_date": "2026-12-07",
+          "close": 57.15
+        }
+      ],
+      "ai_summary": {
+        "text": "單日國際金價受加密貨幣市場賣壓所引發的避險需求推升，加上單日美元兌台幣走升，在正向槓桿機制的放大效應下帶動標的單日顯著上揚。雖然近五日美元指數與公債殖利率等市場因素多呈中性，且重要就業數據公布前的觀望氣氛使金價面臨震盪壓制，但單日避險資金仍為金價提供支撐。在技術面處於中性態勢下，標的基金展現出槓桿產品隨單日金價與匯率走升而放大的特性。",
+        "generated_date": "2026-12-07",
+        "basis": {
+          "date": "2026-12-07",
+          "close": 57.15,
+          "ref": 54.25,
+          "intl_date": "2026-12-07",
+          "intl_close": 3804.60009765625,
+          "intl_ref": 3783.300048828125
+        },
+        "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
+      }
+    },
     "GCF": {
       "code": "GCF",
       "display_name": "國際盤黃金（COMEX）",
@@ -20,39 +550,39 @@
       },
       "latest": {
         "trading_date": "2026-12-07",
-        "close": 3782.0,
+        "close": 3804.5,
         "volume": null,
-        "quote_time": "2026-12-08 00:36",
+        "quote_time": "2026-12-08 04:40",
         "is_realtime": true,
-        "prev_close": 3783.300048828125,
+        "prev_close": null,
         "session_closed": false
       },
       "indicators": {
-        "ma20": 3763.7349853515625,
-        "rsi14": 47.65368736149369,
+        "ma20": 3764.864990234375,
+        "rsi14": 49.12036042798489,
         "bollinger": {
-          "upper": 4087.1255496432036,
-          "middle": 3763.7349853515625,
-          "lower": 3440.3444210599214
+          "upper": 4088.660633746512,
+          "middle": 3764.864990234375,
+          "lower": 3441.069346722238
         },
         "macd": {
-          "macd": -81.88263292323745,
-          "signal": -107.84413391026585,
-          "histogram": 25.9615009870284
+          "macd": -80.07977613014646,
+          "signal": -107.48356255164765,
+          "histogram": 27.403786421501195
         },
         "volatility_squeeze": {
-          "short_vol": 0.012159597531707455,
-          "long_vol": 0.020733368288989713,
-          "ratio": 0.5864747764194548,
+          "short_vol": 0.011730689462234557,
+          "long_vol": 0.020819637871595735,
+          "ratio": 0.563443491888913,
           "is_compressed": false
         },
         "relative_position": {
-          "position": 0.4450009250527932,
+          "position": 0.4827243334525986,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 8.081176327621826,
+          "pullback_pct": 7.5318970067748205,
           "stage": "加碼 20%（前提：出現止跌）",
           "hint": "回檔已到紀律的加碼門檻；紀律另要求先出現止跌"
         },
@@ -63,12 +593,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 52.34631263850631,
-            "bollinger": 47.17601305275474,
-            "ma20": 47.573551974365245,
-            "macd": 71.65061684908446
+            "rsi14": 50.87963957201511,
+            "bollinger": 43.864168925981,
+            "ma20": 44.72290407160107,
+            "macd": 71.04814542255782
           },
-          "composite": 54.68662362867769,
+          "composite": 52.62871449803875,
           "label": "技術面中性"
         },
         "stage_signals": {
@@ -584,18 +1114,18 @@
         },
         {
           "trading_date": "2026-12-07",
-          "close": 3782.0
+          "close": 3804.60009765625
         }
       ],
       "ai_summary": {
-        "text": "國際金價在單日呈現微幅拉回的震盪格局。雖然加密貨幣市場賣壓一度引發市場避險需求，但機構下修預測以及投資人於美國就業數據公布前的觀望情緒，使金價上行空間受到限制。在美元指數與公債殖利率等主要市場因素皆維持中性的背景下，金價整體呈現區間盤整態勢。",
+        "text": "黃金單日走勢獲得支撐而上揚，主要受惠於加密貨幣市場賣壓所引發的避險買盤需求。不過，在美元相對強勢、機構下修預測以及美國就業數據公布前的觀望氛圍下，漲勢受到壓制，整體呈現震盪局勢。此外，近期美元指數、美債殖利率與技術面等指標均處於中性狀態，未對金價形成強烈的單邊驅動力。",
         "generated_date": "2026-12-07",
         "basis": {
           "date": "2026-12-07",
-          "close": 3782.0,
+          "close": 3804.60009765625,
           "ref": 3783.300048828125,
           "intl_date": "2026-12-07",
-          "intl_close": 3782.0,
+          "intl_close": 3804.60009765625,
           "intl_ref": 3783.300048828125
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
@@ -1171,546 +1701,14 @@
         }
       ],
       "ai_summary": {
-        "text": "單日美元兌台幣走升帶動了以台幣計價的黃金存摺表現，加上近期加密貨幣市場賣壓引發了避險需求，為金價帶來支撐。然而，國際金價同時受到美元走強、機構下修預測以及美國就業數據公布前的觀望情緒所壓制，且美元指數、公債殖利率與恐慌指數等因素均呈中性狀態。綜合來看，黃金存摺單日漲勢主要受匯率與避險情緒驅動，但在國際市場觀望氛圍下整體呈震盪局勢。",
+        "text": "單日來看，國際金價上漲與美元兌台幣匯率走升形成合力，帶動台幣計價黃金存摺單日表現走強。近七日內，加密貨幣市場賣壓所引發的避險需求為金價帶來支撐，但受美元走強、機構下修預估以及美國就業數據公布前的觀望情緒影響，漲勢受到壓制。同時，近五日公債殖利率、恐慌指數及原油等巨觀因素多維持中性，整體市場呈現震盪局勢。",
         "generated_date": "2026-12-07",
         "basis": {
           "date": "2026-12-07",
           "close": 4017.0,
           "ref": 3888.0,
           "intl_date": "2026-12-07",
-          "intl_close": 3782.0,
-          "intl_ref": 3783.300048828125
-        },
-        "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
-      }
-    },
-    "00635U": {
-      "code": "00635U",
-      "display_name": "元大S&P黃金",
-      "asset_class": "commodity_futures_etf",
-      "asset_class_note": "商品期貨型ETF，追蹤COMEX黃金期貨，受美元、實質利率、避險情緒、通膨預期影響，不是公司基本面驅動；沒有槓桿，長期持有不會有槓桿耗損，但期貨轉倉遇到正價差時會有小幅轉倉成本，長期報酬可能略遜於現貨金價；MA/RSI/布林/MACD 是通用技術工具，解讀方式跟股票型ETF不同。",
-      "badge": "商品／避險資產，非股票型ETF",
-      "pullback_scale": 1.0,
-      "data_source": {
-        "name": "TWSE STOCK_DAY",
-        "as_of": "2026-12-07"
-      },
-      "latest": {
-        "trading_date": "2026-12-07",
-        "close": 38.55,
-        "volume": 3877984,
-        "quote_time": "13:30:00",
-        "quote_date": "20261207",
-        "is_realtime": true,
-        "prev_close": 37.55
-      },
-      "indicators": {
-        "ma20": 38.3935,
-        "rsi14": 47.60510336822684,
-        "bollinger": {
-          "upper": 41.89784744282014,
-          "middle": 38.3935,
-          "lower": 34.88915255717987
-        },
-        "macd": {
-          "macd": -1.0155551385538715,
-          "signal": -1.192359301572911,
-          "histogram": 0.17680416301903956
-        },
-        "volatility_squeeze": {
-          "short_vol": 0.012588512301689322,
-          "long_vol": 0.019355918788824287,
-          "ratio": 0.6503701756052869,
-          "is_compressed": false
-        },
-        "relative_position": {
-          "position": 0.3930269413629154,
-          "label": "區間中段"
-        },
-        "pullback_stage": {
-          "recent_high": 42.38,
-          "pullback_pct": 9.037281736668252,
-          "stage": "最後 40%（等重新轉強）",
-          "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
-        },
-        "prior_low": {
-          "price": 36.97,
-          "days_ago": 3
-        },
-        "prior_low_broken": false,
-        "technical_score": {
-          "scores": {
-            "rsi14": 52.39489663177316,
-            "bollinger": 47.7670593091356,
-            "ma20": 47.9618945915325,
-            "macd": 76.34384276404336
-          },
-          "composite": 56.11692332412115,
-          "label": "技術面中性"
-        },
-        "stage_signals": {
-          "trend_intact": true,
-          "momentum_stabilizing": true,
-          "macd_golden_cross": true
-        }
-      },
-      "chart": [
-        {
-          "trading_date": "2026-10-01",
-          "close": 43.1
-        },
-        {
-          "trading_date": "2026-10-02",
-          "close": 43.08
-        },
-        {
-          "trading_date": "2026-10-05",
-          "close": 42.62
-        },
-        {
-          "trading_date": "2026-10-06",
-          "close": 42.45
-        },
-        {
-          "trading_date": "2026-10-07",
-          "close": 42.57
-        },
-        {
-          "trading_date": "2026-10-08",
-          "close": 42.51
-        },
-        {
-          "trading_date": "2026-10-12",
-          "close": 43.08
-        },
-        {
-          "trading_date": "2026-10-13",
-          "close": 43.18
-        },
-        {
-          "trading_date": "2026-10-14",
-          "close": 42.84
-        },
-        {
-          "trading_date": "2026-10-15",
-          "close": 42.6
-        },
-        {
-          "trading_date": "2026-10-16",
-          "close": 42.97
-        },
-        {
-          "trading_date": "2026-10-19",
-          "close": 42.98
-        },
-        {
-          "trading_date": "2026-10-20",
-          "close": 42.55
-        },
-        {
-          "trading_date": "2026-10-21",
-          "close": 42.43
-        },
-        {
-          "trading_date": "2026-10-22",
-          "close": 42.08
-        },
-        {
-          "trading_date": "2026-10-27",
-          "close": 41.21
-        },
-        {
-          "trading_date": "2026-10-28",
-          "close": 41.48
-        },
-        {
-          "trading_date": "2026-10-29",
-          "close": 41.56
-        },
-        {
-          "trading_date": "2026-10-30",
-          "close": 41.09
-        },
-        {
-          "trading_date": "2026-11-02",
-          "close": 40.1
-        },
-        {
-          "trading_date": "2026-11-03",
-          "close": 40.26
-        },
-        {
-          "trading_date": "2026-11-04",
-          "close": 40.65
-        },
-        {
-          "trading_date": "2026-11-05",
-          "close": 42.38
-        },
-        {
-          "trading_date": "2026-11-06",
-          "close": 41.47
-        },
-        {
-          "trading_date": "2026-11-09",
-          "close": 42.33
-        },
-        {
-          "trading_date": "2026-11-10",
-          "close": 42.31
-        },
-        {
-          "trading_date": "2026-11-11",
-          "close": 41.66
-        },
-        {
-          "trading_date": "2026-11-12",
-          "close": 40.82
-        },
-        {
-          "trading_date": "2026-11-13",
-          "close": 40.25
-        },
-        {
-          "trading_date": "2026-11-16",
-          "close": 39.74
-        },
-        {
-          "trading_date": "2026-11-17",
-          "close": 39.8
-        },
-        {
-          "trading_date": "2026-11-18",
-          "close": 38.88
-        },
-        {
-          "trading_date": "2026-11-19",
-          "close": 38.25
-        },
-        {
-          "trading_date": "2026-11-20",
-          "close": 36.07
-        },
-        {
-          "trading_date": "2026-11-23",
-          "close": 37.1
-        },
-        {
-          "trading_date": "2026-11-24",
-          "close": 37.25
-        },
-        {
-          "trading_date": "2026-11-25",
-          "close": 36.32
-        },
-        {
-          "trading_date": "2026-11-26",
-          "close": 36.85
-        },
-        {
-          "trading_date": "2026-11-27",
-          "close": 37.4
-        },
-        {
-          "trading_date": "2026-11-30",
-          "close": 37.5
-        },
-        {
-          "trading_date": "2026-12-01",
-          "close": 37.23
-        },
-        {
-          "trading_date": "2026-12-02",
-          "close": 36.97
-        },
-        {
-          "trading_date": "2026-12-03",
-          "close": 37.37
-        },
-        {
-          "trading_date": "2026-12-04",
-          "close": 37.55
-        },
-        {
-          "trading_date": "2026-12-07",
-          "close": 38.55
-        }
-      ],
-      "ai_summary": {
-        "text": "元大S&P黃金單日上揚，主要受到國際金價單日走高以及美元兌台幣單日升值的雙重推升。綜合近七日國際新聞，加密貨幣市場賣壓一度激起避險需求支撐金價，但同時亦受美元走強、機構下修預測與美國就業數據公布前的觀望情緒壓制。由於目前技術面、美債殖利率及恐慌指數等市場因素均呈中性，整體呈現震盪升勢。",
-        "generated_date": "2026-12-07",
-        "basis": {
-          "date": "2026-12-07",
-          "close": 38.55,
-          "ref": 37.55,
-          "intl_date": "2026-12-07",
-          "intl_close": 3810.5,
-          "intl_ref": 3783.300048828125
-        },
-        "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
-      }
-    },
-    "00708L": {
-      "code": "00708L",
-      "display_name": "期元大S&P黃金正2",
-      "asset_class": "leveraged_futures_etf",
-      "asset_class_note": "槓桿期貨型ETF（2倍），追蹤COMEX黃金期貨單日報酬的2倍，僅適合短線操作；長期持有會因複利效應偏離原型指數，不建議當作定期定額標的。",
-      "badge": "2倍槓桿，僅適合短線",
-      "pullback_scale": 2.0,
-      "data_source": {
-        "name": "TWSE STOCK_DAY",
-        "as_of": "2026-12-07"
-      },
-      "latest": {
-        "trading_date": "2026-12-07",
-        "close": 57.15,
-        "volume": 7239821,
-        "quote_time": "13:30:00",
-        "quote_date": "20261207",
-        "is_realtime": true,
-        "prev_close": 54.25
-      },
-      "indicators": {
-        "ma20": 57.1625,
-        "rsi14": 46.13674970251668,
-        "bollinger": {
-          "upper": 68.11046213913804,
-          "middle": 57.1625,
-          "lower": 46.21453786086196
-        },
-        "macd": {
-          "macd": -3.3273254495400835,
-          "signal": -3.8485490833403713,
-          "histogram": 0.5212236338002878
-        },
-        "volatility_squeeze": {
-          "short_vol": 0.02502295073245608,
-          "long_vol": 0.03877473889980301,
-          "ratio": 0.6453415662479988,
-          "is_compressed": false
-        },
-        "relative_position": {
-          "position": 0.3496143958868894,
-          "label": "區間中段"
-        },
-        "pullback_stage": {
-          "recent_high": 69.8,
-          "pullback_pct": 18.12320916905444,
-          "stage": "最後 40%（等重新轉強）",
-          "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
-        },
-        "prior_low": {
-          "price": 52.75,
-          "days_ago": 3
-        },
-        "prior_low_broken": false,
-        "technical_score": {
-          "scores": {
-            "rsi14": 53.86325029748332,
-            "bollinger": 50.05708825003748,
-            "ma20": 50.109337415263525,
-            "macd": 100.0
-          },
-          "composite": 63.50741899069608,
-          "label": "技術面中性"
-        },
-        "stage_signals": {
-          "trend_intact": false,
-          "momentum_stabilizing": true,
-          "macd_golden_cross": true
-        }
-      },
-      "chart": [
-        {
-          "trading_date": "2026-10-01",
-          "close": 72.65
-        },
-        {
-          "trading_date": "2026-10-02",
-          "close": 72.7
-        },
-        {
-          "trading_date": "2026-10-05",
-          "close": 70.8
-        },
-        {
-          "trading_date": "2026-10-06",
-          "close": 70.25
-        },
-        {
-          "trading_date": "2026-10-07",
-          "close": 70.7
-        },
-        {
-          "trading_date": "2026-10-08",
-          "close": 70.55
-        },
-        {
-          "trading_date": "2026-10-12",
-          "close": 72.35
-        },
-        {
-          "trading_date": "2026-10-13",
-          "close": 72.85
-        },
-        {
-          "trading_date": "2026-10-14",
-          "close": 71.6
-        },
-        {
-          "trading_date": "2026-10-15",
-          "close": 70.9
-        },
-        {
-          "trading_date": "2026-10-16",
-          "close": 72.05
-        },
-        {
-          "trading_date": "2026-10-19",
-          "close": 72.1
-        },
-        {
-          "trading_date": "2026-10-20",
-          "close": 70.75
-        },
-        {
-          "trading_date": "2026-10-21",
-          "close": 70.35
-        },
-        {
-          "trading_date": "2026-10-22",
-          "close": 68.9
-        },
-        {
-          "trading_date": "2026-10-27",
-          "close": 66.15
-        },
-        {
-          "trading_date": "2026-10-28",
-          "close": 66.9
-        },
-        {
-          "trading_date": "2026-10-29",
-          "close": 67.35
-        },
-        {
-          "trading_date": "2026-10-30",
-          "close": 65.95
-        },
-        {
-          "trading_date": "2026-11-02",
-          "close": 62.75
-        },
-        {
-          "trading_date": "2026-11-03",
-          "close": 63.25
-        },
-        {
-          "trading_date": "2026-11-04",
-          "close": 64.4
-        },
-        {
-          "trading_date": "2026-11-05",
-          "close": 69.8
-        },
-        {
-          "trading_date": "2026-11-06",
-          "close": 66.95
-        },
-        {
-          "trading_date": "2026-11-09",
-          "close": 69.7
-        },
-        {
-          "trading_date": "2026-11-10",
-          "close": 69.7
-        },
-        {
-          "trading_date": "2026-11-11",
-          "close": 67.6
-        },
-        {
-          "trading_date": "2026-11-12",
-          "close": 64.6
-        },
-        {
-          "trading_date": "2026-11-13",
-          "close": 62.9
-        },
-        {
-          "trading_date": "2026-11-16",
-          "close": 61.25
-        },
-        {
-          "trading_date": "2026-11-17",
-          "close": 61.55
-        },
-        {
-          "trading_date": "2026-11-18",
-          "close": 58.6
-        },
-        {
-          "trading_date": "2026-11-19",
-          "close": 56.75
-        },
-        {
-          "trading_date": "2026-11-20",
-          "close": 50.35
-        },
-        {
-          "trading_date": "2026-11-23",
-          "close": 53.25
-        },
-        {
-          "trading_date": "2026-11-24",
-          "close": 53.55
-        },
-        {
-          "trading_date": "2026-11-25",
-          "close": 50.9
-        },
-        {
-          "trading_date": "2026-11-26",
-          "close": 52.45
-        },
-        {
-          "trading_date": "2026-11-27",
-          "close": 54.1
-        },
-        {
-          "trading_date": "2026-11-30",
-          "close": 54.25
-        },
-        {
-          "trading_date": "2026-12-01",
-          "close": 53.5
-        },
-        {
-          "trading_date": "2026-12-02",
-          "close": 52.75
-        },
-        {
-          "trading_date": "2026-12-03",
-          "close": 53.8
-        },
-        {
-          "trading_date": "2026-12-04",
-          "close": 54.25
-        },
-        {
-          "trading_date": "2026-12-07",
-          "close": 57.15
-        }
-      ],
-      "ai_summary": {
-        "text": "標的走勢主要受惠於國際金價上揚，其中加密貨幣市場賣壓引發的避險需求為金價提供支撐，加上美元兌台幣微幅升值亦帶來額外正向效益。在相關正向因素疊加與槓桿機制的放大作用下，帶動該標的單日展現顯著漲幅。由於各項主要宏觀指標多維持中性判斷，且市場在美國就業數據公布前普遍保持觀望，使金價整體呈現震盪局勢。",
-        "generated_date": "2026-12-07",
-        "basis": {
-          "date": "2026-12-07",
-          "close": 57.15,
-          "ref": 54.25,
-          "intl_date": "2026-12-07",
-          "intl_close": 3814.89990234375,
+          "intl_close": 3804.60009765625,
           "intl_ref": 3783.300048828125
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
@@ -2245,13 +2243,13 @@
       },
       {
         "date": "2026-12-07",
-        "close": 32.95399856567383
+        "close": 32.95100021362305
       }
     ],
     "stale": false,
     "note": "總體背景參考，非本頁技術指標，僅供市場情緒判讀。",
     "divergence": {
-      "same_direction_days": 3,
+      "same_direction_days": 4,
       "checked_days": 5,
       "is_divergent": true
     }
@@ -2261,10 +2259,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 104.667,
+        "value": 104.642,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.265,
+        "change_5d": 0.241,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2273,10 +2271,10 @@
       {
         "key": "us10y",
         "name": "美國 10 年期公債殖利率",
-        "value": 5.002,
+        "value": 5.004,
         "unit": "%",
         "change_mode": "abs",
-        "change_5d": 0.079,
+        "change_5d": 0.081,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2285,10 +2283,10 @@
       {
         "key": "vix",
         "name": "VIX 恐慌指數",
-        "value": 23.88,
+        "value": 23.64,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 8.743,
+        "change_5d": 7.65,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2297,10 +2295,10 @@
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 82.31,
+        "value": 81.3,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.109,
+        "change_5d": -1.335,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2309,10 +2307,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 32.954,
+        "value": 32.951,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.1,
+        "change_5d": -0.109,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
