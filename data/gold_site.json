@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:30:33.670490+00:00",
+  "generated_at": "2026-12-07T07:55:18.636271+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -15,62 +15,63 @@
       "pullback_scale": 1.0,
       "data_source": {
         "name": "TWSE STOCK_DAY",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-07"
       },
       "latest": {
-        "trading_date": "2026-12-04",
-        "close": 37.55,
-        "volume": 2724493,
-        "quote_time": null,
-        "is_realtime": false,
-        "prev_close": 37.37
+        "trading_date": "2026-12-07",
+        "close": 38.55,
+        "volume": 3877984,
+        "quote_time": "13:30:00",
+        "quote_date": "20261207",
+        "is_realtime": true,
+        "prev_close": 37.55
       },
       "indicators": {
-        "ma20": 38.582499999999996,
-        "rsi14": 39.72617550398011,
+        "ma20": 38.3935,
+        "rsi14": 47.60510336822684,
         "bollinger": {
-          "upper": 42.48530347955159,
-          "middle": 38.582499999999996,
-          "lower": 34.6796965204484
+          "upper": 41.89784744282014,
+          "middle": 38.3935,
+          "lower": 34.88915255717987
         },
         "macd": {
-          "macd": -1.1717979164573578,
-          "signal": -1.236560342327671,
-          "histogram": 0.06476242587031322
+          "macd": -1.0155551385538715,
+          "signal": -1.192359301572911,
+          "histogram": 0.17680416301903956
         },
         "volatility_squeeze": {
-          "short_vol": 0.006994547852766951,
-          "long_vol": 0.018920062168343202,
-          "ratio": 0.3696894751471872,
-          "is_compressed": true
+          "short_vol": 0.012588512301689322,
+          "long_vol": 0.019355918788824287,
+          "ratio": 0.6503701756052869,
+          "is_compressed": false
         },
         "relative_position": {
-          "position": 0.23454833597464284,
+          "position": 0.3930269413629154,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 42.38,
-          "pullback_pct": 11.396885323265703,
+          "pullback_pct": 9.037281736668252,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
           "price": 36.97,
-          "days_ago": 2
+          "days_ago": 3
         },
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 60.27382449601989,
-            "bollinger": 63.22767089618648,
-            "ma20": 63.38041858355471,
-            "macd": 81.20633599087505
+            "rsi14": 52.39489663177316,
+            "bollinger": 47.7670593091356,
+            "ma20": 47.9618945915325,
+            "macd": 76.34384276404336
           },
-          "composite": 67.02206249165903,
-          "label": "技術面偏冷"
+          "composite": 56.11692332412115,
+          "label": "技術面中性"
         },
         "stage_signals": {
-          "trend_intact": false,
+          "trend_intact": true,
           "momentum_stabilizing": true,
           "macd_golden_cross": true
         }
@@ -251,11 +252,16 @@
         {
           "trading_date": "2026-12-04",
           "close": 37.55
+        },
+        {
+          "trading_date": "2026-12-07",
+          "close": 38.55
         }
       ],
       "ai_summary": {
         "text": "單日國際金價上漲 0.48%，搭配美元兌台幣單日升值 0.22%，共同帶動元大S&P黃金標的自身單日上漲 0.48%。雖然美元指數近 5 日上漲 0.61% 帶來偏空壓力，且近 7 日新聞顯示黃金 ETF 資金流出與避險需求降溫使短線承壓，但仍受惠於國際金價近 5 日上漲 3.95% 的底層支撐。然而，在美國就業數據影響與技術面偏冷的狀態下，市場資金與避險面情緒偏向謹慎，整體呈現反彈走慢與觀望格局。",
         "generated_date": "2026-12-07",
+        "basis": null,
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
       }
     },
@@ -268,59 +274,60 @@
       "pullback_scale": 2.0,
       "data_source": {
         "name": "TWSE STOCK_DAY",
-        "as_of": "2026-12-04"
+        "as_of": "2026-12-07"
       },
       "latest": {
-        "trading_date": "2026-12-04",
-        "close": 54.25,
-        "volume": 5111976,
-        "quote_time": null,
-        "is_realtime": false,
-        "prev_close": 53.8
+        "trading_date": "2026-12-07",
+        "close": 57.15,
+        "volume": 7239821,
+        "quote_time": "13:30:00",
+        "quote_date": "20261207",
+        "is_realtime": true,
+        "prev_close": 54.25
       },
       "indicators": {
-        "ma20": 57.79,
-        "rsi14": 38.2824500043612,
+        "ma20": 57.1625,
+        "rsi14": 46.13674970251668,
         "bollinger": {
-          "upper": 70.02603694012076,
-          "middle": 57.79,
-          "lower": 45.55396305987923
+          "upper": 68.11046213913804,
+          "middle": 57.1625,
+          "lower": 46.21453786086196
         },
         "macd": {
-          "macd": -3.786889570522689,
-          "signal": -3.978854991790443,
-          "histogram": 0.19196542126775418
+          "macd": -3.3273254495400835,
+          "signal": -3.8485490833403713,
+          "histogram": 0.5212236338002878
         },
         "volatility_squeeze": {
-          "short_vol": 0.013110848487880102,
-          "long_vol": 0.03785900483814681,
-          "ratio": 0.34630726676337736,
-          "is_compressed": true
+          "short_vol": 0.02502295073245608,
+          "long_vol": 0.03877473889980301,
+          "ratio": 0.6453415662479988,
+          "is_compressed": false
         },
         "relative_position": {
-          "position": 0.2005141388174807,
+          "position": 0.3496143958868894,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 69.8,
-          "pullback_pct": 22.277936962750715,
+          "pullback_pct": 18.12320916905444,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
           "price": 52.75,
-          "days_ago": 2
+          "days_ago": 3
         },
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 61.7175499956388,
-            "bollinger": 64.4654679342814,
-            "ma20": 80.62813635577089,
+            "rsi14": 53.86325029748332,
+            "bollinger": 50.05708825003748,
+            "ma20": 50.109337415263525,
             "macd": 100.0
           },
-          "composite": 76.70278857142277,
-          "label": "技術面偏冷"
+          "composite": 63.50741899069608,
+          "label": "技術面中性"
         },
         "stage_signals": {
           "trend_intact": false,
@@ -504,11 +511,23 @@
         {
           "trading_date": "2026-12-04",
           "close": 54.25
+        },
+        {
+          "trading_date": "2026-12-07",
+          "close": 57.15
         }
       ],
       "ai_summary": {
-        "text": "期元大S&P黃金正2 單日上漲 0.84%，主要受惠於國際金價單日上漲 0.48%，以及美元兌台幣單日上漲 0.22% 所帶來的匯兌優勢與槓桿效果。然而，美元指數近 5 日上漲 0.61% 帶來偏空影響，且近 7 日國際新聞顯示受美國就業數據、黃金 ETF 資金流出及避險需求降溫所壓抑，儘管國際金價近 5 日累計上漲 3.95%，短線反彈力道仍受阻。在技術面狀態偏冷的情況下，單日價格雖獲帶動，但整體市場在美元偏強與避險面承壓下仍呈現走慢與觀望格局。",
+        "text": "單日國際金價上揚與美元兌台幣升值，為槓桿型黃金 ETF 帶來單日推升力道。然而受美元指數走強的偏空因素影響，加上美國就業數據、黃金 ETF 資金流出及避險需求降溫，金價整體呈現觀望與反彈放緩格局。此外，美國公債殖利率與恐慌指數等因素表現中性，對市場並未構成主要的單向驅動力。",
         "generated_date": "2026-12-07",
+        "basis": {
+          "date": "2026-12-07",
+          "close": 57.15,
+          "ref": 54.25,
+          "intl_date": "2026-12-07",
+          "intl_close": 3795.10009765625,
+          "intl_ref": 3783.300048828125
+        },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
       }
     },
@@ -526,38 +545,39 @@
       },
       "latest": {
         "trading_date": "2026-12-07",
-        "close": 3800.89990234375,
+        "close": 3794.10009765625,
         "volume": null,
-        "quote_time": "2026-12-07 11:21",
+        "quote_time": "2026-12-07 15:46",
         "is_realtime": true,
-        "prev_close": 3783.300048828125
+        "prev_close": null,
+        "session_closed": false
       },
       "indicators": {
-        "ma20": 3764.714990234375,
-        "rsi14": 48.929430406724784,
+        "ma20": 3764.389990234375,
+        "rsi14": 48.5107925447751,
         "bollinger": {
-          "upper": 4088.4396365443718,
-          "middle": 3764.714990234375,
-          "lower": 3440.990343924378
+          "upper": 4087.978885051913,
+          "middle": 3764.389990234375,
+          "lower": 3440.801095416837
         },
         "macd": {
-          "macd": -80.31909236946285,
-          "signal": -107.53142579951093,
-          "histogram": 27.212333430048076
+          "macd": -80.83761088798155,
+          "signal": -107.63512950321467,
+          "histogram": 26.797518615233116
         },
         "volatility_squeeze": {
-          "short_vol": 0.01176061071405152,
-          "long_vol": 0.02080351741016485,
-          "ratio": 0.5653183777616926,
+          "short_vol": 0.011854330643471196,
+          "long_vol": 0.02077347970722835,
+          "ratio": 0.5706473258472127,
           "is_compressed": false
         },
         "relative_position": {
-          "position": 0.47771682300194707,
+          "position": 0.4668672170255355,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 7.604809875896221,
+          "pullback_pct": 7.762787758992587,
           "stage": "加碼 20%（前提：出現止跌）",
           "hint": "回檔已到紀律的加碼門檻；紀律另要求先出現止跌"
         },
@@ -568,12 +588,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 51.070569593275216,
-            "bollinger": 44.3030121675453,
-            "ma20": 45.101208522085386,
-            "macd": 71.12770683559823
+            "rsi14": 51.4892074552249,
+            "bollinger": 45.25476493264835,
+            "ma20": 45.92097159147386,
+            "macd": 71.30052141125465
           },
-          "composite": 52.90062427962603,
+          "composite": 53.49136634765044,
           "label": "技術面中性"
         },
         "stage_signals": {
@@ -1089,12 +1109,20 @@
         },
         {
           "trading_date": "2026-12-07",
-          "close": 3801.60009765625
+          "close": 3795.10009765625
         }
       ],
       "ai_summary": {
-        "text": "國際金價與 COMEX 黃金單日均上漲 0.48%，儘管近 5 日金價累積上漲 3.95%，但美元指數近 5 日上漲 0.61%（規則判斷偏空）與美國就業數據仍對短線帶來一定承壓。此外，依據近 7 日國際新聞顯示，黃金 ETF 資金出現流出且避險需求降溫，對資金面與避險情緒形成壓力。綜合而言，在技術面呈現中性的狀態下，金價單日雖微幅反彈 0.48%，但整體走勢因偏空的美元與降溫的避險買盤而呈放緩與觀望格局。",
+        "text": "國際金價在技術面維持中性的格局下展現韌性，呈現小幅上揚。然而，美元指數走強與美國就業數據對金價形成短線壓制，加上黃金 ETF 資金流出與避險需求降溫，持續對資金面與避險面形成壓力。整體而言，在美元偏強與避險情緒放緩的影響下，金價呈現反彈走慢與觀望整理的格局。",
         "generated_date": "2026-12-07",
+        "basis": {
+          "date": "2026-12-07",
+          "close": 3795.10009765625,
+          "ref": 3783.300048828125,
+          "intl_date": "2026-12-07",
+          "intl_close": 3795.10009765625,
+          "intl_ref": 3783.300048828125
+        },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
       }
     },
@@ -1113,38 +1141,38 @@
       },
       "latest": {
         "trading_date": "2026-12-07",
-        "close": 4029.0,
+        "close": 4017.0,
         "volume": null,
         "quote_time": null,
         "is_realtime": false,
         "prev_close": 3888.0
       },
       "indicators": {
-        "ma20": 3990.95,
-        "rsi14": 49.91452446960367,
+        "ma20": 3990.35,
+        "rsi14": 49.18528780809711,
         "bollinger": {
-          "upper": 4333.0309699471745,
-          "middle": 3990.95,
-          "lower": 3648.869030052825
+          "upper": 4332.203930795011,
+          "middle": 3990.35,
+          "lower": 3648.496069204989
         },
         "macd": {
-          "macd": -88.45162817625032,
-          "signal": -104.93003739376279,
-          "histogram": 16.478409217512464
+          "macd": -89.40889313351545,
+          "signal": -105.12149038521582,
+          "histogram": 15.712597251700373
         },
         "volatility_squeeze": {
-          "short_vol": 0.017002576754006404,
-          "long_vol": 0.018673517706065026,
-          "ratio": 0.9105181477662394,
+          "short_vol": 0.015921800485585384,
+          "long_vol": 0.018351186159295513,
+          "ratio": 0.8676169675016042,
           "is_compressed": false
         },
         "relative_position": {
-          "position": 0.41475409836065574,
+          "position": 0.3950819672131147,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 4386.0,
-          "pullback_pct": 8.13953488372093,
+          "pullback_pct": 8.41313269493844,
           "stage": "加碼 20%（前提：出現止跌）",
           "hint": "回檔已到紀律的加碼門檻；紀律另要求先出現止跌"
         },
@@ -1155,12 +1183,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 50.08547553039633,
-            "bollinger": 44.43845122313059,
-            "ma20": 45.232964582367586,
-            "macd": 71.95374241157865
+            "rsi14": 50.81471219190289,
+            "bollinger": 46.10213638058466,
+            "ma20": 46.66069392409186,
+            "macd": 72.25762836283681
           },
-          "composite": 52.927658436868285,
+          "composite": 53.958792714854056,
           "label": "技術面中性"
         },
         "stage_signals": {
@@ -1664,19 +1692,20 @@
         },
         {
           "trading_date": "2026-12-07",
-          "close": 4029.0
+          "close": 4017.0
         }
       ],
       "ai_summary": {
         "text": "台企銀黃金存摺單日上漲 3.63%，主要受國際金價單日上漲 0.48% 與美元兌台幣單日上漲 0.22% 的共同推升，且展現出近 5 日國際金價累計上漲 3.95% 的反彈動能。然而，美元指數近 5 日上漲 0.61% 對金價形成偏空壓力，加上近 7 日國際新聞顯示黃金 ETF 資金流出與避險需求降溫，使整體市場呈現反彈走慢與觀望格局。",
         "generated_date": "2026-12-07",
+        "basis": null,
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
       },
       "passbook_quote": {
-        "sell": 4029.0,
-        "buy": 3984.0,
+        "sell": 4017.0,
+        "buy": 3972.0,
         "spread": 45.0,
-        "listed_at": "2026-12-07 11:15:10"
+        "listed_at": "2026-12-07 15:10:08"
       }
     }
   },
@@ -2208,7 +2237,7 @@
       },
       {
         "date": "2026-12-07",
-        "close": 32.992000579833984
+        "close": 32.97800064086914
       }
     ],
     "stale": false,
@@ -2224,10 +2253,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 105.023,
+        "value": 104.944,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.606,
+        "change_5d": 0.531,
         "impact": "偏空",
         "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價",
         "as_of": "2026-12-07",
@@ -2260,10 +2289,10 @@
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 84.22,
+        "value": 84.32,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 2.209,
+        "change_5d": 2.33,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2272,10 +2301,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 32.992,
+        "value": 32.978,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.015,
+        "change_5d": -0.028,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-07",
@@ -2346,7 +2375,7 @@
   "backtest": {
     "name": "國際金價（COMEX 期貨）",
     "period": {
-      "from": "2021-12-06",
+      "from": "2021-12-07",
       "to": "2026-12-07"
     },
     "horizons": [
@@ -2357,29 +2386,29 @@
           {
             "key": "lump",
             "name": "一次買進",
-            "avg_return_pct": 10.7,
+            "avg_return_pct": 10.5,
             "beat_lump_pct": null,
-            "avg_worst_pct": -5.2,
+            "avg_worst_pct": -5.3,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 10.7
+            "avg_return_on_invested_pct": 10.5
           },
           {
             "key": "dca",
             "name": "定期定額（每月）",
-            "avg_return_pct": 6.1,
+            "avg_return_pct": 6.0,
             "beat_lump_pct": 26,
             "avg_worst_pct": -3.2,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 6.1
+            "avg_return_on_invested_pct": 6.0
           },
           {
             "key": "discipline",
             "name": "照紀律分批",
-            "avg_return_pct": 6.0,
-            "beat_lump_pct": 32,
-            "avg_worst_pct": -3.4,
+            "avg_return_pct": 5.9,
+            "beat_lump_pct": 34,
+            "avg_worst_pct": -3.5,
             "avg_invested_pct": 73,
-            "avg_return_on_invested_pct": 9.6
+            "avg_return_on_invested_pct": 9.5
           }
         ]
       },
@@ -2390,20 +2419,20 @@
           {
             "key": "lump",
             "name": "一次買進",
-            "avg_return_pct": 27.5,
+            "avg_return_pct": 27.4,
             "beat_lump_pct": null,
-            "avg_worst_pct": -4.3,
+            "avg_worst_pct": -4.4,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 27.5
+            "avg_return_on_invested_pct": 27.4
           },
           {
             "key": "dca",
             "name": "定期定額（每月）",
-            "avg_return_pct": 14.2,
-            "beat_lump_pct": 14,
+            "avg_return_pct": 14.1,
+            "beat_lump_pct": 13,
             "avg_worst_pct": -2.6,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 14.2
+            "avg_return_on_invested_pct": 14.1
           },
           {
             "key": "discipline",
@@ -2412,7 +2441,7 @@
             "beat_lump_pct": 19,
             "avg_worst_pct": -2.5,
             "avg_invested_pct": 78,
-            "avg_return_on_invested_pct": 23.1
+            "avg_return_on_invested_pct": 23.0
           }
         ]
       }
