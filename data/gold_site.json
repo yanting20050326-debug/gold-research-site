@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:24:42.872288+00:00",
+  "generated_at": "2026-12-14T02:28:56.736338+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -19,9 +19,9 @@
       },
       "latest": {
         "trading_date": "2026-12-11",
-        "close": 38.06,
+        "close": 37.989999999999995,
         "volume": 3359090,
-        "quote_time": "10:24:03",
+        "quote_time": "10:28:04",
         "quote_date": "20261214",
         "is_realtime": true,
         "prev_close": 37.34
@@ -301,9 +301,9 @@
       },
       "latest": {
         "trading_date": "2026-12-11",
-        "close": 55.724999999999994,
+        "close": 55.650000000000006,
         "volume": 4396528,
-        "quote_time": "10:23:59",
+        "quote_time": "10:27:59",
         "quote_date": "20261214",
         "is_realtime": true,
         "prev_close": 53.7
@@ -584,39 +584,39 @@
       },
       "latest": {
         "trading_date": "2026-12-14",
-        "close": 3735.89990234375,
+        "close": 3739.89990234375,
         "volume": null,
-        "quote_time": "2026-12-14 10:14",
+        "quote_time": "2026-12-14 10:18",
         "is_realtime": true,
         "prev_close": 3743.699951171875,
         "session_closed": false
       },
       "indicators": {
-        "ma20": 3709.239990234375,
-        "rsi14": 44.376919932670944,
+        "ma20": 3709.449987792969,
+        "rsi14": 44.683862414653284,
         "bollinger": {
-          "upper": 3903.0424277795596,
-          "middle": 3709.239990234375,
-          "lower": 3515.4375526891904
+          "upper": 3903.3757172310834,
+          "middle": 3709.449987792969,
+          "lower": 3515.5242583548543
         },
         "macd": {
-          "macd": -49.01370362977923,
-          "signal": -72.44089988022363,
-          "histogram": 23.427196250444396
+          "macd": -48.67866478985752,
+          "signal": -72.37389211223929,
+          "histogram": 23.69522732238177
         },
         "volatility_squeeze": {
-          "short_vol": 0.006331754369042643,
-          "long_vol": 0.01951411162175869,
-          "ratio": 0.3244705417172355,
+          "short_vol": 0.006363559704217835,
+          "long_vol": 0.019514626480480128,
+          "ratio": 0.3260918014794239,
           "is_compressed": true
         },
         "relative_position": {
-          "position": 0.3677182655952898,
+          "position": 0.37472869872375314,
           "label": "區間中段"
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 9.206466127794993,
+          "pullback_pct": 9.10438929775793,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
@@ -627,12 +627,12 @@
         "prior_low_broken": false,
         "technical_score": {
           "scores": {
-            "rsi14": 55.623080067329056,
-            "bollinger": 43.17347055262633,
-            "ma20": 46.43323686157227,
-            "macd": 63.12035341981998
+            "rsi14": 55.316137585346716,
+            "bollinger": 42.149078247892234,
+            "ma20": 45.89562945302059,
+            "macd": 63.016034134857776
           },
-          "composite": 52.08753522533691,
+          "composite": 51.59421985527933,
           "label": "技術面中性"
         },
         "stage_signals": {
@@ -1148,7 +1148,7 @@
         },
         {
           "trading_date": "2026-12-14",
-          "close": 3735.699951171875
+          "close": 3739.89990234375
         }
       ],
       "ai_summary": {
@@ -2283,7 +2283,7 @@
       },
       {
         "date": "2026-12-14",
-        "close": 33.05500030517578
+        "close": 33.05099868774414
       }
     ],
     "stale": false,
@@ -2299,10 +2299,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 105.542,
+        "value": 105.539,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.862,
+        "change_5d": 0.859,
         "impact": "偏空",
         "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價",
         "as_of": "2026-12-14",
@@ -2347,10 +2347,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 33.055,
+        "value": 33.051,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.046,
+        "change_5d": 0.034,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-14",
