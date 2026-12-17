@@ -303,6 +303,14 @@
     #plan-summary .plan-actions, #plan-summary .review-btn, #plan-summary .plan-ai .note { display: none; }
   }
 
+  .add-check.on { border-color: #00b37e; box-shadow: 0 0 0 2px rgba(0, 179, 126, 0.15); }
+  .add-verdict { font-size: 16px; font-weight: 700; margin: 4px 0 10px; color: var(--brand-dark); }
+  .add-check.on .add-verdict { color: #008a61; }
+  .add-list { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 6px; }
+  .add-list li { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; padding: 6px 10px; border-radius: 8px; background: #f3f6fb; }
+  .add-list li.ok b { color: #008a61; }
+  .add-list li.no b { color: #b42318; }
+  .add-list span { color: var(--text-soft, #5b6b82); font-size: 13.5px; }
   /* AI 小幫手（GOLDA） */
   .shell { padding-bottom: 84px; }
   .assistant-fab { position: fixed; right: 16px; bottom: 16px; z-index: 60; border: 0; cursor: pointer; font: inherit; font-weight: 700; font-size: 15px; color: #fff; background: var(--brand); padding: 12px 20px; border-radius: 999px; box-shadow: 0 8px 22px rgba(10, 102, 255, 0.35); }
@@ -376,18 +384,16 @@
     <section id="plan" class="plan" aria-labelledby="plan-title"></section>
   </main>
 <script>
-const SITE_DATA = {"generated_at": "2026-12-17T06:32:42.083243+00:00", "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。", "auto_refresh_seconds": 60, "live_refresh_seconds": 15, "live_quotes_url": "https://gold-quote-worker.abilabnpust.workers.dev/", "assistant_url": "https://gold-quote-worker.abilabnpust.workers.dev/chat", "targets": {"00635U": {"code": "00635U", "display_name": "元大S&P黃金", "asset_class": "commodity_futures_etf", "asset_class_note": "商品期貨型ETF，追蹤COMEX黃金期貨，受美元、實質利率、避險情緒、通膨預期影響，不是公司基本面驅動；沒有槓桿，長期持有不會有槓桿耗損，但期貨轉倉遇到正價差時會有小幅轉倉成本，長期報酬可能略遜於現貨金價；MA/RSI/布林/MACD 是通用技術工具，解讀方式跟股票型ETF不同。", "badge": "商品／避險資產，非股票型ETF", "pullback_scale": 1.0, "data_source": {"name": "TWSE STOCK_DAY", "as_of": "2026-12-17"}, "latest": {"trading_date": "2026-12-17", "close": 37.66, "volume": 2085000, "quote_time": "13:30:00", "quote_date": "20261217", "is_realtime": true, "prev_close": 37.77}, "indicators": {"ma20": 37.5415, "rsi14": 42.87785509981584, "bollinger": {"upper": 38.97717788866444, "middle": 37.5415, "lower": 36.105822111335556}, "macd": {"macd": -0.5383646207834616, "signal": -0.7059119373259592, "histogram": 0.16754731654249766}, "volatility_squeeze": {"short_vol": 0.01808060901395643, "long_vol": 0.019981723651311678, "ratio": 0.9048573250971544, "is_compressed": false}, "relative_position": {"position": 0.25399361022364164, "label": "區間中段"}, "pullback_stage": {"recent_high": 42.33, "pullback_pct": 11.032364753130173, "stage": "最後 40%（等重新轉強）", "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"}, "prior_low": {"price": 37.34, "days_ago": 4}, "prior_low_broken": false, "technical_score": {"scores": {"rsi14": 57.12214490018416, "bollinger": 45.87302970479564, "ma20": 48.4217466004289, "macd": 64.29539619711794}, "composite": 53.92807935063166, "label": "技術面中性"}, "stage_signals": {"trend_intact": true, "momentum_stabilizing": false, "macd_golden_cross": false}}, "chart": [{"trading_date": "2026-10-01", "close": 43.1}, {"trading_date": "2026-10-02", "close": 43.08}, {"trading_date": "2026-10-05", "close": 42.62}, {"trading_date": "2026-10-06", "close": 42.45}, {"trading_date": "2026-10-07", "close": 42.57}, {"trading_date": "2026-10-08", "close": 42.51}, {"trading_date": "2026-10-12", "close": 43.08}, {"trading_date": "2026-10-13", "close": 43.18}, {"trading_date": "2026-10-14", "close": 42.84}, {"trading_date": "2026-10-15", "close": 42.6}, {"trading_date": "2026-10-16", "close": 42.97}, {"trading_date": "2026-10-19", "close": 42.98}, {"trading_date": "2026-10-20", "close": 42.55}, {"trading_date": "2026-10-21", "close": 42.43}, {"trading_date": "2026-10-22", "close": 42.08}, {"trading_date": "2026-10-27", "close": 41.21}, {"trading_date": "2026-10-28", "close": 41.48}, {"trading_date": "2026-10-29", "close": 41.56}, {"trading_date": "2026-10-30", "close": 41.09}, {"trading_date": "2026-11-02", "close": 40.1}, {"trading_date": "2026-11-03", "close": 40.26}, {"trading_date": "2026-11-04", "close": 40.65}, {"trading_date": "2026-11-05", "close": 42.38}, {"trading_date": "2026-11-06", "close": 41.47}, {"trading_date": "2026-11-09", "close": 42.33}, {"trading_date": "2026-11-10", "close": 42.31}, {"trading_date": "2026-11-11", "close": 41.66}, {"trading_date": "2026-11-12", "close": 40.82}, {"trading_date": "2026-11-13", "close": 40.25}, {"trading_date": "2026-11-16", "close": 39.74}, {"trading_date": "2026-11-17", "close": 39.8}, {"trading_date": "2026-11-18", "close": 38.88}, {"trading_date": "2026-11-19", "close": 38.25}, {"trading_date": "2026-11-20", "close": 36.07}, {"trading_date": "2026-11-23", "close": 37.1}, {"trading_date": "2026-11-24", "close": 37.25}, {"trading_date": "2026-11-25", "close": 36.32}, {"trading_date": "2026-11-26", "close": 36.85}, {"trading_date": "2026-11-27", "close": 37.4}, {"trading_date": "2026-11-30", "close": 37.5}, {"trading_date": "2026-12-01", "close": 37.23}, {"trading_date": "2026-12-02", "close": 36.97}, {"trading_date": "2026-12-03", "close": 37.37}, {"trading_date": "2026-12-04", "close": 37.55}, {"trading_date": "2026-12-07", "close": 38.55}, {"trading_date": "2026-12-08", "close": 38.62}, {"trading_date": "2026-12-09", "close": 38.57}, {"trading_date": "2026-12-10", "close": 38.88}, {"trading_date": "2026-12-11", "close": 37.34}, {"trading_date": "2026-12-14", "close": 37.91}, {"trading_date": "2026-12-15", "close": 37.92}, {"trading_date": "2026-12-16", "close": 37.77}, {"trading_date": "2026-12-17", "close": 37.66}], "ai_summary": {"text": "近期金價主要受市場對聯準會升息預期增強及美元指數強勢的利空因素壓制。儘管AI市場憂慮帶動恐慌指數升高，提供避險需求並刺激單日國際金價反彈，但受美元整體走勢與匯率影響，元大S&P黃金單日仍呈現微幅拉回整理。", "generated_date": "2026-12-17", "basis": {"date": "2026-12-17", "close": 37.66, "ref": 37.77, "intl_date": "2026-12-17", "intl_close": 3698.0, "intl_ref": 3638.800048828125}, "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"}}, "GCF": {"code": "GCF", "display_name": "國際盤黃金（COMEX）", "asset_class": "commodity_futures", "asset_class_note": "追蹤COMEX黃金期貨（Yahoo Finance代碼GC=F），不是銀行間即期黃金報價（真正的XAUUSD）；兩者走勢高度連動、價差通常很小，但不是同一個報價來源。是台灣黃金黃金 ETF（例如 00635U）的定價基礎，本身無法在台灣交易所直接買賣。", "badge": "COMEX期貨報價，非台股標的", "pullback_scale": 1.0, "quote_delay_note": "Yahoo Finance 免費期貨資料通常延遲約 10 分鐘，此標的的即時價格不會比這個延遲更即時，跟 TWSE 標的的近乎即時報價不同。", "data_source": {"name": "Yahoo Finance (GC=F)", "as_of": "2026-12-17"}, "latest": {"trading_date": "2026-12-17", "close": 3698.60009765625, "volume": null, "quote_time": "2026-12-17 14:22", "is_realtime": true, "prev_close": 3638.800048828125, "session_closed": false}, "indicators": {"ma20": 3687.775012207031, "rsi14": 44.299424029355436, "bollinger": {"upper": 3854.160686464653, "middle": 3687.775012207031, "lower": 3521.3893379494093}, "macd": {"macd": -51.14388809176853, "signal": -62.44349415220395, "histogram": 11.299606060435416}, "volatility_squeeze": {"short_vol": 0.016328129148497714, "long_vol": 0.019936920879364765, "ratio": 0.8189895143435993, "is_compressed": false}, "relative_position": {"position": 0.3064598025847687, "label": "區間中段"}, "pullback_stage": {"recent_high": 4114.5, "pullback_pct": 10.098432373313889, "stage": "最後 40%（等重新轉強）", "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"}, "prior_low": {"price": 3627.699951171875, "days_ago": 12}, "prior_low_broken": false, "technical_score": {"scores": {"rsi14": 55.700575970644564, "bollinger": 46.626816628579206, "ma20": 48.47808126094831, "macd": 63.826409324619775}, "composite": 53.657970796197965, "label": "技術面中性"}, "stage_signals": {"trend_intact": true, "momentum_stabilizing": true, "macd_golden_cross": false}}, "chart": [{"trading_date": "2026-06-17", "close": 4381.39990234375}, {"trading_date": "2026-06-18", "close": 4245.89990234375}, {"trading_date": "2026-06-22", "close": 4202.7001953125}, {"trading_date": "2026-06-23", "close": 4149.39990234375}, {"trading_date": "2026-06-24", "close": 4008.800048828125}, {"trading_date": "2026-06-25", "close": 4047.60009765625}, {"trading_date": "2026-06-26", "close": 4096.2998046875}, {"trading_date": "2026-06-29", "close": 4038.89990234375}, {"trading_date": "2026-06-30", "close": 4038.5}, {"trading_date": "2026-07-01", "close": 4082.39990234375}, {"trading_date": "2026-07-02", "close": 4125.7001953125}, {"trading_date": "2026-07-06", "close": 4167.5}, {"trading_date": "2026-07-07", "close": 4157.39990234375}, {"trading_date": "2026-07-08", "close": 4082.39990234375}, {"trading_date": "2026-07-09", "close": 4140.7998046875}, {"trading_date": "2026-07-10", "close": 4113.7001953125}, {"trading_date": "2026-07-13", "close": 4005.699951171875}, {"trading_date": "2026-07-14", "close": 4069.699951171875}, {"trading_date": "2026-07-15", "close": 4051.800048828125}, {"trading_date": "2026-07-16", "close": 3992.10009765625}, {"trading_date": "2026-07-17", "close": 4018.800048828125}, {"trading_date": "2026-07-20", "close": 4015.89990234375}, {"trading_date": "2026-07-21", "close": 4076.39990234375}, {"trading_date": "2026-07-22", "close": 4151.89990234375}, {"trading_date": "2026-07-23", "close": 4050.199951171875}, {"trading_date": "2026-07-24", "close": 4070.800048828125}, {"trading_date": "2026-07-27", "close": 4077.0}, {"trading_date": "2026-07-28", "close": 4038.699951171875}, {"trading_date": "2026-07-29", "close": 4036.300048828125}, {"trading_date": "2026-07-30", "close": 4100.10009765625}, {"trading_date": "2026-07-31", "close": 4107.0}, {"trading_date": "2026-08-03", "close": 4090.5}, {"trading_date": "2026-08-04", "close": 4152.60009765625}, {"trading_date": "2026-08-05", "close": 4305.2001953125}, {"trading_date": "2026-08-06", "close": 4299.60009765625}, {"trading_date": "2026-08-07", "close": 4399.7001953125}, {"trading_date": "2026-08-10", "close": 4419.7001953125}, {"trading_date": "2026-08-11", "close": 4441.10009765625}, {"trading_date": "2026-08-12", "close": 4467.5}, {"trading_date": "2026-08-13", "close": 4420.39990234375}, {"trading_date": "2026-08-14", "close": 4437.2998046875}, {"trading_date": "2026-08-17", "close": 4473.7001953125}, {"trading_date": "2026-08-18", "close": 4420.60009765625}, {"trading_date": "2026-08-19", "close": 4545.2998046875}, {"trading_date": "2026-08-20", "close": 4571.39990234375}, {"trading_date": "2026-08-21", "close": 4680.60009765625}, {"trading_date": "2026-08-24", "close": 4697.7998046875}, {"trading_date": "2026-08-25", "close": 4694.5}, {"trading_date": "2026-08-26", "close": 4653.2998046875}, {"trading_date": "2026-08-27", "close": 4664.0}, {"trading_date": "2026-08-28", "close": 4529.89990234375}, {"trading_date": "2026-08-31", "close": 4481.5}, {"trading_date": "2026-09-01", "close": 4396.39990234375}, {"trading_date": "2026-09-02", "close": 4414.60009765625}, {"trading_date": "2026-09-03", "close": 4539.89990234375}, {"trading_date": "2026-09-04", "close": 4476.60009765625}, {"trading_date": "2026-09-08", "close": 4439.0}, {"trading_date": "2026-09-09", "close": 4460.7001953125}, {"trading_date": "2026-09-10", "close": 4407.2998046875}, {"trading_date": "2026-09-11", "close": 4408.89990234375}, {"trading_date": "2026-09-14", "close": 4351.89990234375}, {"trading_date": "2026-09-15", "close": 4332.7998046875}, {"trading_date": "2026-09-16", "close": 4387.5}, {"trading_date": "2026-09-17", "close": 4399.7001953125}, {"trading_date": "2026-09-18", "close": 4424.89990234375}, {"trading_date": "2026-09-21", "close": 4383.89990234375}, {"trading_date": "2026-09-22", "close": 4376.39990234375}, {"trading_date": "2026-09-23", "close": 4318.39990234375}, {"trading_date": "2026-09-24", "close": 4298.0}, {"trading_date": "2026-09-25", "close": 4321.2001953125}, {"trading_date": "2026-09-28", "close": 4168.39990234375}, {"trading_date": "2026-09-29", "close": 4179.7001953125}, {"trading_date": "2026-09-30", "close": 4186.7001953125}, {"trading_date": "2026-10-01", "close": 4202.2998046875}, {"trading_date": "2026-10-02", "close": 4162.2998046875}, {"trading_date": "2026-10-05", "close": 4156.7998046875}, {"trading_date": "2026-10-06", "close": 4187.10009765625}, {"trading_date": "2026-10-07", "close": 4140.7001953125}, {"trading_date": "2026-10-08", "close": 4157.0}, {"trading_date": "2026-10-09", "close": 4216.2998046875}, {"trading_date": "2026-10-12", "close": 4190.60009765625}, {"trading_date": "2026-10-13", "close": 4177.2998046875}, {"trading_date": "2026-10-14", "close": 4107.89990234375}, {"trading_date": "2026-10-15", "close": 4170.10009765625}, {"trading_date": "2026-10-16", "close": 4181.10009765625}, {"trading_date": "2026-10-19", "close": 4160.10009765625}, {"trading_date": "2026-10-20", "close": 4142.60009765625}, {"trading_date": "2026-10-21", "close": 4150.0}, {"trading_date": "2026-10-22", "close": 4060.39990234375}, {"trading_date": "2026-10-23", "close": 4007.89990234375}, {"trading_date": "2026-10-26", "close": 4038.39990234375}, {"trading_date": "2026-10-27", "close": 4074.60009765625}, {"trading_date": "2026-10-28", "close": 4051.60009765625}, {"trading_date": "2026-10-29", "close": 4031.39990234375}, {"trading_date": "2026-10-30", "close": 3898.89990234375}, {"trading_date": "2026-11-02", "close": 3969.60009765625}, {"trading_date": "2026-11-03", "close": 3940.39990234375}, {"trading_date": "2026-11-04", "close": 4073.0}, {"trading_date": "2026-11-05", "close": 4113.5}, {"trading_date": "2026-11-06", "close": 4074.89990234375}, {"trading_date": "2026-11-09", "close": 4114.5}, {"trading_date": "2026-11-10", "close": 4030.199951171875}, {"trading_date": "2026-11-11", "close": 4000.5}, {"trading_date": "2026-11-12", "close": 3885.300048828125}, {"trading_date": "2026-11-13", "close": 3886.300048828125}, {"trading_date": "2026-11-16", "close": 3853.0}, {"trading_date": "2026-11-17", "close": 3864.199951171875}, {"trading_date": "2026-11-18", "close": 3741.89990234375}, {"trading_date": "2026-11-19", "close": 3685.5}, {"trading_date": "2026-11-20", "close": 3515.39990234375}, {"trading_date": "2026-11-23", "close": 3651.39990234375}, {"trading_date": "2026-11-24", "close": 3561.89990234375}, {"trading_date": "2026-11-25", "close": 3535.800048828125}, {"trading_date": "2026-11-27", "close": 3639.60009765625}, {"trading_date": "2026-11-30", "close": 3665.800048828125}, {"trading_date": "2026-12-01", "close": 3627.699951171875}, {"trading_date": "2026-12-02", "close": 3679.5}, {"trading_date": "2026-12-03", "close": 3770.89990234375}, {"trading_date": "2026-12-04", "close": 3783.300048828125}, {"trading_date": "2026-12-07", "close": 3784.800048828125}, {"trading_date": "2026-12-08", "close": 3797.10009765625}, {"trading_date": "2026-12-09", "close": 3801.800048828125}, {"trading_date": "2026-12-10", "close": 3745.800048828125}, {"trading_date": "2026-12-11", "close": 3743.699951171875}, {"trading_date": "2026-12-14", "close": 3689.60009765625}, {"trading_date": "2026-12-15", "close": 3738.10009765625}, {"trading_date": "2026-12-16", "close": 3638.800048828125}, {"trading_date": "2026-12-17", "close": 3699.0}], "ai_summary": {"text": "國際金價單日呈現上漲走勢，主因是市場對科技產業的疑慮引發市場壓力，導致恐慌情緒升溫並激起強勁的避險需求。雖然近五日金價受到聯準會升息預期增溫與美元走強的偏空壓制，但短期的避險買盤發揮了關鍵支撐作用。在技術面與美債殖利率均呈中性的背景下，市場避險情緒的急升成為推動單日金價走揚的核心動力。", "generated_date": "2026-12-17", "basis": {"date": "2026-12-17", "close": 3702.10009765625, "ref": 3638.800048828125, "intl_date": "2026-12-17", "intl_close": 3702.10009765625, "intl_ref": 3638.800048828125}, "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"}}}, "macro_context": {"data_source": {"name": "Yahoo Finance", "as_of": "2026-12-17"}, "usdtwd": [{"date": "2026-06-16", "close": 31.563899993896484}, {"date": "2026-06-17", "close": 31.638399124145508}, {"date": "2026-06-18", "close": 31.635900497436523}, {"date": "2026-06-21", "close": 31.70199966430664}, {"date": "2026-06-22", "close": 31.687000274658203}, {"date": "2026-06-23", "close": 31.70210075378418}, {"date": "2026-06-24", "close": 31.808000564575195}, {"date": "2026-06-25", "close": 31.860000610351562}, {"date": "2026-06-28", "close": 31.847000122070312}, {"date": "2026-06-29", "close": 31.86590003967285}, {"date": "2026-06-30", "close": 31.834400177001953}, {"date": "2026-07-01", "close": 31.894800186157227}, {"date": "2026-07-02", "close": 31.93090057373047}, {"date": "2026-07-05", "close": 31.92799949645996}, {"date": "2026-07-06", "close": 32.054901123046875}, {"date": "2026-07-07", "close": 32.13589859008789}, {"date": "2026-07-08", "close": 32.10919952392578}, {"date": "2026-07-09", "close": 32.097198486328125}, {"date": "2026-07-12", "close": 32.099098205566406}, {"date": "2026-07-13", "close": 32.1619987487793}, {"date": "2026-07-14", "close": 32.1338996887207}, {"date": "2026-07-15", "close": 32.210899353027344}, {"date": "2026-07-16", "close": 32.26430130004883}, {"date": "2026-07-19", "close": 32.3129997253418}, {"date": "2026-07-20", "close": 32.275901794433594}, {"date": "2026-07-21", "close": 32.325401306152344}, {"date": "2026-07-22", "close": 32.37910079956055}, {"date": "2026-07-23", "close": 32.29899978637695}, {"date": "2026-07-26", "close": 32.32229995727539}, {"date": "2026-07-27", "close": 32.301998138427734}, {"date": "2026-07-28", "close": 32.363800048828125}, {"date": "2026-07-29", "close": 32.348899841308594}, {"date": "2026-07-30", "close": 32.39500045776367}, {"date": "2026-08-02", "close": 32.29309844970703}, {"date": "2026-08-03", "close": 32.395999908447266}, {"date": "2026-08-04", "close": 32.39509963989258}, {"date": "2026-08-05", "close": 32.264801025390625}, {"date": "2026-08-06", "close": 32.2067985534668}, {"date": "2026-08-09", "close": 32.23509979248047}, {"date": "2026-08-10", "close": 32.22710037231445}, {"date": "2026-08-11", "close": 32.20909881591797}, {"date": "2026-08-12", "close": 32.202301025390625}, {"date": "2026-08-13", "close": 32.12409973144531}, {"date": "2026-08-16", "close": 31.99020004272461}, {"date": "2026-08-17", "close": 31.850299835205078}, {"date": "2026-08-18", "close": 31.881900787353516}, {"date": "2026-08-19", "close": 31.815099716186523}, {"date": "2026-08-20", "close": 31.838300704956055}, {"date": "2026-08-23", "close": 31.82200050354004}, {"date": "2026-08-24", "close": 31.812000274658203}, {"date": "2026-08-25", "close": 31.841899871826172}, {"date": "2026-08-26", "close": 31.80590057373047}, {"date": "2026-08-27", "close": 31.660900115966797}, {"date": "2026-08-30", "close": 31.625999450683594}, {"date": "2026-08-31", "close": 31.687999725341797}, {"date": "2026-09-01", "close": 31.674999237060547}, {"date": "2026-09-02", "close": 31.726200103759766}, {"date": "2026-09-03", "close": 31.69540023803711}, {"date": "2026-09-06", "close": 31.621000289916992}, {"date": "2026-09-07", "close": 31.504899978637695}, {"date": "2026-09-08", "close": 31.49920082092285}, {"date": "2026-09-09", "close": 31.464000701904297}, {"date": "2026-09-10", "close": 31.635000228881836}, {"date": "2026-09-13", "close": 31.67620086669922}, {"date": "2026-09-14", "close": 31.717599868774414}, {"date": "2026-09-15", "close": 31.773399353027344}, {"date": "2026-09-16", "close": 31.859600067138672}, {"date": "2026-09-17", "close": 31.85110092163086}, {"date": "2026-09-20", "close": 31.809099197387695}, {"date": "2026-09-21", "close": 31.738399505615234}, {"date": "2026-09-22", "close": 31.679500579833984}, {"date": "2026-09-23", "close": 31.789499282836914}, {"date": "2026-09-24", "close": 31.80620002746582}, {"date": "2026-09-27", "close": 31.77869987487793}, {"date": "2026-09-28", "close": 31.78219985961914}, {"date": "2026-09-29", "close": 31.850000381469727}, {"date": "2026-09-30", "close": 31.867900848388672}, {"date": "2026-10-01", "close": 31.88680076599121}, {"date": "2026-10-04", "close": 31.834400177001953}, {"date": "2026-10-05", "close": 31.751399993896484}, {"date": "2026-10-06", "close": 31.776899337768555}, {"date": "2026-10-07", "close": 31.84830093383789}, {"date": "2026-10-08", "close": 31.925399780273438}, {"date": "2026-10-11", "close": 31.916099548339844}, {"date": "2026-10-12", "close": 31.927799224853516}, {"date": "2026-10-13", "close": 32.10499954223633}, {"date": "2026-10-14", "close": 32.18989944458008}, {"date": "2026-10-15", "close": 32.326900482177734}, {"date": "2026-10-18", "close": 32.387001037597656}, {"date": "2026-10-19", "close": 32.480201721191406}, {"date": "2026-10-20", "close": 32.577598571777344}, {"date": "2026-10-21", "close": 32.36589813232422}, {"date": "2026-10-22", "close": 32.59700012207031}, {"date": "2026-10-26", "close": 32.57080078125}, {"date": "2026-10-27", "close": 32.5348014831543}, {"date": "2026-10-28", "close": 32.425498962402344}, {"date": "2026-10-29", "close": 32.3828010559082}, {"date": "2026-10-30", "close": 32.566898345947266}, {"date": "2026-11-02", "close": 32.60639953613281}, {"date": "2026-11-03", "close": 32.58509826660156}, {"date": "2026-11-04", "close": 32.733001708984375}, {"date": "2026-11-05", "close": 32.82120132446289}, {"date": "2026-11-06", "close": 33.10929870605469}, {"date": "2026-11-09", "close": 32.76029968261719}, {"date": "2026-11-10", "close": 32.78860092163086}, {"date": "2026-11-11", "close": 32.953800201416016}, {"date": "2026-11-12", "close": 32.861900329589844}, {"date": "2026-11-13", "close": 32.93899917602539}, {"date": "2026-11-16", "close": 32.876399993896484}, {"date": "2026-11-17", "close": 32.96289825439453}, {"date": "2026-11-18", "close": 32.91080093383789}, {"date": "2026-11-19", "close": 32.929901123046875}, {"date": "2026-11-20", "close": 33.02629852294922}, {"date": "2026-11-23", "close": 32.9546012878418}, {"date": "2026-11-24", "close": 32.8484992980957}, {"date": "2026-11-25", "close": 32.92100143432617}, {"date": "2026-11-26", "close": 33.18899917602539}, {"date": "2026-11-27", "close": 32.91790008544922}, {"date": "2026-11-30", "close": 32.987098693847656}, {"date": "2026-12-01", "close": 32.87289810180664}, {"date": "2026-12-02", "close": 32.9010009765625}, {"date": "2026-12-03", "close": 32.96269989013672}, {"date": "2026-12-04", "close": 32.917999267578125}, {"date": "2026-12-07", "close": 33.039798736572266}, {"date": "2026-12-08", "close": 32.96480178833008}, {"date": "2026-12-09", "close": 32.96070098876953}, {"date": "2026-12-10", "close": 32.999000549316406}, {"date": "2026-12-11", "close": 33.036598205566406}, {"date": "2026-12-14", "close": 33.04439926147461}, {"date": "2026-12-15", "close": 33.05459976196289}, {"date": "2026-12-16", "close": 33.10390090942383}, {"date": "2026-12-17", "close": 33.06100082397461}], "stale": false, "note": "總體背景參考，非本頁技術指標，僅供市場情緒判讀。", "divergence": {"same_direction_days": 1, "checked_days": 5, "is_divergent": false}}, "market_drivers": {"indicators": [{"key": "usd_index", "name": "美元指數", "value": 106.479, "unit": "", "change_mode": "pct", "change_5d": 0.766, "impact": "偏空", "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價", "as_of": "2026-12-17", "stale": false}, {"key": "us10y", "name": "美國 10 年期公債殖利率", "value": 4.895, "unit": "%", "change_mode": "abs", "change_5d": -0.042, "impact": "中性", "reason": "5 日變化不大，對金價影響有限", "as_of": "2026-12-16", "stale": false}, {"key": "vix", "name": "VIX 恐慌指數", "value": 23.77, "unit": "", "change_mode": "pct", "change_5d": 14.665, "impact": "偏多", "reason": "市場恐慌升溫，避險需求通常支撐金價", "as_of": "2026-12-16", "stale": false}, {"key": "oil", "name": "WTI 原油", "value": 80.06, "unit": "", "change_mode": "pct", "change_5d": -2.259, "impact": "中性", "reason": "5 日變化不大，對金價影響有限", "as_of": "2026-12-17", "stale": false}, {"key": "usdtwd", "name": "美元兌台幣", "value": 33.061, "unit": "", "change_mode": "pct", "change_5d": 0.188, "impact": "中性", "reason": "5 日變化不大，對金價影響有限", "as_of": "2026-12-17", "stale": false}], "news": {"overall": "近 5 日國際金價下跌 3.16%。主因聯準會升息押注（1月升息機率達82%）與美元指數上漲 1.77% 至 106.498 形成顯著利空；然而，AI憂慮引爆市場壓力，使VIX恐慌指數大漲 14.66%，提供部分避險需求。", "factors": [{"name": "利率與聯準會", "view": "偏空", "summary": "聯準會決策與市場對1月升息押注（機率達82%）持續上升，對金價形成顯著下行壓力。"}, {"name": "美元", "view": "偏空", "summary": "美元走強且美元指數5日上漲1.77%至106.498，壓抑以美元計價的金價表現。"}, {"name": "通膨", "view": "偏空", "summary": "市場焦點轉向美國通膨報告，結合WTI原油價格5日下跌3.72%，對金價影響偏空。"}, {"name": "地緣政治與避險", "view": "偏多", "summary": "AI憂慮拖累股市並帶來市場壓力，帶動VIX恐慌指數大漲14.66%，激發避險買盤。"}], "sources": [{"title": "Gold dips to two - week low as dollar, yields rise; Fed hike concerns loom", "url": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom", "domain": "kitco.com", "date": "2026-12-16"}, {"title": "Gold price prediction: Gold price today: Gold rate crashes after US Fed decision, Silver falls too. What to expect for bullion throughout December?", "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-crashes-after-us-fed-decision-silver-falls-too-what-to-expect-for-bullion-throughout-december/articleshow/136626294.cms", "domain": "economictimes.indiatimes.com", "date": "2026-12-10"}, {"title": "Gold muted as rate hike bets weigh; US inflation report in focus", "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus", "domain": "businesstimes.com.sg", "date": "2026-12-15"}, {"title": "Gold Falls as Dollar Strength and Rate Expectations Pressure Bullion", "url": "https://econotimes.com/Gold-Falls-as-Dollar-Strength-and-Rate-Expectations-Pressure-Bullion-1787196", "domain": "econotimes.com", "date": "2026-12-16"}, {"title": "Gold, silver slide as Fed rate hike bets hit bullion; 82% odds of January hike", "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16", "domain": "businesstoday.in", "date": "2026-12-16"}, {"title": "UBS forecast sees gold back above $5,500 / oz in 2027 if AI bet fails and economy falters", "url": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy", "domain": "kitco.com", "date": "2026-12-16"}], "generated_date": "2026-12-17", "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"}, "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"}, "backtest": {"name": "國際金價（COMEX 期貨）", "period": {"from": "2021-12-17", "to": "2026-12-17"}, "horizons": [{"months": 6, "windows": 221, "strategies": [{"key": "lump", "name": "一次買進", "avg_return_pct": 10.3, "beat_lump_pct": null, "avg_worst_pct": -5.3, "avg_invested_pct": 100, "avg_return_on_invested_pct": 10.3}, {"key": "dca", "name": "定期定額（每月）", "avg_return_pct": 5.8, "beat_lump_pct": 24, "avg_worst_pct": -3.2, "avg_invested_pct": 100, "avg_return_on_invested_pct": 5.8}, {"key": "discipline", "name": "照紀律分批", "avg_return_pct": 5.7, "beat_lump_pct": 32, "avg_worst_pct": -3.5, "avg_invested_pct": 73, "avg_return_on_invested_pct": 9.3}]}, {"months": 12, "windows": 196, "strategies": [{"key": "lump", "name": "一次買進", "avg_return_pct": 27.3, "beat_lump_pct": null, "avg_worst_pct": -4.4, "avg_invested_pct": 100, "avg_return_on_invested_pct": 27.3}, {"key": "dca", "name": "定期定額（每月）", "avg_return_pct": 14.1, "beat_lump_pct": 14, "avg_worst_pct": -2.7, "avg_invested_pct": 100, "avg_return_on_invested_pct": 14.1}, {"key": "discipline", "name": "照紀律分批", "avg_return_pct": 16.9, "beat_lump_pct": 19, "avg_worst_pct": -2.6, "avg_invested_pct": 78, "avg_return_on_invested_pct": 22.9}]}], "notes": ["簡化版紀律：只用回檔門檻（近 30 天高點回檔 3／4／6／9% 投入 20／20／20／40%），沒有納入趨勢、止跌、轉強與跌破前低停止加碼等前提。", "沒有計手續費與買賣價差；沒投入的錢以 0% 報酬計。", "分批的目的是降低買在高點的風險，不是賺最多；上漲趨勢中一次買進的報酬常會比較高。", "歷史回測不代表未來，不是預測，也不構成投資建議。"], "generated_date": "2026-12-17"}};
+const SITE_DATA = {"generated_at": "2026-12-17T06:52:42.957006+00:00", "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。", "auto_refresh_seconds": 60, "live_refresh_seconds": 15, "live_quotes_url": "https://gold-quote-worker.abilabnpust.workers.dev/", "assistant_url": "https://gold-quote-worker.abilabnpust.workers.dev/chat", "targets": {"00635U": {"code": "00635U", "display_name": "元大S&P黃金", "asset_class": "commodity_futures_etf", "asset_class_note": "商品期貨型ETF，追蹤COMEX黃金期貨，受美元、實質利率、避險情緒、通膨預期影響，不是公司基本面驅動；沒有槓桿，長期持有不會有槓桿耗損，但期貨轉倉遇到正價差時會有小幅轉倉成本，長期報酬可能略遜於現貨金價；MA/RSI/布林/MACD 是通用技術工具，解讀方式跟股票型ETF不同。", "badge": "商品／避險資產，非股票型ETF", "pullback_scale": 1.0, "data_source": {"name": "TWSE STOCK_DAY", "as_of": "2026-12-17"}, "latest": {"trading_date": "2026-12-17", "close": 37.66, "volume": 2126400, "quote_time": "13:30:00", "quote_date": "20261217", "is_realtime": true, "prev_close": 37.77}, "indicators": {"ma20": 37.5415, "rsi14": 42.731679884133854, "bollinger": {"upper": 38.97717788866444, "middle": 37.5415, "lower": 36.105822111335556, "z": 0.16507881180817435}, "macd": {"macd": -0.5610437729469595, "signal": -0.7404557532271617, "histogram": 0.17941198028020222}, "add_signal": {"rsi14": 42.731679884133854, "rsi_max": 40.0, "macd_hist": 0.17941198028020222, "macd_hist_prev": 0.2058776620107574, "vol_short": 0.016186063846288984, "vol_long": 0.016316105890495605, "vol_ratio": 0.9920298357292243, "rsi_ok": false, "macd_turn_ok": false, "vol_ok": false, "met": 0, "all_ok": false}, "pullback_stage": {"recent_high": 42.33, "pullback_pct": 11.032364753130173, "stage": "最後 40%（等重新轉強）", "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"}, "prior_low": {"price": 37.34, "days_ago": 4}, "prior_low_broken": false, "technical_score": {"scores": {"rsi14": 57.268320115866146, "bollinger": 45.87302970479564}, "composite": 51.570674910330894, "label": "價格中性"}, "stage_signals": {"trend_intact": true, "momentum_stabilizing": false, "macd_golden_cross": false}}, "chart": [{"trading_date": "2026-09-01", "close": 45.8}, {"trading_date": "2026-09-02", "close": 44.59}, {"trading_date": "2026-09-03", "close": 45.76}, {"trading_date": "2026-09-04", "close": 46.21}, {"trading_date": "2026-09-07", "close": 45.57}, {"trading_date": "2026-09-08", "close": 45.69}, {"trading_date": "2026-09-09", "close": 45.3}, {"trading_date": "2026-09-10", "close": 45.56}, {"trading_date": "2026-09-11", "close": 44.76}, {"trading_date": "2026-09-14", "close": 44.64}, {"trading_date": "2026-09-15", "close": 44.4}, {"trading_date": "2026-09-16", "close": 44.69}, {"trading_date": "2026-09-17", "close": 44.29}, {"trading_date": "2026-09-18", "close": 45.07}, {"trading_date": "2026-09-21", "close": 44.95}, {"trading_date": "2026-09-22", "close": 44.69}, {"trading_date": "2026-09-23", "close": 44.77}, {"trading_date": "2026-09-24", "close": 44.26}, {"trading_date": "2026-09-29", "close": 42.64}, {"trading_date": "2026-09-30", "close": 43.04}, {"trading_date": "2026-10-01", "close": 43.1}, {"trading_date": "2026-10-02", "close": 43.08}, {"trading_date": "2026-10-05", "close": 42.62}, {"trading_date": "2026-10-06", "close": 42.45}, {"trading_date": "2026-10-07", "close": 42.57}, {"trading_date": "2026-10-08", "close": 42.51}, {"trading_date": "2026-10-12", "close": 43.08}, {"trading_date": "2026-10-13", "close": 43.18}, {"trading_date": "2026-10-14", "close": 42.84}, {"trading_date": "2026-10-15", "close": 42.6}, {"trading_date": "2026-10-16", "close": 42.97}, {"trading_date": "2026-10-19", "close": 42.98}, {"trading_date": "2026-10-20", "close": 42.55}, {"trading_date": "2026-10-21", "close": 42.43}, {"trading_date": "2026-10-22", "close": 42.08}, {"trading_date": "2026-10-27", "close": 41.21}, {"trading_date": "2026-10-28", "close": 41.48}, {"trading_date": "2026-10-29", "close": 41.56}, {"trading_date": "2026-10-30", "close": 41.09}, {"trading_date": "2026-11-02", "close": 40.1}, {"trading_date": "2026-11-03", "close": 40.26}, {"trading_date": "2026-11-04", "close": 40.65}, {"trading_date": "2026-11-05", "close": 42.38}, {"trading_date": "2026-11-06", "close": 41.47}, {"trading_date": "2026-11-09", "close": 42.33}, {"trading_date": "2026-11-10", "close": 42.31}, {"trading_date": "2026-11-11", "close": 41.66}, {"trading_date": "2026-11-12", "close": 40.82}, {"trading_date": "2026-11-13", "close": 40.25}, {"trading_date": "2026-11-16", "close": 39.74}, {"trading_date": "2026-11-17", "close": 39.8}, {"trading_date": "2026-11-18", "close": 38.88}, {"trading_date": "2026-11-19", "close": 38.25}, {"trading_date": "2026-11-20", "close": 36.07}, {"trading_date": "2026-11-23", "close": 37.1}, {"trading_date": "2026-11-24", "close": 37.25}, {"trading_date": "2026-11-25", "close": 36.32}, {"trading_date": "2026-11-26", "close": 36.85}, {"trading_date": "2026-11-27", "close": 37.4}, {"trading_date": "2026-11-30", "close": 37.5}, {"trading_date": "2026-12-01", "close": 37.23}, {"trading_date": "2026-12-02", "close": 36.97}, {"trading_date": "2026-12-03", "close": 37.37}, {"trading_date": "2026-12-04", "close": 37.55}, {"trading_date": "2026-12-07", "close": 38.55}, {"trading_date": "2026-12-08", "close": 38.62}, {"trading_date": "2026-12-09", "close": 38.57}, {"trading_date": "2026-12-10", "close": 38.88}, {"trading_date": "2026-12-11", "close": 37.34}, {"trading_date": "2026-12-14", "close": 37.91}, {"trading_date": "2026-12-15", "close": 37.92}, {"trading_date": "2026-12-16", "close": 37.77}, {"trading_date": "2026-12-17", "close": 37.66}], "ai_summary": {"text": "單日國際金價雖然上揚，但受美元兌台幣單日走弱與技術面中性影響，使台幣計價的黃金ETF出現單日微幅修正。觀察近五日與近七日趨勢，市場對聯準會升息押注升溫以及美元指數偏空壓抑，成為金價主要利空來源。所幸市場憂慮引發股市壓力，推升近五日VIX恐慌指數呈偏多態勢，為金價帶來避險需求與支撐力道。", "generated_date": "2026-12-17", "basis": {"date": "2026-12-17", "close": 37.66, "ref": 37.77, "intl_date": "2026-12-17", "intl_close": 3700.300048828125, "intl_ref": 3638.800048828125}, "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"}}, "GCF": {"code": "GCF", "display_name": "國際盤黃金（COMEX）", "asset_class": "commodity_futures", "asset_class_note": "追蹤COMEX黃金期貨（Yahoo Finance代碼GC=F），不是銀行間即期黃金報價（真正的XAUUSD）；兩者走勢高度連動、價差通常很小，但不是同一個報價來源。是台灣黃金黃金 ETF（例如 00635U）的定價基礎，本身無法在台灣交易所直接買賣。", "badge": "COMEX期貨報價，非台股標的", "pullback_scale": 1.0, "quote_delay_note": "Yahoo Finance 免費期貨資料通常延遲約 10 分鐘，此標的的即時價格不會比這個延遲更即時，跟 TWSE 標的的近乎即時報價不同。", "data_source": {"name": "Yahoo Finance (GC=F)", "as_of": "2026-12-17"}, "latest": {"trading_date": "2026-12-17", "close": 3700.300048828125, "volume": null, "quote_time": "2026-12-17 14:42", "is_realtime": true, "prev_close": 3638.800048828125, "session_closed": false}, "indicators": {"ma20": 3687.8400146484373, "rsi14": 44.39972142197135, "bollinger": {"upper": 3854.2441940886647, "middle": 3687.8400146484373, "lower": 3521.43583520821, "z": 0.14975626479578108}, "macd": {"macd": -51.040180492943364, "signal": -62.422752632438915, "histogram": 11.38257213949555}, "add_signal": {"rsi14": 44.39972142197135, "rsi_max": 40.0, "macd_hist": 11.38257213949555, "macd_hist_prev": 12.113762417881048, "vol_short": 0.012572060140105893, "vol_long": 0.01639064160682799, "vol_ratio": 0.7670267242539573, "rsi_ok": false, "macd_turn_ok": false, "vol_ok": false, "met": 0, "all_ok": false}, "pullback_stage": {"recent_high": 4114.5, "pullback_pct": 10.06683560996172, "stage": "最後 40%（等重新轉強）", "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"}, "prior_low": {"price": 3627.699951171875, "days_ago": 12}, "prior_low_broken": false, "technical_score": {"scores": {"rsi14": 55.60027857802865, "bollinger": 46.25609338010547}, "composite": 50.92818597906706, "label": "價格中性"}, "stage_signals": {"trend_intact": true, "momentum_stabilizing": true, "macd_golden_cross": false}}, "chart": [{"trading_date": "2026-06-17", "close": 4381.39990234375}, {"trading_date": "2026-06-18", "close": 4245.89990234375}, {"trading_date": "2026-06-22", "close": 4202.7001953125}, {"trading_date": "2026-06-23", "close": 4149.39990234375}, {"trading_date": "2026-06-24", "close": 4008.800048828125}, {"trading_date": "2026-06-25", "close": 4047.60009765625}, {"trading_date": "2026-06-26", "close": 4096.2998046875}, {"trading_date": "2026-06-29", "close": 4038.89990234375}, {"trading_date": "2026-06-30", "close": 4038.5}, {"trading_date": "2026-07-01", "close": 4082.39990234375}, {"trading_date": "2026-07-02", "close": 4125.7001953125}, {"trading_date": "2026-07-06", "close": 4167.5}, {"trading_date": "2026-07-07", "close": 4157.39990234375}, {"trading_date": "2026-07-08", "close": 4082.39990234375}, {"trading_date": "2026-07-09", "close": 4140.7998046875}, {"trading_date": "2026-07-10", "close": 4113.7001953125}, {"trading_date": "2026-07-13", "close": 4005.699951171875}, {"trading_date": "2026-07-14", "close": 4069.699951171875}, {"trading_date": "2026-07-15", "close": 4051.800048828125}, {"trading_date": "2026-07-16", "close": 3992.10009765625}, {"trading_date": "2026-07-17", "close": 4018.800048828125}, {"trading_date": "2026-07-20", "close": 4015.89990234375}, {"trading_date": "2026-07-21", "close": 4076.39990234375}, {"trading_date": "2026-07-22", "close": 4151.89990234375}, {"trading_date": "2026-07-23", "close": 4050.199951171875}, {"trading_date": "2026-07-24", "close": 4070.800048828125}, {"trading_date": "2026-07-27", "close": 4077.0}, {"trading_date": "2026-07-28", "close": 4038.699951171875}, {"trading_date": "2026-07-29", "close": 4036.300048828125}, {"trading_date": "2026-07-30", "close": 4100.10009765625}, {"trading_date": "2026-07-31", "close": 4107.0}, {"trading_date": "2026-08-03", "close": 4090.5}, {"trading_date": "2026-08-04", "close": 4152.60009765625}, {"trading_date": "2026-08-05", "close": 4305.2001953125}, {"trading_date": "2026-08-06", "close": 4299.60009765625}, {"trading_date": "2026-08-07", "close": 4399.7001953125}, {"trading_date": "2026-08-10", "close": 4419.7001953125}, {"trading_date": "2026-08-11", "close": 4441.10009765625}, {"trading_date": "2026-08-12", "close": 4467.5}, {"trading_date": "2026-08-13", "close": 4420.39990234375}, {"trading_date": "2026-08-14", "close": 4437.2998046875}, {"trading_date": "2026-08-17", "close": 4473.7001953125}, {"trading_date": "2026-08-18", "close": 4420.60009765625}, {"trading_date": "2026-08-19", "close": 4545.2998046875}, {"trading_date": "2026-08-20", "close": 4571.39990234375}, {"trading_date": "2026-08-21", "close": 4680.60009765625}, {"trading_date": "2026-08-24", "close": 4697.7998046875}, {"trading_date": "2026-08-25", "close": 4694.5}, {"trading_date": "2026-08-26", "close": 4653.2998046875}, {"trading_date": "2026-08-27", "close": 4664.0}, {"trading_date": "2026-08-28", "close": 4529.89990234375}, {"trading_date": "2026-08-31", "close": 4481.5}, {"trading_date": "2026-09-01", "close": 4396.39990234375}, {"trading_date": "2026-09-02", "close": 4414.60009765625}, {"trading_date": "2026-09-03", "close": 4539.89990234375}, {"trading_date": "2026-09-04", "close": 4476.60009765625}, {"trading_date": "2026-09-08", "close": 4439.0}, {"trading_date": "2026-09-09", "close": 4460.7001953125}, {"trading_date": "2026-09-10", "close": 4407.2998046875}, {"trading_date": "2026-09-11", "close": 4408.89990234375}, {"trading_date": "2026-09-14", "close": 4351.89990234375}, {"trading_date": "2026-09-15", "close": 4332.7998046875}, {"trading_date": "2026-09-16", "close": 4387.5}, {"trading_date": "2026-09-17", "close": 4399.7001953125}, {"trading_date": "2026-09-18", "close": 4424.89990234375}, {"trading_date": "2026-09-21", "close": 4383.89990234375}, {"trading_date": "2026-09-22", "close": 4376.39990234375}, {"trading_date": "2026-09-23", "close": 4318.39990234375}, {"trading_date": "2026-09-24", "close": 4298.0}, {"trading_date": "2026-09-25", "close": 4321.2001953125}, {"trading_date": "2026-09-28", "close": 4168.39990234375}, {"trading_date": "2026-09-29", "close": 4179.7001953125}, {"trading_date": "2026-09-30", "close": 4186.7001953125}, {"trading_date": "2026-10-01", "close": 4202.2998046875}, {"trading_date": "2026-10-02", "close": 4162.2998046875}, {"trading_date": "2026-10-05", "close": 4156.7998046875}, {"trading_date": "2026-10-06", "close": 4187.10009765625}, {"trading_date": "2026-10-07", "close": 4140.7001953125}, {"trading_date": "2026-10-08", "close": 4157.0}, {"trading_date": "2026-10-09", "close": 4216.2998046875}, {"trading_date": "2026-10-12", "close": 4190.60009765625}, {"trading_date": "2026-10-13", "close": 4177.2998046875}, {"trading_date": "2026-10-14", "close": 4107.89990234375}, {"trading_date": "2026-10-15", "close": 4170.10009765625}, {"trading_date": "2026-10-16", "close": 4181.10009765625}, {"trading_date": "2026-10-19", "close": 4160.10009765625}, {"trading_date": "2026-10-20", "close": 4142.60009765625}, {"trading_date": "2026-10-21", "close": 4150.0}, {"trading_date": "2026-10-22", "close": 4060.39990234375}, {"trading_date": "2026-10-23", "close": 4007.89990234375}, {"trading_date": "2026-10-26", "close": 4038.39990234375}, {"trading_date": "2026-10-27", "close": 4074.60009765625}, {"trading_date": "2026-10-28", "close": 4051.60009765625}, {"trading_date": "2026-10-29", "close": 4031.39990234375}, {"trading_date": "2026-10-30", "close": 3898.89990234375}, {"trading_date": "2026-11-02", "close": 3969.60009765625}, {"trading_date": "2026-11-03", "close": 3940.39990234375}, {"trading_date": "2026-11-04", "close": 4073.0}, {"trading_date": "2026-11-05", "close": 4113.5}, {"trading_date": "2026-11-06", "close": 4074.89990234375}, {"trading_date": "2026-11-09", "close": 4114.5}, {"trading_date": "2026-11-10", "close": 4030.199951171875}, {"trading_date": "2026-11-11", "close": 4000.5}, {"trading_date": "2026-11-12", "close": 3885.300048828125}, {"trading_date": "2026-11-13", "close": 3886.300048828125}, {"trading_date": "2026-11-16", "close": 3853.0}, {"trading_date": "2026-11-17", "close": 3864.199951171875}, {"trading_date": "2026-11-18", "close": 3741.89990234375}, {"trading_date": "2026-11-19", "close": 3685.5}, {"trading_date": "2026-11-20", "close": 3515.39990234375}, {"trading_date": "2026-11-23", "close": 3651.39990234375}, {"trading_date": "2026-11-24", "close": 3561.89990234375}, {"trading_date": "2026-11-25", "close": 3535.800048828125}, {"trading_date": "2026-11-27", "close": 3639.60009765625}, {"trading_date": "2026-11-30", "close": 3665.800048828125}, {"trading_date": "2026-12-01", "close": 3627.699951171875}, {"trading_date": "2026-12-02", "close": 3679.5}, {"trading_date": "2026-12-03", "close": 3770.89990234375}, {"trading_date": "2026-12-04", "close": 3783.300048828125}, {"trading_date": "2026-12-07", "close": 3784.800048828125}, {"trading_date": "2026-12-08", "close": 3797.10009765625}, {"trading_date": "2026-12-09", "close": 3801.800048828125}, {"trading_date": "2026-12-10", "close": 3745.800048828125}, {"trading_date": "2026-12-11", "close": 3743.699951171875}, {"trading_date": "2026-12-14", "close": 3689.60009765625}, {"trading_date": "2026-12-15", "close": 3738.10009765625}, {"trading_date": "2026-12-16", "close": 3638.800048828125}, {"trading_date": "2026-12-17", "close": 3700.300048828125}], "ai_summary": {"text": "國際金價單日呈現上漲走勢，主因是市場對科技產業的疑慮引發市場壓力，導致恐慌情緒升溫並激起強勁的避險需求。雖然近五日金價受到聯準會升息預期增溫與美元走強的偏空壓制，但短期的避險買盤發揮了關鍵支撐作用。在技術面與美債殖利率均呈中性的背景下，市場避險情緒的急升成為推動單日金價走揚的核心動力。", "generated_date": "2026-12-17", "basis": {"date": "2026-12-17", "close": 3702.10009765625, "ref": 3638.800048828125, "intl_date": "2026-12-17", "intl_close": 3702.10009765625, "intl_ref": 3638.800048828125}, "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"}}}, "macro_context": {"data_source": {"name": "Yahoo Finance", "as_of": "2026-12-17"}, "usdtwd": [{"date": "2026-06-16", "close": 31.563899993896484}, {"date": "2026-06-17", "close": 31.638399124145508}, {"date": "2026-06-18", "close": 31.635900497436523}, {"date": "2026-06-21", "close": 31.70199966430664}, {"date": "2026-06-22", "close": 31.687000274658203}, {"date": "2026-06-23", "close": 31.70210075378418}, {"date": "2026-06-24", "close": 31.808000564575195}, {"date": "2026-06-25", "close": 31.860000610351562}, {"date": "2026-06-28", "close": 31.847000122070312}, {"date": "2026-06-29", "close": 31.86590003967285}, {"date": "2026-06-30", "close": 31.834400177001953}, {"date": "2026-07-01", "close": 31.894800186157227}, {"date": "2026-07-02", "close": 31.93090057373047}, {"date": "2026-07-05", "close": 31.92799949645996}, {"date": "2026-07-06", "close": 32.054901123046875}, {"date": "2026-07-07", "close": 32.13589859008789}, {"date": "2026-07-08", "close": 32.10919952392578}, {"date": "2026-07-09", "close": 32.097198486328125}, {"date": "2026-07-12", "close": 32.099098205566406}, {"date": "2026-07-13", "close": 32.1619987487793}, {"date": "2026-07-14", "close": 32.1338996887207}, {"date": "2026-07-15", "close": 32.210899353027344}, {"date": "2026-07-16", "close": 32.26430130004883}, {"date": "2026-07-19", "close": 32.3129997253418}, {"date": "2026-07-20", "close": 32.275901794433594}, {"date": "2026-07-21", "close": 32.325401306152344}, {"date": "2026-07-22", "close": 32.37910079956055}, {"date": "2026-07-23", "close": 32.29899978637695}, {"date": "2026-07-26", "close": 32.32229995727539}, {"date": "2026-07-27", "close": 32.301998138427734}, {"date": "2026-07-28", "close": 32.363800048828125}, {"date": "2026-07-29", "close": 32.348899841308594}, {"date": "2026-07-30", "close": 32.39500045776367}, {"date": "2026-08-02", "close": 32.29309844970703}, {"date": "2026-08-03", "close": 32.395999908447266}, {"date": "2026-08-04", "close": 32.39509963989258}, {"date": "2026-08-05", "close": 32.264801025390625}, {"date": "2026-08-06", "close": 32.2067985534668}, {"date": "2026-08-09", "close": 32.23509979248047}, {"date": "2026-08-10", "close": 32.22710037231445}, {"date": "2026-08-11", "close": 32.20909881591797}, {"date": "2026-08-12", "close": 32.202301025390625}, {"date": "2026-08-13", "close": 32.12409973144531}, {"date": "2026-08-16", "close": 31.99020004272461}, {"date": "2026-08-17", "close": 31.850299835205078}, {"date": "2026-08-18", "close": 31.881900787353516}, {"date": "2026-08-19", "close": 31.815099716186523}, {"date": "2026-08-20", "close": 31.838300704956055}, {"date": "2026-08-23", "close": 31.82200050354004}, {"date": "2026-08-24", "close": 31.812000274658203}, {"date": "2026-08-25", "close": 31.841899871826172}, {"date": "2026-08-26", "close": 31.80590057373047}, {"date": "2026-08-27", "close": 31.660900115966797}, {"date": "2026-08-30", "close": 31.625999450683594}, {"date": "2026-08-31", "close": 31.687999725341797}, {"date": "2026-09-01", "close": 31.674999237060547}, {"date": "2026-09-02", "close": 31.726200103759766}, {"date": "2026-09-03", "close": 31.69540023803711}, {"date": "2026-09-06", "close": 31.621000289916992}, {"date": "2026-09-07", "close": 31.504899978637695}, {"date": "2026-09-08", "close": 31.49920082092285}, {"date": "2026-09-09", "close": 31.464000701904297}, {"date": "2026-09-10", "close": 31.635000228881836}, {"date": "2026-09-13", "close": 31.67620086669922}, {"date": "2026-09-14", "close": 31.717599868774414}, {"date": "2026-09-15", "close": 31.773399353027344}, {"date": "2026-09-16", "close": 31.859600067138672}, {"date": "2026-09-17", "close": 31.85110092163086}, {"date": "2026-09-20", "close": 31.809099197387695}, {"date": "2026-09-21", "close": 31.738399505615234}, {"date": "2026-09-22", "close": 31.679500579833984}, {"date": "2026-09-23", "close": 31.789499282836914}, {"date": "2026-09-24", "close": 31.80620002746582}, {"date": "2026-09-27", "close": 31.77869987487793}, {"date": "2026-09-28", "close": 31.78219985961914}, {"date": "2026-09-29", "close": 31.850000381469727}, {"date": "2026-09-30", "close": 31.867900848388672}, {"date": "2026-10-01", "close": 31.88680076599121}, {"date": "2026-10-04", "close": 31.834400177001953}, {"date": "2026-10-05", "close": 31.751399993896484}, {"date": "2026-10-06", "close": 31.776899337768555}, {"date": "2026-10-07", "close": 31.84830093383789}, {"date": "2026-10-08", "close": 31.925399780273438}, {"date": "2026-10-11", "close": 31.916099548339844}, {"date": "2026-10-12", "close": 31.927799224853516}, {"date": "2026-10-13", "close": 32.10499954223633}, {"date": "2026-10-14", "close": 32.18989944458008}, {"date": "2026-10-15", "close": 32.326900482177734}, {"date": "2026-10-18", "close": 32.387001037597656}, {"date": "2026-10-19", "close": 32.480201721191406}, {"date": "2026-10-20", "close": 32.577598571777344}, {"date": "2026-10-21", "close": 32.36589813232422}, {"date": "2026-10-22", "close": 32.59700012207031}, {"date": "2026-10-26", "close": 32.57080078125}, {"date": "2026-10-27", "close": 32.5348014831543}, {"date": "2026-10-28", "close": 32.425498962402344}, {"date": "2026-10-29", "close": 32.3828010559082}, {"date": "2026-10-30", "close": 32.566898345947266}, {"date": "2026-11-02", "close": 32.60639953613281}, {"date": "2026-11-03", "close": 32.58509826660156}, {"date": "2026-11-04", "close": 32.733001708984375}, {"date": "2026-11-05", "close": 32.82120132446289}, {"date": "2026-11-06", "close": 33.10929870605469}, {"date": "2026-11-09", "close": 32.76029968261719}, {"date": "2026-11-10", "close": 32.78860092163086}, {"date": "2026-11-11", "close": 32.953800201416016}, {"date": "2026-11-12", "close": 32.861900329589844}, {"date": "2026-11-13", "close": 32.93899917602539}, {"date": "2026-11-16", "close": 32.876399993896484}, {"date": "2026-11-17", "close": 32.96289825439453}, {"date": "2026-11-18", "close": 32.91080093383789}, {"date": "2026-11-19", "close": 32.929901123046875}, {"date": "2026-11-20", "close": 33.02629852294922}, {"date": "2026-11-23", "close": 32.9546012878418}, {"date": "2026-11-24", "close": 32.8484992980957}, {"date": "2026-11-25", "close": 32.92100143432617}, {"date": "2026-11-26", "close": 33.18899917602539}, {"date": "2026-11-27", "close": 32.91790008544922}, {"date": "2026-11-30", "close": 32.987098693847656}, {"date": "2026-12-01", "close": 32.87289810180664}, {"date": "2026-12-02", "close": 32.9010009765625}, {"date": "2026-12-03", "close": 32.96269989013672}, {"date": "2026-12-04", "close": 32.917999267578125}, {"date": "2026-12-07", "close": 33.039798736572266}, {"date": "2026-12-08", "close": 32.96480178833008}, {"date": "2026-12-09", "close": 32.96070098876953}, {"date": "2026-12-10", "close": 32.999000549316406}, {"date": "2026-12-11", "close": 33.036598205566406}, {"date": "2026-12-14", "close": 33.04439926147461}, {"date": "2026-12-15", "close": 33.05459976196289}, {"date": "2026-12-16", "close": 33.10390090942383}, {"date": "2026-12-17", "close": 33.073001861572266}], "stale": false, "note": "總體背景參考，非本頁技術指標，僅供市場情緒判讀。", "divergence": {"same_direction_days": 1, "checked_days": 5, "is_divergent": false}}, "market_drivers": {"indicators": [{"key": "usd_index", "name": "美元指數", "value": 106.472, "unit": "", "change_mode": "pct", "change_5d": 0.759, "impact": "偏空", "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價", "as_of": "2026-12-17", "stale": false}, {"key": "us10y", "name": "美國 10 年期公債殖利率", "value": 4.895, "unit": "%", "change_mode": "abs", "change_5d": -0.042, "impact": "中性", "reason": "5 日變化不大，對金價影響有限", "as_of": "2026-12-16", "stale": false}, {"key": "vix", "name": "VIX 恐慌指數", "value": 23.77, "unit": "", "change_mode": "pct", "change_5d": 14.665, "impact": "偏多", "reason": "市場恐慌升溫，避險需求通常支撐金價", "as_of": "2026-12-16", "stale": false}, {"key": "oil", "name": "WTI 原油", "value": 79.61, "unit": "", "change_mode": "pct", "change_5d": -2.808, "impact": "中性", "reason": "5 日變化不大，對金價影響有限", "as_of": "2026-12-17", "stale": false}, {"key": "usdtwd", "name": "美元兌台幣", "value": 33.073, "unit": "", "change_mode": "pct", "change_5d": 0.224, "impact": "中性", "reason": "5 日變化不大，對金價影響有限", "as_of": "2026-12-17", "stale": false}], "news": {"overall": "近 5 日國際金價下跌 3.16%。主因聯準會升息押注（1月升息機率達82%）與美元指數上漲 1.77% 至 106.498 形成顯著利空；然而，AI憂慮引爆市場壓力，使VIX恐慌指數大漲 14.66%，提供部分避險需求。", "factors": [{"name": "利率與聯準會", "view": "偏空", "summary": "聯準會決策與市場對1月升息押注（機率達82%）持續上升，對金價形成顯著下行壓力。"}, {"name": "美元", "view": "偏空", "summary": "美元走強且美元指數5日上漲1.77%至106.498，壓抑以美元計價的金價表現。"}, {"name": "通膨", "view": "偏空", "summary": "市場焦點轉向美國通膨報告，結合WTI原油價格5日下跌3.72%，對金價影響偏空。"}, {"name": "地緣政治與避險", "view": "偏多", "summary": "AI憂慮拖累股市並帶來市場壓力，帶動VIX恐慌指數大漲14.66%，激發避險買盤。"}], "sources": [{"title": "Gold dips to two - week low as dollar, yields rise; Fed hike concerns loom", "url": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom", "domain": "kitco.com", "date": "2026-12-16"}, {"title": "Gold price prediction: Gold price today: Gold rate crashes after US Fed decision, Silver falls too. What to expect for bullion throughout December?", "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-crashes-after-us-fed-decision-silver-falls-too-what-to-expect-for-bullion-throughout-december/articleshow/136626294.cms", "domain": "economictimes.indiatimes.com", "date": "2026-12-10"}, {"title": "Gold muted as rate hike bets weigh; US inflation report in focus", "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus", "domain": "businesstimes.com.sg", "date": "2026-12-15"}, {"title": "Gold Falls as Dollar Strength and Rate Expectations Pressure Bullion", "url": "https://econotimes.com/Gold-Falls-as-Dollar-Strength-and-Rate-Expectations-Pressure-Bullion-1787196", "domain": "econotimes.com", "date": "2026-12-16"}, {"title": "Gold, silver slide as Fed rate hike bets hit bullion; 82% odds of January hike", "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16", "domain": "businesstoday.in", "date": "2026-12-16"}, {"title": "UBS forecast sees gold back above $5,500 / oz in 2027 if AI bet fails and economy falters", "url": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy", "domain": "kitco.com", "date": "2026-12-16"}], "generated_date": "2026-12-17", "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"}, "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"}, "backtest": {"name": "國際金價（COMEX 期貨）", "period": {"from": "2021-12-17", "to": "2026-12-17"}, "horizons": [{"months": 6, "windows": 221, "strategies": [{"key": "lump", "name": "一次買進", "avg_return_pct": 10.3, "beat_lump_pct": null, "avg_worst_pct": -5.3, "avg_invested_pct": 100, "avg_return_on_invested_pct": 10.3}, {"key": "dca", "name": "定期定額（每月）", "avg_return_pct": 5.8, "beat_lump_pct": 24, "avg_worst_pct": -3.2, "avg_invested_pct": 100, "avg_return_on_invested_pct": 5.8}, {"key": "discipline", "name": "照紀律分批", "avg_return_pct": 5.7, "beat_lump_pct": 32, "avg_worst_pct": -3.5, "avg_invested_pct": 73, "avg_return_on_invested_pct": 9.3}]}, {"months": 12, "windows": 196, "strategies": [{"key": "lump", "name": "一次買進", "avg_return_pct": 27.3, "beat_lump_pct": null, "avg_worst_pct": -4.4, "avg_invested_pct": 100, "avg_return_on_invested_pct": 27.3}, {"key": "dca", "name": "定期定額（每月）", "avg_return_pct": 14.1, "beat_lump_pct": 14, "avg_worst_pct": -2.7, "avg_invested_pct": 100, "avg_return_on_invested_pct": 14.1}, {"key": "discipline", "name": "照紀律分批", "avg_return_pct": 16.9, "beat_lump_pct": 19, "avg_worst_pct": -2.6, "avg_invested_pct": 78, "avg_return_on_invested_pct": 22.9}]}], "notes": ["簡化版紀律：只用回檔門檻（近 30 天高點回檔 3／4／6／9% 投入 20／20／20／40%），沒有納入趨勢、止跌、轉強與跌破前低停止加碼等前提。", "沒有計手續費與買賣價差；沒投入的錢以 0% 報酬計。", "分批的目的是降低買在高點的風險，不是賺最多；上漲趨勢中一次買進的報酬常會比較高。", "歷史回測不代表未來，不是預測，也不構成投資建議。"], "generated_date": "2026-12-17"}};
 
 const SHORT_NAMES = {
   GCF: "國際金價 COMEX",
   "00635U": "元大S&P黃金",
 };
-const SCORE_ITEM_LABELS = { rsi14: "RSI", bollinger: "布林", ma20: "MA20", macd: "MACD" };
+const SCORE_ITEM_LABELS = { rsi14: "RSI", bollinger: "布林" };
 const SCORE_ITEM_NOTES = {
   rsi14: "100 − RSI14：近 14 天跌得比漲得多，分數就高",
   bollinger: "100 − 在通道中的位置：越靠下緣分數越高",
-  ma20: "50 − 偏離月均線 % × 5：低於均線越多分數越高",
-  macd: "50 − MACD 占價格 % × 10：動能越偏空分數越高",
 };
 
 // 黃金購買紀律 v3（docs/分批紀律_v2_設計稿.md）：先決定上限、再選進場方式、定期檢視。
@@ -401,10 +407,10 @@ const RISK_REF = {
 // 定期定額是計畫主體、每個月一定執行：每月固定扣款＝上限 ÷ 期數（不提供一次買進）。
 // 定期定額是計畫主體：客戶自訂每月扣款金額，每月一定執行；扣完定期定額額度就回顧計畫。
 // 黃金上限已包含預留加碼現金：定期定額額度＝上限 − 預留加碼現金。
-// 加碼用的是上限裡預留的現金，綜合冷熱分數 ≥ 65（偏冷）時加碼（research/backtest_v6.py），
-// 次數不限、每次金額由客戶自訂，加碼現金從上限裡預留，用完為止；兩次至少隔 10 個已確認交易日；
+// 加碼用的是上限裡預留的現金；三個短線條件全部達標才加碼（research/backtest_short.py）：
+// RSI14 ≤ 40、MACD 柱狀體比前一天高、近 10 日波動 > 近 60 日波動。次數不限、每次金額由客戶自訂，加碼現金從上限裡預留，用完為止；兩次至少隔 10 個已確認交易日；
 // 沒用到的現金就留著，不強迫投入。
-const EXTRA_RULE = { gapSessions: 10, coldScore: 65 };
+const EXTRA_RULE = { gapSessions: 10 };
 
 // 每月扣款由客戶自訂、固定不變；網站算「約幾期扣完定期定額額度」＝（定期定額額度 − 定期定額已扣）÷ 每月扣款。
 // 加碼每次金額客戶自訂，單筆下單，換成整數股數。
@@ -478,18 +484,18 @@ function extraEachText(a) {
 // 加碼條件現況：只描述「依你的計畫，條件成立與否」，不是買賣指令。
 function extraStatus(plan) {
   const target = SITE_DATA.targets[plan.code];
-  // 綜合冷熱分數由建站程式依已確認收盤價計算：RSI14、布林、MA20、MACD 平均
-  const ts = target && target.indicators.technical_score;
-  if (!target || !ts || !Number.isFinite(ts.composite)) return null;
+  // 加碼條件由建站程式依已確認收盤價計算（indicators.add_signal）
+  const sig = target && target.indicators.add_signal;
+  if (!target || !sig) return null;
   const price = target.chart?.at(-1)?.close;
   if (!Number.isFinite(price)) return null;
   const used = Math.max(0, parseInt(plan.extraUsed, 10) || 0);
   const sessions = new Set((target.chart || []).filter(p => Number.isFinite(p.close) &&
     p.trading_date > plan.lastExtraDate).map(p => p.trading_date));
   const daysSince = plan.lastExtraDate ? sessions.size : null;
-  const below = ts.composite >= EXTRA_RULE.coldScore;
+  const below = !!sig.all_ok;
   const gapOk = daysSince === null ? used === 0 : daysSince >= EXTRA_RULE.gapSessions;
-  return { target: target, price: price, score: ts.composite, below: below, used: used, gapOk: gapOk, daysSince: daysSince, ready: below && gapOk };
+  return { target: target, price: price, sig: sig, below: below, used: used, gapOk: gapOk, daysSince: daysSince, ready: below && gapOk };
 }
 
 function riskFor(code) {
@@ -673,11 +679,11 @@ function renderExtraBox(plan, left, cap) {
   const st = extraStatus(plan);
   if (!st) return null;
   const box = el("div", { className: "extra-box" + (st.ready ? " on" : "") });
-  box.appendChild(el("b", { textContent: "加碼條件（綜合冷熱分數 ≥ 65，偏冷）：" + (st.below ? "目前成立" : "目前不成立") }));
+  box.appendChild(el("b", { textContent: "加碼條件（三個全部達標）：" + (st.below ? "目前成立" : "目前不成立，達標 " + st.sig.met + "／3") }));
   box.appendChild(
     el("p", {
       textContent:
-        SHORT_NAMES[plan.code] + " 綜合冷熱分數 " + Math.round(st.score) + "（最近確認價 " + fmtPrice(st.price, st.target) + "）。已加碼 " + st.used + " 次，預留現金還剩約 " + money(a.extraLeft) +
+        addSignalBrief(st.sig) + "（最近確認價 " + fmtPrice(st.price, st.target) + "）。已加碼 " + st.used + " 次，預留現金還剩約 " + money(a.extraLeft) +
         (a.extraTimesLeft < 1 ? "，不夠再加碼一次。" : "，每次 " + extraEachText(a) + "，還可以加碼約 " + a.extraTimesLeft + " 次。") +
         
         (st.below && !st.gapOk ? st.daysSince === null ? "補填上次加碼日期後才能確認間隔。" : "距離上次加碼才 " + st.daysSince + " 個已確認交易日，依計畫要隔 10 個已確認交易日。" : "") +
@@ -702,7 +708,7 @@ function renderExtraBox(plan, left, cap) {
     box.appendChild(btn);
     box.appendChild(el("small", { textContent: "加碼用的是上限裡預留的現金，不影響每月定期定額；按下後會把這次加碼約 " + money(a.extraActualEach) + " 加進「目前已投入」。" }));
   }
-  box.appendChild(el("small", { textContent: "20 年回測：冷熱分數 ≥ 65 時加碼，比同次數隨便挑日子加碼好（約 71% 的起點勝出）；主要價值是下跌時有規則可循，不保證賺更多。" }));
+  box.appendChild(el("small", { textContent: ADD_SIGNAL_CAVEAT }));
   return box;
 }
 
@@ -866,7 +872,7 @@ function rsiSpec(target) {
     key: "rsi14",
     title: "漲跌力道",
     tag: "RSI14",
-    plain: "看最近 14 天是漲得多還是跌得多。數字越大越熱、越小越冷。",
+    plain: "看最近 14 天是漲得多還是跌得多。數字越大越熱、越小越冷；≤ 40 是加碼條件之一。",
     zones: [
       { w: 30, cls: "cold", label: "超賣 <30" },
       { w: 40, cls: "mid", label: "中性" },
@@ -879,6 +885,7 @@ function rsiSpec(target) {
   if (v >= 70) Object.assign(spec, { tone: "hot", verdict: "過熱：短線漲太多，追高風險大" });
   else if (v <= 30) Object.assign(spec, { tone: "cold", verdict: "超賣：短線跌太多，可能接近低檔" });
   else if (v >= 50) spec.verdict = "偏強：近期漲得比跌得多";
+  else if (v <= 40) Object.assign(spec, { tone: "cold", verdict: "≤ 40：跌多了（加碼條件達標）" });
   else spec.verdict = "偏弱：近期跌得比漲得多";
   return spec;
 }
@@ -890,7 +897,7 @@ function ma20Spec(target) {
     key: "ma20",
     title: "中期趨勢",
     tag: "MA20 月均線",
-    plain: "最近 20 天的平均價，當作中期走勢的基準線。現價在上方＝偏多，在下方＝偏弱。",
+    plain: "最近 20 天的平均價。短線加碼後的出場參考：漲回這條線附近就是一個段落。",
     zones: [
       { w: 50, cls: "cold", label: "均線之下" },
       { w: 50, cls: "hot", label: "均線之上" },
@@ -913,7 +920,7 @@ function bollingerSpec(target) {
     key: "bollinger",
     title: "價格貴不貴",
     tag: "布林通道",
-    plain: "用近 20 天畫出「正常波動範圍」。越靠近上緣越貴、越靠近下緣越便宜。",
+    plain: "用近 20 天平均 ± 2 個標準差畫出「正常波動範圍」。Z 值＝離平均幾個標準差，−1σ 以下算偏低、−2σ 是下緣。",
     zones: [
       { w: 20, cls: "cold", label: "近下緣" },
       { w: 60, cls: "mid", label: "正常範圍" },
@@ -925,7 +932,8 @@ function bollingerSpec(target) {
   }
   const pct = ((price - b.lower) / (b.upper - b.lower)) * 100;
   spec.value = Math.round(pct) + "%";
-  spec.sub = "通道 " + fmtPrice(b.lower, target) + " ~ " + fmtPrice(b.upper, target);
+  spec.sub = "通道 " + fmtPrice(b.lower, target) + " ~ " + fmtPrice(b.upper, target) +
+    (Number.isFinite(b.z) ? "　Z " + signed(b.z, 2) + "σ" : "");
   spec.pos = pct / 100;
   if (pct >= 100) Object.assign(spec, { tone: "hot", verdict: "衝出上緣：短線偏貴" });
   else if (pct > 80) Object.assign(spec, { tone: "hot", verdict: "貼近上緣：偏貴，容易回落" });
@@ -936,82 +944,47 @@ function bollingerSpec(target) {
 }
 
 function macdSpec(target) {
-  const m = target.indicators.macd;
+  const sig = target.indicators.add_signal;
   const price = target.latest.close;
   const spec = {
-    key: "macd",
-    title: "漲跌動能",
-    tag: "MACD",
-    plain: "比較短期與長期走勢的差距。快線在慢線之上＝動能偏多，之下＝偏空。",
+    key: "macd_turn",
+    title: "跌勢減弱了嗎",
+    tag: "MACD 柱狀體",
+    plain: "MACD 柱狀體＝短期動能減長期動能。今天比昨天高＝下跌的力道在變小（或上漲的力道在變大）。加碼條件之一。",
     zones: [
-      { w: 50, cls: "cold", label: "動能偏空" },
-      { w: 50, cls: "hot", label: "動能偏多" },
+      { w: 50, cls: "hot", label: "比昨天低" },
+      { w: 50, cls: "cold", label: "比昨天高" },
     ],
   };
-  if (!m || m.macd === null || m.macd === undefined || !price) {
-    return Object.assign(spec, { value: "資料不足" });
-  }
-  const digits = Math.abs(m.macd) < 1 ? 3 : 2;
-  const signals = target.indicators.stage_signals;
-  spec.value = signed(m.macd, digits);
-  // 訊號線需要比 MACD 本身多 9 天資料；還算不出來時，只用 MACD 的正負判斷短期是否強過長期。
-  const hasSignal = m.signal !== null && m.signal !== undefined;
-  const hist = hasSignal ? (m.histogram !== null && m.histogram !== undefined ? m.histogram : m.macd - m.signal) : m.macd;
-  if (hasSignal) spec.sub = "訊號線 " + signed(m.signal, digits);
-  spec.pos = 0.5 + clamp(hist / (price * 0.005), -1, 1) * 0.5;
-  if (hist > 0) {
-    spec.tone = "hot";
-    spec.verdict = hasSignal
-      ? "快線在慢線之上：動能偏多" + (signals && signals.macd_golden_cross === true ? "（剛黃金交叉）" : "")
-      : "短期走勢強過長期：動能偏多";
-  } else {
-    spec.tone = "cold";
-    spec.verdict = hasSignal ? "快線在慢線之下：動能偏空" : "短期走勢弱於長期：動能偏空";
-  }
+  if (!sig || !price) return Object.assign(spec, { value: "資料不足" });
+  const diff = sig.macd_hist - sig.macd_hist_prev;
+  const digits = Math.abs(sig.macd_hist) < 1 ? 3 : 2;
+  spec.value = signed(sig.macd_hist, digits);
+  spec.sub = "昨天 " + signed(sig.macd_hist_prev, digits);
+  spec.pos = 0.5 + clamp(diff / (price * 0.001), -1, 1) * 0.5;
+  if (sig.macd_turn_ok) Object.assign(spec, { tone: "cold", verdict: "比昨天高：動能轉強（條件達標）" });
+  else Object.assign(spec, { tone: "hot", verdict: "比昨天低：動能還在轉弱" });
   return spec;
 }
 
-function positionSpec(target) {
-  const rp = target.indicators.relative_position;
+function volSpec(target) {
+  const sig = target.indicators.add_signal;
   const spec = {
-    key: "relative_position",
-    title: "30 天位置",
-    tag: "區間位置",
-    plain: "現價落在近 30 天最低到最高之間的哪裡。0% 是最低、100% 是最高。",
+    key: "vol_ratio",
+    title: "波動有沒有放大",
+    tag: "10 日 ÷ 60 日標準差",
+    plain: "近 10 天每日漲跌的標準差 ÷ 近 60 天的。大於 1＝最近震得比平常兇，急跌後比慢慢陰跌更容易反彈。加碼條件之一。",
     zones: [
-      { w: 20, cls: "cold", label: "低點區" },
-      { w: 60, cls: "mid", label: "中段" },
-      { w: 20, cls: "hot", label: "高點區" },
+      { w: 50, cls: "mid", label: "平常 ≤1" },
+      { w: 50, cls: "cold", label: "放大 >1" },
     ],
   };
-  if (!rp) return Object.assign(spec, { value: "資料不足" });
-  spec.value = fmt(rp.position * 100, 0) + "%";
-  spec.pos = rp.position;
-  if (rp.position > 0.8) Object.assign(spec, { tone: "hot", verdict: "接近 30 天最高點：相對偏貴，別追高" });
-  else if (rp.position < 0.2) Object.assign(spec, { tone: "cold", verdict: "接近 30 天最低點：相對便宜" });
-  else spec.verdict = "在 30 天區間的中段";
-  return spec;
-}
-
-function squeezeSpec(target) {
-  const vs = target.indicators.volatility_squeeze;
-  const spec = {
-    key: "volatility_squeeze",
-    title: "最近安不安靜",
-    tag: "波動壓縮比",
-    plain: "最近 5 天的波動 ÷ 近 20 天的波動。越小越安靜，越大越劇烈。",
-    zones: [
-      { w: 25, cls: "cold", label: "壓縮 <0.5" },
-      { w: 35, cls: "mid", label: "正常" },
-      { w: 40, cls: "hot", label: "放大 >1.2" },
-    ],
-  };
-  if (!vs || vs.ratio === null || vs.ratio === undefined) return Object.assign(spec, { value: "資料不足" });
-  spec.value = fmt(vs.ratio, 2);
-  spec.pos = vs.ratio / 2;
-  if (vs.ratio < 0.5) Object.assign(spec, { tone: "cold", verdict: "很安靜：常是變盤前兆（方向不一定）" });
-  else if (vs.ratio > 1.2) Object.assign(spec, { tone: "hot", verdict: "波動變大：行情在加速" });
-  else spec.verdict = "波動正常";
+  if (!sig || !Number.isFinite(sig.vol_ratio)) return Object.assign(spec, { value: "資料不足" });
+  spec.value = fmt(sig.vol_ratio, 2);
+  spec.sub = "10 日 " + fmt(sig.vol_short * 100, 2) + "%／60 日 " + fmt(sig.vol_long * 100, 2) + "%";
+  spec.pos = clamp(sig.vol_ratio / 2, 0, 1);
+  if (sig.vol_ok) Object.assign(spec, { tone: "cold", verdict: "波動放大（條件達標）" });
+  else spec.verdict = "波動平常（條件未達標）";
   return spec;
 }
 
@@ -1035,7 +1008,7 @@ function renderIndicatorCard(spec) {
 function renderIndicatorSection(target) {
   const section = el("div", {});
   const head = el("div", { className: "section-head" });
-  head.appendChild(el("h2", { textContent: "六個指標，一句話看懂" }));
+  head.appendChild(el("h2", { textContent: "五個指標，一句話看懂" }));
   const legend = el("div", { className: "legend" });
   [["#b5cbe6", "偏冷（價格偏低）"], ["#e2e8f0", "正常"], ["#f4a3a3", "偏熱（價格偏高）"]].forEach((item) => {
     const span = el("span", {});
@@ -1048,7 +1021,7 @@ function renderIndicatorSection(target) {
   head.appendChild(legend);
   section.appendChild(head);
   const grid = el("div", { className: "ind-grid" });
-  [rsiSpec, ma20Spec, bollingerSpec, macdSpec, positionSpec, squeezeSpec].forEach((build) => {
+  [rsiSpec, macdSpec, volSpec, bollingerSpec, ma20Spec].forEach((build) => {
     grid.appendChild(renderIndicatorCard(build(target)));
   });
   section.appendChild(grid);
@@ -1060,7 +1033,7 @@ function renderIndicatorSection(target) {
 function renderTechnicalScore(target) {
   const ts = target.indicators.technical_score;
   const card = el("div", { className: "panel" });
-  card.appendChild(el("h2", { textContent: "綜合冷熱分數" }));
+  card.appendChild(el("h2", { textContent: "冷熱分數（價格位置）" }));
   if (!ts) {
     card.appendChild(el("p", { className: "note", textContent: "資料不足，無法計算。" }));
     return card;
@@ -1095,17 +1068,54 @@ function renderTechnicalScore(target) {
     rows.appendChild(row);
   });
   card.appendChild(rows);
-  const gap = EXTRA_RULE.coldScore - ts.composite;
-  card.appendChild(el("p", { className: "score-gap" + (gap <= 0 ? " on" : ""), textContent: gap <= 0
-    ? "已達 " + EXTRA_RULE.coldScore + " 分（偏冷）：符合購買計畫的加碼條件。"
-    : "距離加碼門檻 " + EXTRA_RULE.coldScore + " 分（偏冷）還差 " + fmt(gap, 0) + " 分；未達門檻時只照每月定期定額執行。" }));
   card.appendChild(
     el("p", {
       className: "note",
       style: "margin-top:8px",
-      textContent: "把 RSI、布林、MA20、MACD 換成 0–100 分再平均：分數越高＝價格越在低檔（偏冷），越低＝越在高檔（偏熱）。僅供研究參考，不是進出場訊號。",
+      textContent: "RSI 與布林位置各佔一半，換成 0–100 分：分數越高＝價格越在低檔（偏冷）。只描述價格位置；要不要加碼看「加碼條件檢查」。僅供研究參考，不是進出場訊號。",
     })
   );
+  return card;
+}
+
+// ---- 加碼條件檢查：三個條件全部達標才算成立（research/backtest_short.py）------------------
+
+const ADD_SIGNAL_CAVEAT = "回測（扣交易成本，出場＝漲回 20 日均線、跌 5% 停損或抱滿 20 天）：國際金價 20 年出現 37 次，平均每筆約 +1.5%、約 8 成賺錢；00635U 近 10 年 18 次，平均約 +1.2%（後 5 年降到 +0.5%）。一年約 2 次、樣本少，不保證未來有效。";
+
+function addSignalBrief(sig) {
+  return "RSI " + fmt(sig.rsi14, 0) + (sig.rsi_ok ? "（≤ 40 ✓）" : "（未 ≤ 40 ✗）") +
+    "、MACD 柱狀體" + (sig.macd_turn_ok ? "回升 ✓" : "沒回升 ✗") +
+    "、波動" + (sig.vol_ok ? "放大 ✓" : "沒放大 ✗");
+}
+
+function renderAddCheck(target) {
+  const sig = target.indicators.add_signal;
+  const card = el("div", { className: "panel add-check" + (sig && sig.all_ok ? " on" : "") });
+  card.appendChild(el("h2", { textContent: "加碼條件檢查" }));
+  if (!sig) {
+    card.appendChild(el("p", { className: "note", textContent: "資料不足，無法檢查。" }));
+    return card;
+  }
+  card.appendChild(el("p", { className: "add-verdict", textContent: sig.all_ok
+    ? "三個條件都達標：依紀律，這是可以加碼的時候（要不要做由你決定）"
+    : "目前不適合加碼：三個條件達標 " + sig.met + " 個，要三個都達標" }));
+  const list = el("ul", { className: "add-list" });
+  [
+    [sig.rsi_ok, "跌多了", "RSI14 " + fmt(sig.rsi14, 1) + "，門檻 ≤ 40"],
+    [sig.macd_turn_ok, "跌勢減弱", "MACD 柱狀體 " + signed(sig.macd_hist, 3) + "，昨天 " + signed(sig.macd_hist_prev, 3)],
+    [sig.vol_ok, "波動放大", "近 10 日 ÷ 近 60 日標準差 " + fmt(sig.vol_ratio, 2) + "，門檻 > 1"],
+  ].forEach(([ok, name, detail]) => {
+    const li = el("li", { className: ok ? "ok" : "no" });
+    li.appendChild(el("b", { textContent: (ok ? "✓ " : "✗ ") + name }));
+    li.appendChild(el("span", { textContent: detail }));
+    list.appendChild(li);
+  });
+  card.appendChild(list);
+  const ma = target.indicators.ma20;
+  if (Number.isFinite(ma)) {
+    card.appendChild(el("p", { className: "note", textContent: "出場參考（短線）：漲回 20 日均線約 " + fmtPrice(ma, target) + " 附近，或買進後跌 5% 停損，最多抱 20 個交易日。" }));
+  }
+  card.appendChild(el("p", { className: "note", textContent: "以最近確認收盤價計算；兩次加碼至少隔 10 個交易日。" + ADD_SIGNAL_CAVEAT }));
   return card;
 }
 
@@ -1275,7 +1285,7 @@ function renderMacroCard() {
 const DISCIPLINE_V3 = [
   ["先決定黃金上限", "上限＝最多能接受的虧損 ÷ 這個標的的最壞跌幅。分「一年最壞」和「歷史最大跌幅」兩個數字，由你自己選；00635U 另計 ETF 成本，原因見下方。", "依據：部位控管原則；國際金價 2006～2026 年歷史數據，ETF 另計成本"],
   ["每月定期定額是基本", "扣幾個月、每月扣多少由你自己決定；每月固定扣款、一定執行，不因漲跌暫停。上限扣掉預留加碼現金，就是定期定額的額度，扣完就回顧計畫。定期定額求穩，但不可能每次都買在相對低點。", "依據：分批投入的比較研究（例如 Vanguard 2012）"],
-  ["技術面到甜蜜點時加碼攤低成本", "以已確認收盤價算出的綜合冷熱分數達 65 以上（偏冷，RSI、布林、MA20、MACD 綜合）時加碼。次數不限、每次加碼金額由你自訂，加碼現金從上限裡預留，用完為止；兩次至少隔 10 個已確認交易日，沒用到的現金就留著。", "這是計畫條件，不代表此規則的投資成果。"],
+  ["三個條件都達標時加碼", "以已確認收盤價檢查三個條件：RSI14 ≤ 40（跌多了）、MACD 柱狀體比前一天高（跌勢減弱）、近 10 日波動大於近 60 日（波動放大），全部達標才加碼。次數不限、每次加碼金額由你自訂，加碼現金從上限裡預留，用完為止；兩次至少隔 10 個已確認交易日，沒用到的現金就留著。", "這是計畫條件，不代表此規則的投資成果。"],
   ["定期檢視", "照計畫的回顧頻率檢查兩件事：黃金有沒有超過上限、自己的收入、支出或可接受虧損有沒有改變。", "依據：資產配置的再平衡原則，用來控制風險，不是為了提高報酬"],
 ];
 
@@ -1377,6 +1387,7 @@ function renderTarget(code) {
   // 把分數卡放在指標下面，兩欄高度才接近，不會在右下方留一大塊空白。
   const right = el("div", { className: "stack" });
   right.appendChild(renderIndicatorSection(target));
+  right.appendChild(renderAddCheck(target));
   right.appendChild(renderTechnicalScore(target));
   main.appendChild(right);
   view.appendChild(main);
@@ -2051,7 +2062,7 @@ function updatePlanOutputs() {
       item("每次加碼", amounts.extraEach
         ? extraEachText(amounts) + "，還可以加碼約 " + amounts.extraTimesLeft + " 次"
         : "請填每次加碼金額", !amounts.extraEach);
-      item("加碼條件", "綜合冷熱分數 ≥ 65（偏冷）；次數不限，兩次至少隔 10 個已確認交易日，沒用到的現金就留著");
+      item("加碼條件", "RSI14 ≤ 40、MACD 柱狀體回升、近期波動放大，三個全部達標；次數不限，兩次至少隔 10 個已確認交易日，沒用到的現金就留著");
     } else {
       item("加碼", reserve && reserve.over > 1e-8
         ? "扣款總額超過上限，沒有預留加碼現金；請調低每月扣款或月數"
