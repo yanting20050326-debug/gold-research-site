@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:22:01.628750+00:00",
+  "generated_at": "2026-12-17T07:30:03.957595+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -393,35 +393,35 @@
       },
       "latest": {
         "trading_date": "2026-12-17",
-        "close": 3700.300048828125,
+        "close": 3702.800048828125,
         "volume": null,
-        "quote_time": "2026-12-17 15:11",
+        "quote_time": "2026-12-17 15:19",
         "is_realtime": true,
         "prev_close": 3638.800048828125,
         "session_closed": false
       },
       "indicators": {
-        "ma20": 3687.8500122070313,
-        "rsi14": 44.415115403283025,
+        "ma20": 3687.9650146484373,
+        "rsi14": 44.59158213361863,
         "bollinger": {
-          "upper": 3854.2572088387856,
-          "middle": 3687.8500122070313,
-          "lower": 3521.442815575277,
-          "z": 0.15203654708470413
+          "upper": 3854.410196222898,
+          "middle": 3687.9650146484373,
+          "lower": 3521.5198330739768,
+          "z": 0.17825729816096975
         },
         "macd": {
-          "macd": -51.02422997210988,
-          "signal": -62.419562528272216,
-          "histogram": 11.395332556162337
+          "macd": -50.84075029351334,
+          "signal": -62.38286659255291,
+          "histogram": 11.54211629903957
         },
         "add_signal": {
-          "rsi14": 44.415115403283025,
+          "rsi14": 44.59158213361863,
           "rsi_max": 40.0,
-          "macd_hist": 11.395332556162337,
+          "macd_hist": 11.54211629903957,
           "macd_hist_prev": 12.113762417881048,
-          "vol_short": 0.012580245965695656,
-          "vol_long": 0.016391723567342434,
-          "vol_ratio": 0.7674754832224927,
+          "vol_short": 0.012675569569739305,
+          "vol_long": 0.016404381215966185,
+          "vol_ratio": 0.7726941603504268,
           "rsi_ok": false,
           "macd_turn_ok": false,
           "vol_ok": false,
@@ -430,7 +430,7 @@
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 10.06197593875319,
+          "pullback_pct": 10.006074885693888,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
@@ -956,7 +956,7 @@
         },
         {
           "trading_date": "2026-12-17",
-          "close": 3700.5
+          "close": 3702.800048828125
         }
       ],
       "ai_summary": {
@@ -971,6 +971,578 @@
           "intl_ref": 3638.800048828125
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
+      }
+    },
+    "TBBGOLD": {
+      "code": "TBBGOLD",
+      "display_name": "台企銀黃金存摺",
+      "asset_class": "bank_gold_passbook",
+      "asset_class_note": "臺灣企銀黃金存摺的公告牌價（新台幣／公克），價格跟著國際金價與美元兌台幣走，但由銀行自行掛牌、一天會更新數次。本站的回檔階段與技術指標都用「本行賣出價」（你向銀行買進的價格）計算；買進價（你賣回給銀行的價格）比賣出價低，兩者的差距就是進出一趟的成本。牌價資料來自銀行公開頁面，僅供參考，實際交易價格以銀行交易確認時顯示的為準。",
+      "badge": "銀行牌價，非即時行情",
+      "pullback_scale": 1.0,
+      "price_digits": 0,
+      "unit": "元／公克",
+      "data_source": {
+        "name": "臺灣企銀黃金存摺牌價",
+        "as_of": "2026-12-17"
+      },
+      "latest": {
+        "trading_date": "2026-12-17",
+        "close": 3947.0,
+        "volume": null,
+        "quote_time": null,
+        "is_realtime": false,
+        "prev_close": 3936.0
+      },
+      "indicators": {
+        "ma20": 3916.25,
+        "rsi14": 45.09675918024482,
+        "bollinger": {
+          "upper": 4065.695475006773,
+          "middle": 3916.25,
+          "lower": 3766.804524993227,
+          "z": 0.411521325735776
+        },
+        "macd": {
+          "macd": -41.46119367892743,
+          "signal": -57.63473294347565,
+          "histogram": 16.173539264548218
+        },
+        "add_signal": {
+          "rsi14": 45.09675918024482,
+          "rsi_max": 40.0,
+          "macd_hist": 16.173539264548218,
+          "macd_hist_prev": 18.180337904151727,
+          "vol_short": 0.013927280106476224,
+          "vol_long": 0.015234736849452571,
+          "vol_ratio": 0.9141792368390447,
+          "rsi_ok": false,
+          "macd_turn_ok": false,
+          "vol_ok": false,
+          "met": 0,
+          "all_ok": false
+        },
+        "pullback_stage": {
+          "recent_high": 4386.0,
+          "pullback_pct": 10.009119927040585,
+          "stage": "最後 40%（等重新轉強）",
+          "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
+        },
+        "prior_low": {
+          "price": 3854.0,
+          "days_ago": 11
+        },
+        "prior_low_broken": false,
+        "stage_signals": {
+          "trend_intact": true,
+          "momentum_stabilizing": false,
+          "macd_golden_cross": false
+        }
+      },
+      "chart": [
+        {
+          "trading_date": "2026-06-18",
+          "close": 4396.0
+        },
+        {
+          "trading_date": "2026-06-22",
+          "close": 4293.0
+        },
+        {
+          "trading_date": "2026-06-23",
+          "close": 4217.0
+        },
+        {
+          "trading_date": "2026-06-24",
+          "close": 4203.0
+        },
+        {
+          "trading_date": "2026-06-25",
+          "close": 4103.0
+        },
+        {
+          "trading_date": "2026-06-26",
+          "close": 4157.0
+        },
+        {
+          "trading_date": "2026-06-29",
+          "close": 4185.0
+        },
+        {
+          "trading_date": "2026-06-30",
+          "close": 4151.0
+        },
+        {
+          "trading_date": "2026-07-01",
+          "close": 4092.0
+        },
+        {
+          "trading_date": "2026-07-02",
+          "close": 4204.0
+        },
+        {
+          "trading_date": "2026-07-03",
+          "close": 4320.0
+        },
+        {
+          "trading_date": "2026-07-06",
+          "close": 4305.0
+        },
+        {
+          "trading_date": "2026-07-07",
+          "close": 4293.0
+        },
+        {
+          "trading_date": "2026-07-08",
+          "close": 4275.0
+        },
+        {
+          "trading_date": "2026-07-09",
+          "close": 4272.0
+        },
+        {
+          "trading_date": "2026-07-13",
+          "close": 4228.0
+        },
+        {
+          "trading_date": "2026-07-14",
+          "close": 4194.0
+        },
+        {
+          "trading_date": "2026-07-15",
+          "close": 4190.0
+        },
+        {
+          "trading_date": "2026-07-16",
+          "close": 4202.0
+        },
+        {
+          "trading_date": "2026-07-17",
+          "close": 4180.0
+        },
+        {
+          "trading_date": "2026-07-20",
+          "close": 4181.0
+        },
+        {
+          "trading_date": "2026-07-21",
+          "close": 4273.0
+        },
+        {
+          "trading_date": "2026-07-22",
+          "close": 4316.0
+        },
+        {
+          "trading_date": "2026-07-23",
+          "close": 4291.0
+        },
+        {
+          "trading_date": "2026-07-24",
+          "close": 4239.0
+        },
+        {
+          "trading_date": "2026-07-27",
+          "close": 4286.0
+        },
+        {
+          "trading_date": "2026-07-28",
+          "close": 4245.0
+        },
+        {
+          "trading_date": "2026-07-29",
+          "close": 4233.0
+        },
+        {
+          "trading_date": "2026-07-30",
+          "close": 4251.0
+        },
+        {
+          "trading_date": "2026-07-31",
+          "close": 4264.0
+        },
+        {
+          "trading_date": "2026-08-03",
+          "close": 4262.0
+        },
+        {
+          "trading_date": "2026-08-04",
+          "close": 4266.0
+        },
+        {
+          "trading_date": "2026-08-05",
+          "close": 4355.0
+        },
+        {
+          "trading_date": "2026-08-06",
+          "close": 4439.0
+        },
+        {
+          "trading_date": "2026-08-07",
+          "close": 4484.0
+        },
+        {
+          "trading_date": "2026-08-10",
+          "close": 4529.0
+        },
+        {
+          "trading_date": "2026-08-11",
+          "close": 4551.0
+        },
+        {
+          "trading_date": "2026-08-12",
+          "close": 4584.0
+        },
+        {
+          "trading_date": "2026-08-13",
+          "close": 4551.0
+        },
+        {
+          "trading_date": "2026-08-14",
+          "close": 4483.0
+        },
+        {
+          "trading_date": "2026-08-17",
+          "close": 4530.0
+        },
+        {
+          "trading_date": "2026-08-18",
+          "close": 4543.0
+        },
+        {
+          "trading_date": "2026-08-19",
+          "close": 4501.0
+        },
+        {
+          "trading_date": "2026-08-20",
+          "close": 4634.0
+        },
+        {
+          "trading_date": "2026-08-21",
+          "close": 4692.0
+        },
+        {
+          "trading_date": "2026-08-24",
+          "close": 4790.0
+        },
+        {
+          "trading_date": "2026-08-25",
+          "close": 4778.0
+        },
+        {
+          "trading_date": "2026-08-26",
+          "close": 4770.0
+        },
+        {
+          "trading_date": "2026-08-27",
+          "close": 4711.0
+        },
+        {
+          "trading_date": "2026-08-28",
+          "close": 4704.0
+        },
+        {
+          "trading_date": "2026-08-31",
+          "close": 4558.0
+        },
+        {
+          "trading_date": "2026-09-01",
+          "close": 4536.0
+        },
+        {
+          "trading_date": "2026-09-02",
+          "close": 4449.0
+        },
+        {
+          "trading_date": "2026-09-03",
+          "close": 4549.0
+        },
+        {
+          "trading_date": "2026-09-04",
+          "close": 4570.0
+        },
+        {
+          "trading_date": "2026-09-07",
+          "close": 4489.0
+        },
+        {
+          "trading_date": "2026-09-08",
+          "close": 4487.0
+        },
+        {
+          "trading_date": "2026-09-09",
+          "close": 4486.0
+        },
+        {
+          "trading_date": "2026-09-10",
+          "close": 4507.0
+        },
+        {
+          "trading_date": "2026-09-11",
+          "close": 4459.0
+        },
+        {
+          "trading_date": "2026-09-14",
+          "close": 4442.0
+        },
+        {
+          "trading_date": "2026-09-15",
+          "close": 4422.0
+        },
+        {
+          "trading_date": "2026-09-16",
+          "close": 4472.0
+        },
+        {
+          "trading_date": "2026-09-17",
+          "close": 4457.0
+        },
+        {
+          "trading_date": "2026-09-18",
+          "close": 4515.0
+        },
+        {
+          "trading_date": "2026-09-21",
+          "close": 4473.0
+        },
+        {
+          "trading_date": "2026-09-22",
+          "close": 4432.0
+        },
+        {
+          "trading_date": "2026-09-23",
+          "close": 4433.0
+        },
+        {
+          "trading_date": "2026-09-24",
+          "close": 4407.0
+        },
+        {
+          "trading_date": "2026-09-29",
+          "close": 4275.0
+        },
+        {
+          "trading_date": "2026-09-30",
+          "close": 4323.0
+        },
+        {
+          "trading_date": "2026-10-01",
+          "close": 4305.0
+        },
+        {
+          "trading_date": "2026-10-02",
+          "close": 4314.0
+        },
+        {
+          "trading_date": "2026-10-05",
+          "close": 4268.0
+        },
+        {
+          "trading_date": "2026-10-06",
+          "close": 4257.0
+        },
+        {
+          "trading_date": "2026-10-07",
+          "close": 4250.0
+        },
+        {
+          "trading_date": "2026-10-08",
+          "close": 4262.0
+        },
+        {
+          "trading_date": "2026-10-12",
+          "close": 4327.0
+        },
+        {
+          "trading_date": "2026-10-13",
+          "close": 4367.0
+        },
+        {
+          "trading_date": "2026-10-14",
+          "close": 4310.0
+        },
+        {
+          "trading_date": "2026-10-15",
+          "close": 4335.0
+        },
+        {
+          "trading_date": "2026-10-16",
+          "close": 4386.0
+        },
+        {
+          "trading_date": "2026-10-19",
+          "close": 4403.0
+        },
+        {
+          "trading_date": "2026-10-20",
+          "close": 4364.0
+        },
+        {
+          "trading_date": "2026-10-21",
+          "close": 4324.0
+        },
+        {
+          "trading_date": "2026-10-22",
+          "close": 4324.0
+        },
+        {
+          "trading_date": "2026-10-27",
+          "close": 4207.0
+        },
+        {
+          "trading_date": "2026-10-28",
+          "close": 4235.0
+        },
+        {
+          "trading_date": "2026-10-29",
+          "close": 4253.0
+        },
+        {
+          "trading_date": "2026-10-30",
+          "close": 4200.0
+        },
+        {
+          "trading_date": "2026-11-02",
+          "close": 4121.0
+        },
+        {
+          "trading_date": "2026-11-03",
+          "close": 4155.0
+        },
+        {
+          "trading_date": "2026-11-04",
+          "close": 4272.0
+        },
+        {
+          "trading_date": "2026-11-05",
+          "close": 4386.0
+        },
+        {
+          "trading_date": "2026-11-06",
+          "close": 4281.0
+        },
+        {
+          "trading_date": "2026-11-09",
+          "close": 4369.0
+        },
+        {
+          "trading_date": "2026-11-10",
+          "close": 4386.0
+        },
+        {
+          "trading_date": "2026-11-11",
+          "close": 4319.0
+        },
+        {
+          "trading_date": "2026-11-12",
+          "close": 4223.0
+        },
+        {
+          "trading_date": "2026-11-13",
+          "close": 4143.0
+        },
+        {
+          "trading_date": "2026-11-16",
+          "close": 4108.0
+        },
+        {
+          "trading_date": "2026-11-17",
+          "close": 4127.0
+        },
+        {
+          "trading_date": "2026-11-18",
+          "close": 4037.0
+        },
+        {
+          "trading_date": "2026-11-19",
+          "close": 3983.0
+        },
+        {
+          "trading_date": "2026-11-20",
+          "close": 3796.0
+        },
+        {
+          "trading_date": "2026-11-23",
+          "close": 3872.0
+        },
+        {
+          "trading_date": "2026-11-24",
+          "close": 3867.0
+        },
+        {
+          "trading_date": "2026-11-25",
+          "close": 3776.0
+        },
+        {
+          "trading_date": "2026-11-26",
+          "close": 3814.0
+        },
+        {
+          "trading_date": "2026-11-27",
+          "close": 3901.0
+        },
+        {
+          "trading_date": "2026-11-30",
+          "close": 3909.0
+        },
+        {
+          "trading_date": "2026-12-01",
+          "close": 3879.0
+        },
+        {
+          "trading_date": "2026-12-02",
+          "close": 3854.0
+        },
+        {
+          "trading_date": "2026-12-03",
+          "close": 3908.0
+        },
+        {
+          "trading_date": "2026-12-04",
+          "close": 3888.0
+        },
+        {
+          "trading_date": "2026-12-07",
+          "close": 4017.0
+        },
+        {
+          "trading_date": "2026-12-08",
+          "close": 4041.0
+        },
+        {
+          "trading_date": "2026-12-09",
+          "close": 4014.0
+        },
+        {
+          "trading_date": "2026-12-10",
+          "close": 4035.0
+        },
+        {
+          "trading_date": "2026-12-11",
+          "close": 3937.0
+        },
+        {
+          "trading_date": "2026-12-14",
+          "close": 3967.0
+        },
+        {
+          "trading_date": "2026-12-15",
+          "close": 3967.0
+        },
+        {
+          "trading_date": "2026-12-16",
+          "close": 3936.0
+        },
+        {
+          "trading_date": "2026-12-17",
+          "close": 3947.0
+        }
+      ],
+      "ai_summary": null,
+      "passbook_quote": {
+        "sell": 3947.0,
+        "buy": 3903.0,
+        "spread": 44.0,
+        "listed_at": "2026-12-17 15:20:08"
       }
     }
   },
@@ -1506,7 +2078,7 @@
       },
       {
         "date": "2026-12-17",
-        "close": 33.06999969482422
+        "close": 33.07500076293945
       }
     ],
     "stale": false,
@@ -1522,10 +2094,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 106.514,
+        "value": 106.48,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.799,
+        "change_5d": 0.767,
         "impact": "偏空",
         "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價",
         "as_of": "2026-12-17",
@@ -1558,10 +2130,10 @@
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 79.84,
+        "value": 79.95,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -2.527,
+        "change_5d": -2.393,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-17",
@@ -1570,10 +2142,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 33.07,
+        "value": 33.075,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.215,
+        "change_5d": 0.23,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-17",
