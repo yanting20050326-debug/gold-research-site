@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:45:37.667563+00:00",
+  "generated_at": "2026-12-18T06:19:35.687571+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -15,58 +15,58 @@
       "pullback_scale": 1.0,
       "data_source": {
         "name": "TWSE STOCK_DAY",
-        "as_of": "2026-12-17"
+        "as_of": "2026-12-18"
       },
       "latest": {
-        "trading_date": "2026-12-17",
-        "close": 37.635,
-        "volume": 2126400,
-        "quote_time": "08:48:00",
+        "trading_date": "2026-12-18",
+        "close": 37.6,
+        "volume": 1115000,
+        "quote_time": "13:30:00",
         "quote_date": "20261218",
         "is_realtime": true,
         "prev_close": 37.66
       },
       "indicators": {
-        "ma20": 37.5415,
-        "rsi14": 42.731679884133854,
+        "ma20": 37.618,
+        "rsi14": 42.308203175178036,
         "bollinger": {
-          "upper": 38.97717788866444,
-          "middle": 37.5415,
-          "lower": 36.105822111335556,
-          "z": 0.16507881180817435
+          "upper": 38.88503748957953,
+          "middle": 37.618,
+          "lower": 36.35096251042047,
+          "z": -0.028412734663398234
         },
         "macd": {
-          "macd": -0.5610437729469595,
-          "signal": -0.7404557532271617,
-          "histogram": 0.17941198028020222
+          "macd": -0.5450304217784492,
+          "signal": -0.7013706869374192,
+          "histogram": 0.15634026515897004
         },
         "add_signal": {
-          "rsi14": 42.731679884133854,
+          "rsi14": 42.308203175178036,
           "rsi_max": 40.0,
-          "macd_hist": 0.17941198028020222,
-          "macd_hist_prev": 0.2058776620107574,
-          "vol_short": 0.016186063846288984,
-          "vol_long": 0.016316105890495605,
-          "vol_ratio": 0.9920298357292243,
+          "macd_hist": 0.15634026515897004,
+          "macd_hist_prev": 0.17941198028020222,
+          "vol_short": 0.016145364743826326,
+          "vol_long": 0.01610416188560951,
+          "vol_ratio": 1.0025585223564868,
           "rsi_ok": false,
           "macd_turn_ok": false,
-          "vol_ok": false,
-          "met": 0,
+          "vol_ok": true,
+          "met": 1,
           "all_ok": false
         },
         "pullback_stage": {
           "recent_high": 42.33,
-          "pullback_pct": 11.032364753130173,
+          "pullback_pct": 11.17410819749586,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
           "price": 37.34,
-          "days_ago": 4
+          "days_ago": 5
         },
         "prior_low_broken": false,
         "stage_signals": {
-          "trend_intact": true,
+          "trend_intact": false,
           "momentum_stabilizing": false,
           "macd_golden_cross": false
         }
@@ -363,6 +363,10 @@
         {
           "trading_date": "2026-12-17",
           "close": 37.66
+        },
+        {
+          "trading_date": "2026-12-18",
+          "close": 37.6
         }
       ],
       "ai_summary": {
@@ -393,35 +397,35 @@
       },
       "latest": {
         "trading_date": "2026-12-18",
-        "close": 3710.5,
+        "close": 3691.199951171875,
         "volume": null,
-        "quote_time": "2026-12-18 08:38",
+        "quote_time": "2026-12-18 14:10",
         "is_realtime": true,
-        "prev_close": 3638.800048828125,
+        "prev_close": 3734.60009765625,
         "session_closed": false
       },
       "indicators": {
-        "ma20": 3688.2900146484376,
-        "rsi14": 45.08427823679816,
+        "ma20": 3689.8850219726564,
+        "rsi14": 44.2455031277322,
         "bollinger": {
-          "upper": 3854.8751191993015,
-          "middle": 3688.2900146484376,
-          "lower": 3521.7049100975737,
-          "z": 0.2522438514095641
+          "upper": 3857.463086841882,
+          "middle": 3689.8850219726564,
+          "lower": 3522.3069571034307,
+          "z": 0.02643634398478303
         },
         "macd": {
-          "macd": -50.322231774994634,
-          "signal": -62.27916288884917,
-          "histogram": 11.956931113854537
+          "macd": -47.33955850740949,
+          "signal": -58.96334591788521,
+          "histogram": 11.623787410475721
         },
         "add_signal": {
-          "rsi14": 45.08427823679816,
+          "rsi14": 44.2455031277322,
           "rsi_max": 40.0,
-          "macd_hist": 11.956931113854537,
-          "macd_hist_prev": 12.113762417881048,
-          "vol_short": 0.012956174307165797,
-          "vol_long": 0.016442252508505735,
-          "vol_ratio": 0.7879804972258785,
+          "macd_hist": 11.623787410475721,
+          "macd_hist_prev": 13.56953004172685,
+          "vol_short": 0.014439629061162921,
+          "vol_long": 0.01665694494324893,
+          "vol_ratio": 0.8668833997086189,
           "rsi_ok": false,
           "macd_turn_ok": false,
           "vol_ok": false,
@@ -430,26 +434,22 @@
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 9.848097002597521,
+          "pullback_pct": 10.266129598827318,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
           "price": 3515.39990234375,
-          "days_ago": 18
+          "days_ago": 19
         },
         "prior_low_broken": false,
         "stage_signals": {
           "trend_intact": true,
-          "momentum_stabilizing": true,
+          "momentum_stabilizing": false,
           "macd_golden_cross": false
         }
       },
       "chart": [
-        {
-          "trading_date": "2026-06-17",
-          "close": 4381.39990234375
-        },
         {
           "trading_date": "2026-06-18",
           "close": 4245.89990234375
@@ -955,8 +955,12 @@
           "close": 3638.800048828125
         },
         {
+          "trading_date": "2026-12-17",
+          "close": 3734.60009765625
+        },
+        {
           "trading_date": "2026-12-18",
-          "close": 3709.300048828125
+          "close": 3692.10009765625
         }
       ],
       "ai_summary": {
@@ -984,38 +988,38 @@
       "unit": "元／公克",
       "data_source": {
         "name": "臺灣企銀黃金存摺牌價",
-        "as_of": "2026-12-17"
+        "as_of": "2026-12-18"
       },
       "latest": {
-        "trading_date": "2026-12-17",
-        "close": 3947.0,
+        "trading_date": "2026-12-18",
+        "close": 3936.0,
         "volume": null,
         "quote_time": null,
         "is_realtime": false,
-        "prev_close": 3936.0
+        "prev_close": 3947.0
       },
       "indicators": {
-        "ma20": 3916.25,
-        "rsi14": 45.09675918024482,
+        "ma20": 3923.25,
+        "rsi14": 44.277356797936164,
         "bollinger": {
-          "upper": 4065.695475006773,
-          "middle": 3916.25,
-          "lower": 3766.804524993227,
-          "z": 0.411521325735776
+          "upper": 4062.260611105771,
+          "middle": 3923.25,
+          "lower": 3784.239388894229,
+          "z": 0.18343923386249567
         },
         "macd": {
-          "macd": -41.46119367892743,
-          "signal": -57.63473294347565,
-          "histogram": 16.173539264548218
+          "macd": -40.26700960141761,
+          "signal": -54.15665417179524,
+          "histogram": 13.889644570377627
         },
         "add_signal": {
-          "rsi14": 45.09675918024482,
+          "rsi14": 44.277356797936164,
           "rsi_max": 40.0,
-          "macd_hist": 16.173539264548218,
-          "macd_hist_prev": 18.180337904151727,
-          "vol_short": 0.013927280106476224,
-          "vol_long": 0.015234736849452571,
-          "vol_ratio": 0.9141792368390447,
+          "macd_hist": 13.889644570377627,
+          "macd_hist_prev": 16.17172589081609,
+          "vol_short": 0.013840677436375504,
+          "vol_long": 0.015110614578544871,
+          "vol_ratio": 0.9159572805216993,
           "rsi_ok": false,
           "macd_turn_ok": false,
           "vol_ok": false,
@@ -1024,26 +1028,22 @@
         },
         "pullback_stage": {
           "recent_high": 4386.0,
-          "pullback_pct": 10.009119927040585,
+          "pullback_pct": 10.259917920656635,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
-          "price": 3854.0,
-          "days_ago": 11
+          "price": 3936.0,
+          "days_ago": 2
         },
         "prior_low_broken": false,
         "stage_signals": {
-          "trend_intact": true,
+          "trend_intact": false,
           "momentum_stabilizing": false,
           "macd_golden_cross": false
         }
       },
       "chart": [
-        {
-          "trading_date": "2026-06-18",
-          "close": 4396.0
-        },
         {
           "trading_date": "2026-06-22",
           "close": 4293.0
@@ -1535,20 +1535,30 @@
         {
           "trading_date": "2026-12-17",
           "close": 3947.0
+        },
+        {
+          "trading_date": "2026-12-18",
+          "close": 3936.0
         }
       ],
       "ai_summary": {
-        "text": "單日台企銀黃金存摺主要隨國際金價明顯反彈而同步走高。雖然市場對聯準會升息的押注帶來利空壓力，且恐慌指數的偏空狀態反映整體市場焦慮有所舒緩，但科技領域引發的市場憂慮仍提供部分避險需求支撐。整體而言，在避險買盤回溫與利率走勢預期的多空拉鋸下，推升了黃金的單日表現。",
-        "generated_date": "2026-12-17",
+        "text": "國際金價單日修正主要源於市場對聯準會升息預期升溫與觀望通膨報告，加上近期恐慌指數回落顯示避險情緒降溫，共同對金價形成下行壓力。所幸近期國際原油上漲提供通膨支撐，且美元兌新台幣單日走升，稍微減緩了台幣計價黃金存摺的跌幅。綜合來看，在升息疑慮與避險需求減弱的背景下，技術面加碼條件亦尚未達標，使短期金價走勢持續承壓。",
+        "generated_date": "2026-12-18",
         "basis": {
-          "date": "2026-12-17",
-          "close": 3947.0,
-          "ref": 3936.0,
-          "intl_date": "2026-12-17",
-          "intl_close": 3730.10009765625,
-          "intl_ref": 3638.800048828125
+          "date": "2026-12-18",
+          "close": 3936.0,
+          "ref": 3947.0,
+          "intl_date": "2026-12-18",
+          "intl_close": 3692.10009765625,
+          "intl_ref": 3734.60009765625
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
+      },
+      "passbook_quote": {
+        "sell": 3936.0,
+        "buy": 3891.0,
+        "spread": 45.0,
+        "listed_at": "2026-12-18 14:00:23"
       }
     }
   },
@@ -2084,7 +2094,7 @@
       },
       {
         "date": "2026-12-18",
-        "close": 33.053001403808594
+        "close": 33.12200164794922
       }
     ],
     "stale": false,
@@ -2100,13 +2110,13 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 106.031,
+        "value": 105.873,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.342,
+        "change_5d": 0.344,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "stale": false
       },
       {
@@ -2136,22 +2146,22 @@
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 80.56,
+        "value": 80.63,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -1.648,
-        "impact": "中性",
-        "reason": "5 日變化不大，對金價影響有限",
+        "change_5d": 4.443,
+        "impact": "偏多",
+        "reason": "油價上漲推升通膨預期，黃金常被當作抗通膨工具",
         "as_of": "2026-12-18",
         "stale": false
       },
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 33.053,
+        "value": 33.122,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.05,
+        "change_5d": 0.259,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-18",
@@ -2159,27 +2169,22 @@
       }
     ],
     "news": {
-      "overall": "近 5 日國際金價下跌 3.16%。主因聯準會升息押注（1月升息機率達82%）與美元指數上漲 1.77% 至 106.498 形成顯著利空；然而，AI憂慮引爆市場壓力，使VIX恐慌指數大漲 14.66%，提供部分避險需求。",
+      "overall": "近期國際金價 5 日下跌 1.38%。主因市場對聯準會升息預期升溫（1月升息機率達 82%）及美元走強，對金價形成下行壓力；同時市場正密切觀望美國通膨報告。",
       "factors": [
         {
           "name": "利率與聯準會",
           "view": "偏空",
-          "summary": "聯準會決策與市場對1月升息押注（機率達82%）持續上升，對金價形成顯著下行壓力。"
+          "summary": "市場對聯準會升息預期升溫（1月升息機率達82%），殖利率上升持續打壓金價表現。"
         },
         {
           "name": "美元",
           "view": "偏空",
-          "summary": "美元走強且美元指數5日上漲1.77%至106.498，壓抑以美元計價的金價表現。"
+          "summary": "美元走強對貴金屬形成直接壓力，致使金價下挫至兩週低點。"
         },
         {
           "name": "通膨",
-          "view": "偏空",
-          "summary": "市場焦點轉向美國通膨報告，結合WTI原油價格5日下跌3.72%，對金價影響偏空。"
-        },
-        {
-          "name": "地緣政治與避險",
-          "view": "偏多",
-          "summary": "AI憂慮拖累股市並帶來市場壓力，帶動VIX恐慌指數大漲14.66%，激發避險買盤。"
+          "view": "中性",
+          "summary": "市場焦點轉向即將公布的美國通膨報告，觀望情緒使金價表現平淡。"
         }
       ],
       "sources": [
@@ -2188,12 +2193,6 @@
           "url": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
           "domain": "kitco.com",
           "date": "2026-12-16"
-        },
-        {
-          "title": "Gold price prediction: Gold price today: Gold rate crashes after US Fed decision, Silver falls too. What to expect for bullion throughout December?",
-          "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-crashes-after-us-fed-decision-silver-falls-too-what-to-expect-for-bullion-throughout-december/articleshow/136626294.cms",
-          "domain": "economictimes.indiatimes.com",
-          "date": "2026-12-10"
         },
         {
           "title": "Gold muted as rate hike bets weigh; US inflation report in focus",
@@ -2212,15 +2211,9 @@
           "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
           "domain": "businesstoday.in",
           "date": "2026-12-16"
-        },
-        {
-          "title": "UBS forecast sees gold back above $5,500 / oz in 2027 if AI bet fails and economy falters",
-          "url": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
-          "domain": "kitco.com",
-          "date": "2026-12-16"
         }
       ],
-      "generated_date": "2026-12-17",
+      "generated_date": "2026-12-18",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
@@ -2228,7 +2221,7 @@
   "backtest": {
     "name": "國際金價（COMEX 期貨）",
     "period": {
-      "from": "2021-12-17",
+      "from": "2021-12-20",
       "to": "2026-12-18"
     },
     "horizons": [
@@ -2239,29 +2232,29 @@
           {
             "key": "lump",
             "name": "一次買進",
-            "avg_return_pct": 10.3,
+            "avg_return_pct": 10.7,
             "beat_lump_pct": null,
             "avg_worst_pct": -5.3,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 10.3
+            "avg_return_on_invested_pct": 10.7
           },
           {
             "key": "dca",
             "name": "定期定額（每月）",
-            "avg_return_pct": 5.8,
-            "beat_lump_pct": 24,
+            "avg_return_pct": 6.1,
+            "beat_lump_pct": 26,
             "avg_worst_pct": -3.2,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 5.8
+            "avg_return_on_invested_pct": 6.1
           },
           {
             "key": "discipline",
             "name": "照紀律分批",
-            "avg_return_pct": 5.7,
-            "beat_lump_pct": 32,
+            "avg_return_pct": 5.9,
+            "beat_lump_pct": 31,
             "avg_worst_pct": -3.5,
             "avg_invested_pct": 73,
-            "avg_return_on_invested_pct": 9.3
+            "avg_return_on_invested_pct": 9.5
           }
         ]
       },
@@ -2272,29 +2265,29 @@
           {
             "key": "lump",
             "name": "一次買進",
-            "avg_return_pct": 27.3,
+            "avg_return_pct": 27.4,
             "beat_lump_pct": null,
             "avg_worst_pct": -4.4,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 27.3
+            "avg_return_on_invested_pct": 27.4
           },
           {
             "key": "dca",
             "name": "定期定額（每月）",
-            "avg_return_pct": 14.1,
-            "beat_lump_pct": 14,
+            "avg_return_pct": 14.0,
+            "beat_lump_pct": 13,
             "avg_worst_pct": -2.7,
             "avg_invested_pct": 100,
-            "avg_return_on_invested_pct": 14.1
+            "avg_return_on_invested_pct": 14.0
           },
           {
             "key": "discipline",
             "name": "照紀律分批",
-            "avg_return_pct": 16.9,
-            "beat_lump_pct": 19,
+            "avg_return_pct": 16.8,
+            "beat_lump_pct": 18,
             "avg_worst_pct": -2.6,
             "avg_invested_pct": 78,
-            "avg_return_on_invested_pct": 22.9
+            "avg_return_on_invested_pct": 22.8
           }
         ]
       }
