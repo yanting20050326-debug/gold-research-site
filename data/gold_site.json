@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:32:39.622475+00:00",
+  "generated_at": "2026-12-20T19:19:54.552373+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -1555,7 +1555,7 @@
   "macro_context": {
     "data_source": {
       "name": "Yahoo Finance",
-      "as_of": "2026-12-19"
+      "as_of": "2026-12-20"
     },
     "usdtwd": [
       {
@@ -2083,8 +2083,8 @@
         "close": 33.098899841308594
       },
       {
-        "date": "2026-12-19",
-        "close": 33.07099914550781
+        "date": "2026-12-20",
+        "close": 33.10300064086914
       }
     ],
     "stale": false,
@@ -2148,33 +2148,38 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 33.071,
+        "value": 33.103,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.08,
+        "change_5d": 0.177,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
-        "as_of": "2026-12-19",
+        "as_of": "2026-12-20",
         "stale": false
       }
     ],
     "news": {
-      "overall": "近期國際金價 5 日下跌 1.38%。主因市場對聯準會升息預期升溫（1月升息機率達 82%）及美元走強，對金價形成下行壓力；同時市場正密切觀望美國通膨報告。",
+      "overall": "近5日國際金價下跌1.76%。主因市場對聯準會升息預期大幅升溫（1月升息機率達82%）及美元指數升至106.29，使金價持續承壓；同時市場正密切觀望美國通膨報告與整體經濟發展。",
       "factors": [
         {
           "name": "利率與聯準會",
           "view": "偏空",
-          "summary": "市場對聯準會升息預期升溫（1月升息機率達82%），殖利率上升持續打壓金價表現。"
+          "summary": "市場對聯準會升息預期增加（1月升息機率達82%），加上美債殖利率維持高位，對金價形成下行壓力，整體偏空。"
         },
         {
           "name": "美元",
           "view": "偏空",
-          "summary": "美元走強對貴金屬形成直接壓力，致使金價下挫至兩週低點。"
+          "summary": "美元指數來到106.29（5日上漲0.74%），美元強勢走升壓抑以美元計價的黃金表現，對金價影響偏空。"
         },
         {
           "name": "通膨",
           "view": "中性",
-          "summary": "市場焦點轉向即將公布的美國通膨報告，觀望情緒使金價表現平淡。"
+          "summary": "市場焦點轉向即將公布的美國通膨報告，投資人保持觀望，致使金價表現平淡，對金價影響偏中性。"
+        },
+        {
+          "name": "地緣政治與避險",
+          "view": "中性",
+          "summary": "亞洲股市因AI疑慮下挫，瑞銀指經濟放緩或有避險需求，但VIX恐慌指數大跌25.20%至17.39，對金價影響偏中性。"
         }
       ],
       "sources": [
@@ -2201,9 +2206,21 @@
           "url": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
           "domain": "businesstoday.in",
           "date": "2026-12-16"
+        },
+        {
+          "title": "UBS forecast sees gold back above $5,500 / oz in 2027 if AI bet fails and economy falters",
+          "url": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
+          "domain": "kitco.com",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Asian stocks near three - week low amid AI worries",
+          "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+          "domain": "dailyliberal.com.au",
+          "date": "2026-12-15"
         }
       ],
-      "generated_date": "2026-12-18",
+      "generated_date": "2026-12-20",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
