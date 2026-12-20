@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:19:54.552373+00:00",
+  "generated_at": "2026-12-20T23:34:11.957356+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -16,39 +16,39 @@
       "quote_delay_note": "Yahoo Finance 免費期貨資料通常延遲約 10 分鐘，此標的的即時價格不會比這個延遲更即時，跟 TWSE 標的的近乎即時報價不同。",
       "data_source": {
         "name": "Yahoo Finance (GC=F)",
-        "as_of": "2026-12-18"
+        "as_of": "2026-12-20"
       },
       "latest": {
-        "trading_date": "2026-12-18",
-        "close": 3677.89990234375,
+        "trading_date": "2026-12-20",
+        "close": 3684.300048828125,
         "volume": null,
-        "quote_time": null,
-        "is_realtime": false,
-        "prev_close": 3734.60009765625,
+        "quote_time": "2026-12-21 07:24",
+        "is_realtime": true,
+        "prev_close": 3684.300048828125,
         "session_closed": true
       },
       "indicators": {
-        "ma20": 3689.175012207031,
-        "rsi14": 43.41821916026929,
+        "ma20": 3697.62001953125,
+        "rsi14": 43.92744630942639,
         "bollinger": {
-          "upper": 3856.829832228086,
-          "middle": 3689.175012207031,
-          "lower": 3521.520192185976,
-          "z": -0.1345038557419962
+          "upper": 3845.227815305924,
+          "middle": 3697.62001953125,
+          "lower": 3550.0122237565756,
+          "z": -0.18047787561922626
         },
         "macd": {
-          "macd": -48.47050875442392,
-          "signal": -59.18721232258947,
-          "histogram": 10.71670356816555
+          "macd": -47.54290816359662,
+          "signal": -56.858351490790895,
+          "histogram": 9.315443327194274
         },
         "add_signal": {
-          "rsi14": 43.41821916026929,
+          "rsi14": 43.92744630942639,
           "rsi_max": 40.0,
-          "macd_hist": 10.71670356816555,
-          "macd_hist_prev": 13.568600657297075,
-          "vol_short": 0.014720194751374193,
-          "vol_long": 0.016698208873208976,
-          "vol_ratio": 0.8815433357640915,
+          "macd_hist": 9.315443327194274,
+          "macd_hist_prev": 10.71670356816555,
+          "vol_short": 0.014754060518941039,
+          "vol_long": 0.016676095499499513,
+          "vol_ratio": 0.8847431054459866,
           "rsi_ok": false,
           "macd_turn_ok": false,
           "vol_ok": false,
@@ -57,18 +57,18 @@
         },
         "pullback_stage": {
           "recent_high": 4114.5,
-          "pullback_pct": 10.611255259600194,
+          "pullback_pct": 10.455704245275854,
           "stage": "最後 40%（等重新轉強）",
           "hint": "回檔已到紀律的最後一批門檻；紀律要求等重新轉強，避免無限攤平"
         },
         "prior_low": {
-          "price": 3515.39990234375,
-          "days_ago": 19
+          "price": 3638.800048828125,
+          "days_ago": 3
         },
         "prior_low_broken": false,
         "stage_signals": {
           "trend_intact": false,
-          "momentum_stabilizing": false,
+          "momentum_stabilizing": true,
           "macd_golden_cross": false
         }
       },
@@ -580,6 +580,10 @@
         {
           "trading_date": "2026-12-18",
           "close": 3677.89990234375
+        },
+        {
+          "trading_date": "2026-12-20",
+          "close": 3684.300048828125
         }
       ],
       "ai_summary": {
@@ -2084,7 +2088,7 @@
       },
       {
         "date": "2026-12-20",
-        "close": 33.10300064086914
+        "close": 33.09000015258789
       }
     ],
     "stale": false,
@@ -2100,13 +2104,13 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 106.29,
+        "value": 106.406,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.739,
-        "impact": "偏空",
-        "reason": "美元走強，以美元計價的黃金相對變貴，通常壓抑金價",
-        "as_of": "2026-12-18",
+        "change_5d": 0.459,
+        "impact": "中性",
+        "reason": "5 日變化不大，對金價影響有限",
+        "as_of": "2026-12-20",
         "stale": false
       },
       {
@@ -2136,22 +2140,22 @@
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 80.69,
+        "value": 81.09,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 4.521,
+        "change_5d": 4.605,
         "impact": "偏多",
         "reason": "油價上漲推升通膨預期，黃金常被當作抗通膨工具",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-20",
         "stale": false
       },
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 33.103,
+        "value": 33.09,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.177,
+        "change_5d": 0.138,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-20",
@@ -2229,7 +2233,7 @@
     "name": "國際金價（COMEX 期貨）",
     "period": {
       "from": "2021-12-20",
-      "to": "2026-12-18"
+      "to": "2026-12-20"
     },
     "horizons": [
       {
