@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:40:32.834428+00:00",
+  "generated_at": "2026-12-25T21:59:00.984387+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -2108,7 +2108,7 @@
       },
       {
         "date": "2026-12-25",
-        "close": 32.98500061035156
+        "close": 32.983001708984375
       }
     ],
     "stale": false,
@@ -2172,10 +2172,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 32.985,
+        "value": 32.983,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.344,
+        "change_5d": -0.35,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-25",
