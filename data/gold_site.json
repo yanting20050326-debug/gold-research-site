@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:53:22.876679+00:00",
+  "generated_at": "2026-12-26T13:02:51.873065+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -2179,17 +2179,22 @@
       }
     ],
     "news": {
-      "overall": "近5日國際金價跌幅為2.35%。雖然美元走軟曾提供金價支撐，但原油走高引發通膨風險復甦使金價承壓，市場同時等待美國關鍵通膨數據。整體顯示通膨疑慮與美元走勢共同影響近期金價。",
+      "overall": "近 5 日國際金價下跌 2.35%。雖然美元走軟一度為金價帶來支撐，但原油走揚引發通膨風險疑慮使金價承壓，加上 VIX 恐慌指數大跌 27.28% 顯示市場情緒趨於平穩，整體市場因素對金價呈現偏空格局。",
       "factors": [
         {
           "name": "美元",
           "view": "偏多",
-          "summary": "新聞指出美元走軟推升金價上漲，目前美元指數為106.06，對金價帶來偏多支撐。"
+          "summary": "新聞顯示美元走軟一度推升金價；目前美元指數為 106.06（5 日變化 +0.01%），整體呈現中性走勢。"
         },
         {
           "name": "通膨",
           "view": "偏空",
-          "summary": "原油上揚重燃通膨風險致金價承壓，同時市場正等待美國關鍵通膨數據，對金價影響偏空。"
+          "summary": "原油價格反彈重新引發通膨風險疑慮使金價承壓，市場同時等待關鍵的美國通膨數據公布。"
+        },
+        {
+          "name": "央行購金與資金流向",
+          "view": "中性",
+          "summary": "迦納黃金局在假期期間凍結黃金收購價格，顯示區域官方機構暫時維持收購價格不變。"
         }
       ],
       "sources": [
@@ -2204,9 +2209,15 @@
           "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-loss-rally-crude-oil-revives-inflation-risks",
           "domain": "businesstimes.com.sg",
           "date": "2026-12-22"
+        },
+        {
+          "title": "Ghana Gold Board Freezes Holiday Buy Price",
+          "url": "https://www.riotimesonline.com/ghana-goldbod-christmas-new-year-holiday-gold-price-notice/",
+          "domain": "riotimesonline.com",
+          "date": "2026-12-22"
         }
       ],
-      "generated_date": "2026-12-25",
+      "generated_date": "2026-12-26",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
