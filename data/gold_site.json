@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:49:37.820562+00:00",
+  "generated_at": "2026-12-27T16:11:09.184970+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -1161,14 +1161,14 @@
         }
       ],
       "ai_summary": {
-        "text": "單日而言，台企銀黃金存摺隨單日國際金價走升而反彈，並獲得技術面指標回升的短線支撐。然而從近五日至近七日的市場環境來看，恐慌指數顯著回落反映避險情緒降溫，加上原油引發的通膨疑慮，使整體市場因素對金價仍構成偏空壓力。",
+        "text": "單日來看，黃金存摺價格上揚主因源於國際金價強勁反彈，並獲得黃金ETF資金流入與弱勢美元帶來的短線支撐。儘管恐慌指數走低顯示避險需求放緩，加上原油引發的通膨疑慮令金價承受回檔壓力，但技術面指標已出現回升跡象。在美元兌新台幣單日走弱的情況下，國際金價的顯著推升仍扮演了帶動本國黃金存摺單日走高的最關鍵角色。",
         "generated_date": "2026-12-27",
         "basis": {
           "date": "2026-12-24",
           "close": 3899.0,
           "ref": 3848.0,
           "intl_date": "2026-12-24",
-          "intl_close": 3646.699951171875,
+          "intl_close": 3651.5,
           "intl_ref": 3618.60009765625
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
@@ -2171,22 +2171,22 @@
       }
     ],
     "news": {
-      "overall": "近 5 日國際金價下跌 2.35%。雖然美元走軟一度為金價帶來支撐，但原油走揚引發通膨風險疑慮使金價承壓，加上 VIX 恐慌指數大跌 27.28% 顯示市場情緒趨於平穩，整體市場因素對金價呈現偏空格局。",
+      "overall": "近五日國際金價下跌2.23%。雖然黃金ETF獲得創紀錄資金流入且弱勢美元一度支撐金價，但原油上漲引發通膨風險升溫使金價承壓，加上VIX恐慌指數大幅下跌27.28%顯示避險需求回落，金價短期呈現回檔走勢。",
       "factors": [
         {
           "name": "美元",
           "view": "偏多",
-          "summary": "新聞顯示美元走軟一度推升金價；目前美元指數為 106.06（5 日變化 +0.01%），整體呈現中性走勢。"
+          "summary": "新聞顯示美元走軟帶動金價上揚，雖然近五日美元指數微幅變動+0.01%，弱勢美元對金價通常呈現偏多影響。"
         },
         {
           "name": "通膨",
           "view": "偏空",
-          "summary": "原油價格反彈重新引發通膨風險疑慮使金價承壓，市場同時等待關鍵的美國通膨數據公布。"
+          "summary": "原油走揚引發通膨風險復甦使金價承壓，市場同時正等待美國關鍵通膨數據，通膨風險升溫對金價通常呈現偏空影響。"
         },
         {
           "name": "央行購金與資金流向",
-          "view": "中性",
-          "summary": "迦納黃金局在假期期間凍結黃金收購價格，顯示區域官方機構暫時維持收購價格不變。"
+          "view": "偏多",
+          "summary": "2026年黃金ETF吸引創紀錄資金流入，且散戶投資人看好黃金，資金持續流入對金價通常呈現偏多影響。"
         }
       ],
       "sources": [
@@ -2203,13 +2203,19 @@
           "date": "2026-12-22"
         },
         {
-          "title": "Ghana Gold Board Freezes Holiday Buy Price",
-          "url": "https://www.riotimesonline.com/ghana-goldbod-christmas-new-year-holiday-gold-price-notice/",
-          "domain": "riotimesonline.com",
-          "date": "2026-12-22"
+          "title": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next year",
+          "url": "https://www.livemint.com/money/personal-finance/gold-or-silver-in-2027-retail-investors-pick-gold-but-wall-street-sees-silver-prices-gaining-more-next-year-11798379503774.html",
+          "domain": "livemint.com",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Gold ETFs attract record ₹58,476 crore in 2026: How retail investors can buy, sell and choose a gold ETF in India?",
+          "url": "https://www.livemint.com/money/personal-finance/gold-etfs-attract-record-58-476-crore-in-2026-how-retail-investors-can-buy-sell-and-choose-a-gold-etf-in-india-11798370673417.html",
+          "domain": "livemint.com",
+          "date": "2026-12-27"
         }
       ],
-      "generated_date": "2026-12-26",
+      "generated_date": "2026-12-27",
       "disclaimer": "AI 依程式抓到的國際新聞標題整理，可能有誤，請以原始新聞為準；不預測價格、不構成投資建議。"
     },
     "data_source": "Yahoo Finance（市場數字）、GDELT 國際新聞標題＋Gemini 整理（新聞綜合）"
