@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:49:23.940480+00:00",
+  "generated_at": "2026-12-28T14:00:14.373025+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -20,55 +20,55 @@
       },
       "latest": {
         "trading_date": "2026-12-28",
-        "close": 3606.60009765625,
+        "close": 3601.300048828125,
         "volume": null,
-        "quote_time": "2026-12-28 15:40",
+        "quote_time": "2026-12-28 21:50",
         "is_realtime": true,
         "prev_close": 3646.699951171875,
         "session_closed": false
       },
       "indicators": {
-        "ma20": 3699.7750244140625,
-        "rsi14": 40.32672275770766,
+        "ma20": 3699.4150146484376,
+        "rsi14": 39.88691042379298,
         "bollinger": {
-          "upper": 3832.039455274812,
-          "middle": 3699.7750244140625,
-          "lower": 3567.510593553313,
-          "z": -1.393797654561504
+          "upper": 3832.716180418017,
+          "middle": 3699.4150146484376,
+          "lower": 3566.1138488788583,
+          "z": -1.485585091968999
         },
         "macd": {
-          "macd": -56.55376570413546,
-          "signal": -56.7368506249719,
-          "histogram": 0.18308492083644268
+          "macd": -57.12814025897933,
+          "signal": -56.85172553594067,
+          "histogram": -0.27641472303865555
         },
         "add_signal": {
-          "rsi14": 40.32672275770766,
+          "rsi14": 39.88691042379298,
           "rsi_max": 40.0,
-          "macd_hist": 0.18308492083644268,
+          "macd_hist": -0.27641472303865555,
           "macd_hist_prev": 1.4321862725115793,
-          "vol_short": 0.015032835879803915,
-          "vol_long": 0.01623624827776292,
-          "vol_ratio": 0.9258811286097915,
-          "rsi_ok": false,
+          "vol_short": 0.015137896991816021,
+          "vol_long": 0.016255055842602856,
+          "vol_ratio": 0.9312731459304572,
+          "rsi_ok": true,
           "macd_turn_ok": false,
           "vol_ok": false,
-          "met": 0,
+          "met": 1,
           "all_ok": false
         },
         "pullback_stage": {
           "recent_high": 3886.300048828125,
-          "pullback_pct": 7.171344149196977,
+          "pullback_pct": 7.35661536402948,
           "stage": "加碼 20%（前提：出現止跌）",
           "hint": "回檔已到紀律的加碼門檻；紀律另要求先出現止跌"
         },
         "prior_low": {
-          "price": 3607.300048828125,
-          "days_ago": 3
+          "price": 3535.800048828125,
+          "days_ago": 21
         },
         "prior_low_broken": false,
         "stage_signals": {
           "trend_intact": false,
-          "momentum_stabilizing": true,
+          "momentum_stabilizing": false,
           "macd_golden_cross": false
         }
       },
@@ -579,7 +579,7 @@
         },
         {
           "trading_date": "2026-12-28",
-          "close": 3607.60009765625
+          "close": 3600.39990234375
         }
       ],
       "ai_summary": {
@@ -1161,14 +1161,14 @@
         }
       ],
       "ai_summary": {
-        "text": "單日黃金價格隨國際金價回檔，主要受到恐慌指數顯著下降影響，反映市場避險情緒大幅冷卻，使得黃金的避險需求減弱。儘管先前黃金相關基金獲資金流入帶來支撐，但原油引發的通膨風險持續對金價造成壓力，且美元指數與美債殖利率等因素整體維持中性，缺乏額外推升力道。在避險需求回落與通膨疑慮的雙重影響下，短期內黃金價格呈現回檔修整的走勢。",
+        "text": "近期黃金價格走低，主因市場避險需求回落且原油引發通膨疑慮，使國際金價與台企銀黃金存摺同步承壓。儘管黃金 ETF 資金流入與弱勢美元一度提供支撐，但在各項總體經濟指標多呈中性平穩的背景下，避險情緒降溫成為推動金價短期回檔的主因。",
         "generated_date": "2026-12-28",
         "basis": {
           "date": "2026-12-28",
           "close": 3844.0,
           "ref": 3899.0,
           "intl_date": "2026-12-28",
-          "intl_close": 3607.60009765625,
+          "intl_close": 3600.39990234375,
           "intl_ref": 3646.699951171875
         },
         "disclaimer": "AI 根據價格、市場因素（美元、利率、避險、油價）與當日國際新聞整理推測，可能有誤，僅供研究參考。"
@@ -2026,15 +2026,15 @@
       },
       {
         "date": "2026-12-28",
-        "close": 33.06999969482422
+        "close": 33.04399871826172
       }
     ],
     "stale": false,
     "note": "總體背景參考，非本頁技術指標，僅供市場情緒判讀。",
     "divergence": {
-      "same_direction_days": 2,
+      "same_direction_days": 3,
       "checked_days": 5,
-      "is_divergent": false
+      "is_divergent": true
     }
   },
   "market_drivers": {
@@ -2042,10 +2042,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 106.312,
+        "value": 106.443,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.021,
+        "change_5d": 0.144,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-28",
@@ -2054,34 +2054,34 @@
       {
         "key": "us10y",
         "name": "美國 10 年期公債殖利率",
-        "value": 5.028,
+        "value": 5.018,
         "unit": "%",
         "change_mode": "abs",
-        "change_5d": 0.057,
+        "change_5d": 0.039,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "stale": false
       },
       {
         "key": "vix",
         "name": "VIX 恐慌指數",
-        "value": 14.82,
+        "value": 16.99,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -27.282,
-        "impact": "偏空",
-        "reason": "市場恐慌降溫，避險需求減弱",
-        "as_of": "2026-12-24",
+        "change_5d": -2.3,
+        "impact": "中性",
+        "reason": "5 日變化不大，對金價影響有限",
+        "as_of": "2026-12-28",
         "stale": false
       },
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 81.22,
+        "value": 81.24,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.037,
+        "change_5d": -0.012,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-28",
@@ -2090,10 +2090,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 33.07,
+        "value": 33.044,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.087,
+        "change_5d": -0.166,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-28",
