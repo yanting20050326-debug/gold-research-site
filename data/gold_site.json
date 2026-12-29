@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:55:54.188352+00:00",
+  "generated_at": "2026-12-29T13:24:22.171131+00:00",
   "disclaimer": "商品／避險資產研究參考，不構成投資建議，不自動下單，不保證收益。",
   "auto_refresh_seconds": 60,
   "live_refresh_seconds": 15,
@@ -20,44 +20,44 @@
       },
       "latest": {
         "trading_date": "2026-12-29",
-        "close": 3629.60009765625,
+        "close": 3603.60009765625,
         "volume": null,
-        "quote_time": "2026-12-29 15:46",
+        "quote_time": "2026-12-29 21:14",
         "is_realtime": true,
         "prev_close": 3603.10009765625,
         "session_closed": false
       },
       "indicators": {
-        "ma20": 3697.740026855469,
-        "rsi14": 42.54457652285859,
+        "ma20": 3696.4850219726563,
+        "rsi14": 40.1878642333383,
         "bollinger": {
-          "upper": 3833.3915065919905,
-          "middle": 3697.740026855469,
-          "lower": 3562.088547118947,
-          "z": -1.0046323023024633
+          "upper": 3835.067684441781,
+          "middle": 3696.4850219726563,
+          "lower": 3557.902359503532,
+          "z": -1.3275112533380597
         },
         "macd": {
-          "macd": -55.374229441653824,
-          "signal": -56.521762285744224,
-          "histogram": 1.1475328440903994
+          "macd": -57.376516434174846,
+          "signal": -56.922219684248425,
+          "histogram": -0.4542967499264208
         },
         "add_signal": {
-          "rsi14": 42.54457652285859,
+          "rsi14": 40.1878642333383,
           "rsi_max": 40.0,
-          "macd_hist": 1.1475328440903994,
+          "macd_hist": -0.4542967499264208,
           "macd_hist_prev": -0.10409456634322822,
-          "vol_short": 0.014960704821079189,
-          "vol_long": 0.016268403616432895,
-          "vol_ratio": 0.9196172638578511,
+          "vol_short": 0.014690701024644589,
+          "vol_long": 0.01622497603386814,
+          "vol_ratio": 0.9054374560541172,
           "rsi_ok": false,
-          "macd_turn_ok": true,
+          "macd_turn_ok": false,
           "vol_ok": false,
-          "met": 1,
+          "met": 0,
           "all_ok": false
         },
         "pullback_stage": {
           "recent_high": 3864.199951171875,
-          "pullback_pct": 6.071110617463757,
+          "pullback_pct": 6.720665453481961,
           "stage": "加碼 20%（前提：出現止跌）",
           "hint": "回檔已到紀律的加碼門檻；紀律另要求先出現止跌"
         },
@@ -68,8 +68,8 @@
         "prior_low_broken": false,
         "stage_signals": {
           "trend_intact": false,
-          "momentum_stabilizing": true,
-          "macd_golden_cross": true
+          "momentum_stabilizing": false,
+          "macd_golden_cross": false
         }
       },
       "chart": [
@@ -583,7 +583,7 @@
         },
         {
           "trading_date": "2026-12-29",
-          "close": 3629.60009765625
+          "close": 3604.5
         }
       ],
       "ai_summary": {
@@ -2110,7 +2110,7 @@
       },
       {
         "date": "2026-12-29",
-        "close": 33.02199935913086
+        "close": 33.00600051879883
       }
     ],
     "stale": false,
@@ -2126,10 +2126,10 @@
       {
         "key": "usd_index",
         "name": "美元指數",
-        "value": 106.443,
+        "value": 106.503,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": 0.267,
+        "change_5d": 0.323,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-29",
@@ -2150,22 +2150,22 @@
       {
         "key": "vix",
         "name": "VIX 恐慌指數",
-        "value": 15.43,
+        "value": 15.8,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -11.271,
-        "impact": "偏空",
-        "reason": "市場恐慌降溫，避險需求減弱",
-        "as_of": "2026-12-28",
+        "change_5d": -7.059,
+        "impact": "中性",
+        "reason": "5 日變化不大，對金價影響有限",
+        "as_of": "2026-12-29",
         "stale": false
       },
       {
         "key": "oil",
         "name": "WTI 原油",
-        "value": 80.34,
+        "value": 79.81,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -1.953,
+        "change_5d": -2.599,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-29",
@@ -2174,10 +2174,10 @@
       {
         "key": "usdtwd",
         "name": "美元兌台幣",
-        "value": 33.022,
+        "value": 33.006,
         "unit": "",
         "change_mode": "pct",
-        "change_5d": -0.247,
+        "change_5d": -0.295,
         "impact": "中性",
         "reason": "5 日變化不大，對金價影響有限",
         "as_of": "2026-12-29",
