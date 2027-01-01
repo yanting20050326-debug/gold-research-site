@@ -1,4 +1,12 @@
 {
-  "generated_at": "2027-01-01T13:29:07.749872+00:00",
-  "quotes": {}
+  "generated_at": "2027-01-01T15:52:02.532855+00:00",
+  "quotes": {
+    "00635U": {
+      "close": 36.39,
+      "quote_time": "13:30:00",
+      "quote_date": "20261231",
+      "prev_close": 36.34,
+      "is_realtime": true
+    }
+  }
 }
